@@ -1,6 +1,6 @@
 # Chạy baseline Moshiko trên AudioMC test
 
-Dùng một bản clone riêng và môi trường Python của Moshi trên server. Trên Ubuntu/Debian, cần thư viện hệ thống `libespeak-ng1` và dữ liệu giọng `espeak-ng-data`. Cài `scipy`, `soundfile` và `pyarrow` vào Python chạy inference nếu thiếu. Python chạy judge cần thêm `openai` và có thể cấu hình riêng qua `AUDIOMC_JUDGE_PYTHON`.
+Dùng một bản clone riêng và môi trường Python của Moshi trên server. Trên Ubuntu/Debian, cần thư viện hệ thống `libespeak-ng1` và dữ liệu giọng `espeak-ng-data`. Cài `scipy`, `soundfile`, `pyarrow` và `protobuf` vào Python chạy inference nếu thiếu. SentencePiece dùng protobuf để lấy vị trí ký tự của từng token. Python chạy judge cần thêm `openai` và có thể cấu hình riêng qua `AUDIOMC_JUDGE_PYTHON`.
 
 ```bash
 git clone --branch codex/moshi-audiomc-prefix-tuning \
