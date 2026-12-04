@@ -567,6 +567,11 @@ class StreamingMultiheadAttention(StreamingModule[_MHAState]):
             q, k = self.rope(q, k, offset, time_before_heads=False)
 
         k, v, pos_k = self._complete_kv(k, v)
+        prefix = getattr(self, "kv_prefix", None)
+        if prefix is not None:
+            prefix_k, prefix_v = prefix(k.dtype, B)
+            k = torch.cat((prefix_k, k), dim=2)
+            v = torch.cat((prefix_v, v), dim=2)
         if self.kv_repeat > 1:
             k = expand_repeated_kv(k, self.kv_repeat)
             v = expand_repeated_kv(v, self.kv_repeat)
@@ -580,6 +585,8 @@ class StreamingMultiheadAttention(StreamingModule[_MHAState]):
             if self.context is not None:
                 attn_bias = attn_bias & (delta < self.context)
             attn_bias = attn_bias[:, None]
+            if prefix is not None:
+                attn_bias = F.pad(attn_bias, (prefix.length, 0), value=True)
         else:
             attn_bias = None
         x = F.scaled_dot_product_attention(q, k, v, attn_bias, dropout_p=0.0)
