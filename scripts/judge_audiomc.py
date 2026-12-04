@@ -44,7 +44,7 @@ def main():
     parser.add_argument("dataset", type=Path, help="AudioMC test parquet file")
     parser.add_argument("responses", type=Path, help="JSONL with id and response fields")
     parser.add_argument("output_dir", type=Path, help="New or previously initialized run directory")
-    parser.add_argument("--model", default="o4-mini")
+    parser.add_argument("--model", default="gpt-6-luna")
     parser.add_argument("--conversation-id", help="Smoke test the API on one saved nonempty response")
     args = parser.parse_args()
     columns = ["id", "axis", "rubric"]
@@ -86,12 +86,17 @@ def main():
         metadata["smoke_conversation_id"] = args.conversation_id
     args.output_dir.mkdir(parents=True, exist_ok=True)
     manifest = args.output_dir / "judge_manifest.json"
-    if manifest.exists():
-        if json.loads(manifest.read_text(encoding="utf-8")) != metadata:
-            raise ValueError("Existing judge run uses different inputs or model")
-    else:
-        manifest.write_text(json.dumps(metadata, indent=2) + "\n", encoding="utf-8")
     output = args.output_dir / "verdicts.jsonl"
+    previous = json.loads(manifest.read_text(encoding="utf-8")) if manifest.exists() else None
+    if previous != metadata:
+        if previous is not None:
+            # A rejected API request can leave a manifest before any rubric is saved.
+            same_inputs = {**previous, "model": args.model} == metadata
+            if not same_inputs or (output.exists() and output.stat().st_size > 0):
+                raise ValueError("Existing judge run uses different inputs or model")
+        temporary_manifest = manifest.with_suffix(".tmp")
+        temporary_manifest.write_text(json.dumps(metadata, indent=2) + "\n", encoding="utf-8")
+        temporary_manifest.replace(manifest)
     finished = {}
     if output.exists():
         for line in output.read_text(encoding="utf-8").splitlines():
