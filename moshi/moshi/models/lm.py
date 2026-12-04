@@ -345,11 +345,7 @@ class LMModel(StreamingContainer):
         """
         B, K, T = codes.shape
         assert K == self.num_codebooks, (K, self.num_codebooks)
-        # Delaying codes and removing the last time step that will never be an input.
-        initial = self._get_initial_token().expand(B, -1, -1)
-        delayed_codes = _delay_sequence(self.delays, codes, initial)
-        # Inserting the empty tokens for the first time step.
-        delayed_codes = torch.cat([initial, delayed_codes], dim=2)
+        delayed_codes = self.prepare_training_sequence(codes)
 
         sum_condition: torch.Tensor | None = None
         cross_attention_src: torch.Tensor | None = None
@@ -381,6 +377,19 @@ class LMModel(StreamingContainer):
         sequence: torch.Tensor, sum_condition: torch.Tensor | None = None,
         cross_attention_src: torch.Tensor | None = None,
     ) -> tuple[torch.Tensor, torch.Tensor]:
+        transformer_out = self.forward_temporal(sequence, sum_condition, cross_attention_src)
+        return transformer_out, self.text_linear(transformer_out)[:, None]
+
+    def prepare_training_sequence(self, codes: torch.Tensor) -> torch.Tensor:
+        """Apply the model's codebook delays and add the first input frame."""
+        initial = self._get_initial_token().expand(codes.shape[0], -1, -1)
+        return torch.cat([initial, _delay_sequence(self.delays, codes, initial)], dim=2)
+
+    def forward_temporal(
+        self,
+        sequence: torch.Tensor, sum_condition: torch.Tensor | None = None,
+        cross_attention_src: torch.Tensor | None = None,
+    ) -> torch.Tensor:
         B, K, S = sequence.shape
         assert (
             K == self.num_codebooks
@@ -403,9 +412,7 @@ class LMModel(StreamingContainer):
         if self.out_norm:
             transformer_out = self.out_norm(transformer_out)
         assert isinstance(transformer_out, torch.Tensor)
-        text_logits = self.text_linear(transformer_out)
-        text_logits = text_logits[:, None]
-        return transformer_out, text_logits
+        return transformer_out
 
     def forward_depformer_training(
         self,
