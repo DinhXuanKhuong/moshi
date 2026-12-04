@@ -61,6 +61,10 @@ bash scripts/run_audiomc.sh generate \
 
 Có thể thay `--limit` bằng một hoặc nhiều tham số `--conversation-id ID` để chọn case. `--verify-replay` kiểm tra mọi frame lịch sử trả về khớp token text và audio đã khóa. Số liệu smoke chỉ dùng để kiểm chứng pipeline.
 
+### Kiểm chứng trước khi chạy đầy đủ
+
+Đã kiểm tra schema và số lượng của toàn bộ test split. Trên A100, hai hội thoại AudioMC chạy qua launcher với `--verify-replay`, gồm trường hợp khuyết transcript assistant. Cả hai ghi WAV và số đo, trong đó một hội thoại phát ra câu trả lời và một hội thoại im lặng đến hết cửa sổ sinh. Một câu hỏi tổng hợp ngắn, cùng seed, cho cùng text, số frame và biên độ đỉnh giữa đường gọi `LMGen` chuẩn và đường benchmark khi tắt replay. Bật replay với một lịch sử ngắn vẫn sinh được audio và text. Đã thử bước chấm bằng API giả lập, gồm kiểm tra APR/ARS, phản hồi sai định dạng và chạy tiếp từ verdict đã lưu. Lần gọi judge thật dùng API key của phiên SSH chạy benchmark.
+
 ## Giao thức inference và chấm
 
 1. Giữ bản ghi người dùng, gồm cả khoảng ngừng và phần tự sửa. Resample sang mono 24 kHz để nạp Mimi. Mỗi frame tương ứng 80 ms.
