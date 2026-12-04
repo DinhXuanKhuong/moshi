@@ -676,6 +676,7 @@ class LMGen(StreamingModule[_LMGenState]):
     def _step(self, input_tokens: torch.Tensor,
               depformer_replace_tokens: torch.Tensor | None = None,
               *, forced_tokens: torch.Tensor | None = None,
+              sampling_uniforms: torch.Tensor | None = None,
               ) -> tuple[torch.Tensor, torch.Tensor] | None:
         state = self._streaming_state
         if state is None:
@@ -739,6 +740,8 @@ class LMGen(StreamingModule[_LMGenState]):
             else:
                 text_logits = logits_null + (logits - logits_null) * self.cfg_coef
         # Shape of text_logits should be [B, K_text=1, T=1, Card_text]
+        if sampling_uniforms is not None and sampling_uniforms.shape != (B, 1 + lm_model.dep_q):
+            raise ValueError("Expected sampling uniforms with shape [batch, 1 + dep_q]")
         if self.on_text_logits_hook:
             self.on_text_logits_hook(text_logits)
         text_token = sample_token(
@@ -746,6 +749,7 @@ class LMGen(StreamingModule[_LMGenState]):
             self.use_sampling,
             self.temp_text,
             self.top_k_text,
+            uniform=None if sampling_uniforms is None else sampling_uniforms[:, :1, None],
         )
         assert text_token.dim() == 3, text_token.shape
         assert text_token.shape[2] == 1
@@ -768,7 +772,8 @@ class LMGen(StreamingModule[_LMGenState]):
             audio_tokens = None
         else:
             if depformer_replace_tokens is None:
-                audio_tokens = state.graphed_depth(text_token, transformer_out, forced_audio)
+                audio_uniforms = None if sampling_uniforms is None else sampling_uniforms[:, 1:]
+                audio_tokens = state.graphed_depth(text_token, transformer_out, forced_audio, audio_uniforms)
             else:
                 assert depformer_replace_tokens.dim() == 3
                 audio_tokens = depformer_replace_tokens.squeeze(-1)
@@ -804,9 +809,11 @@ class LMGen(StreamingModule[_LMGenState]):
     @torch.no_grad()
     def step(self, input_tokens: torch.Tensor,
              depformer_replace_tokens: torch.Tensor | None = None, *,
-             forced_tokens: torch.Tensor | None = None) -> torch.Tensor | None:
+             forced_tokens: torch.Tensor | None = None,
+             sampling_uniforms: torch.Tensor | None = None) -> torch.Tensor | None:
         """Advance one step, optionally forcing delayed outputs; use -2 to sample a stream."""
-        out = self._step(input_tokens, depformer_replace_tokens, forced_tokens=forced_tokens)
+        out = self._step(input_tokens, depformer_replace_tokens, forced_tokens=forced_tokens,
+                         sampling_uniforms=sampling_uniforms)
         if out is None:
             return None
         return out[0]
@@ -832,6 +839,7 @@ class LMGen(StreamingModule[_LMGenState]):
         text_token: torch.Tensor,
         transformer_out: torch.Tensor,
         forced_audio: torch.Tensor | None = None,
+        audio_uniforms: torch.Tensor | None = None,
     ) -> torch.Tensor:
         B, = text_token.shape
         B_cfg = B
@@ -857,6 +865,7 @@ class LMGen(StreamingModule[_LMGenState]):
                     self.use_sampling,
                     self.temp,
                     self.top_k,
+                    uniform=None if audio_uniforms is None else audio_uniforms[:, cb_index:cb_index + 1, None],
                 )
                 assert next_token.shape == (B, 1, 1)
                 next_token = next_token[:, 0, 0]  # shape is B
