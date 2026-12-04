@@ -1,21 +1,85 @@
-# Chạy baseline Moshiko trên AudioMC test
+# Chạy baseline Moshiko trên AudioMC
 
-Dùng một bản clone riêng và môi trường Python của Moshi trên server. Trên Ubuntu/Debian, cần thư viện hệ thống `libespeak-ng1` và dữ liệu giọng `espeak-ng-data`. Cài `scipy`, `soundfile`, `pyarrow` và `protobuf` vào Python chạy inference nếu thiếu. SentencePiece dùng protobuf để lấy vị trí ký tự của từng token. Python chạy judge cần thêm `openai` và có thể cấu hình riêng qua `AUDIOMC_JUDGE_PYTHON`.
+Benchmark dùng checkpoint gốc `kyutai/moshiko-pytorch-bf16` và split test của AudioMC, gồm 452 hội thoại và 1.712 rubric. Chạy batch 1 trên một GPU CUDA. Có hai bước độc lập: sinh câu trả lời bằng Moshiko và chấm phần text đã lưu để tính APR/ARS.
+
+## Môi trường và dữ liệu
+
+Trên server, checkout riêng đã có ở `/media/volume/RealtimeSpeechLM/moshi-audiomc`. Cập nhật bằng `git pull --ff-only`. Nếu chưa có checkout, clone từ GitHub:
 
 ```bash
-git clone --branch codex/moshi-audiomc-prefix-tuning \
+cd /media/volume/RealtimeSpeechLM
+git clone --single-branch --branch codex/moshi-audiomc-prefix-tuning \
     https://github.com/DinhXuanKhuong/moshi.git moshi-audiomc
-cd moshi-audiomc
-volume=/media/volume/RealtimeSpeechLM
-bash scripts/run_audiomc.sh generate "$volume/runs/moshiko-audiomc-smoke" --limit 1
-bash scripts/run_audiomc.sh generate "$volume/runs/moshiko-audiomc-e0"
-bash scripts/run_audiomc.sh judge "$volume/runs/moshiko-audiomc-e0"
 ```
 
-Chạy bước judge trong terminal đã export `OPENAI_API_KEY`. Có thể dùng `all` để chạy hai bước liên tiếp. Thư mục smoke cần khác thư mục chạy đầy đủ. Script hiển thị tiến độ bằng tqdm, ghi `progress.log`, và dùng lại các hội thoại đã lưu khi lặp lại lệnh với cùng đầu vào. Mặc định dùng revision AudioMC `90ea11040fd05f41cf433b90f97ada45d847c500` và checkpoint gốc trong volume. Dùng `AUDIOMC_PARQUET`, `AUDIOMC_CHECKPOINTS` hoặc `AUDIOMC_PYTHON` để đổi đường dẫn.
+Script mặc định dùng `moshi/.venv/bin/python` trên volume và import mã Moshi từ checkout benchmark. Inference cần PyTorch có CUDA, các dependency của Moshi, `scipy`, `soundfile`, `pyarrow` và `protobuf` để đọc vị trí token của SentencePiece. Trên Debian/Ubuntu, TTS cần `libespeak-ng1` và `espeak-ng-data`. Môi trường trên A100 đã có các gói này. Bước chấm dùng thêm package Python `openai`.
 
-Giữ PCM gốc của user sau khi đổi về 24 kHz mono. Lịch sử assistant được tổng hợp cục bộ với eSpeak NG en-us (155 từ/phút), căn từ theo timestamp của bộ tổng hợp và nạp vào luồng assistant text/audio trước lượt user cuối. Thêm 240 ms khoảng ngừng giữa các lượt lịch sử. Moshiko sinh với thiết lập sampling mặc định từ đầu lượt user cuối, dùng seed cố định theo hội thoại. Phần đuôi có tối đa khoảng 30 giây và dừng sau 1,2 giây im lặng liên tục nếu đã bắt đầu trả lời. Thời gian đến lời đáp dùng ngưỡng năng lượng cố định và vị trí frame của đoạn replay. Đây là độ trễ trên timeline audio của mô phỏng streaming, trình bày cùng p50/p95 thời gian xử lý frame và RTF. Chi phí kết nối và thiết bị âm thanh nằm ngoài phép đo.
+| Thành phần | Mặc định dưới `/media/volume/RealtimeSpeechLM` | Biến ghi đè |
+| --- | --- | --- |
+| Dataset | `datasets/audiomc/90ea11040fd05f41cf433b90f97ada45d847c500/data/test-00000-of-00001.parquet` | `AUDIOMC_PARQUET` |
+| Model, Mimi và tokenizer | `moshiko-trace/checkpoints/` | `AUDIOMC_CHECKPOINTS` |
+| Python inference | `moshi/.venv/bin/python` | `AUDIOMC_PYTHON` |
+| Python và model chấm | Cùng Python, `o4-mini-2025-04-16` | `AUDIOMC_JUDGE_PYTHON`, `AUDIOMC_JUDGE_MODEL` |
 
-`generation_manifest.json` ghi revision và checksum, `performance.json` ghi metrics inference, `scores.json` ghi APR/ARS. Judge dùng văn bản Inner Monologue của lần sinh audio và mặc định gọi `o4-mini-2025-04-16` một lần cho mỗi rubric. Prompt là bản diễn đạt lại hướng dẫn Scale. Điểm thuộc giao thức replay dành cho Moshiko có giọng assistant tổng hợp. Kết quả có thể dùng để so sánh các checkpoint chạy chung giao thức này. Giữ WAV, transcript, verdict và log trên volume. Khi công bố kết quả, đưa các JSON tổng hợp và cấu hình tái lập đã rà soát lên GitHub. Phép chấm nghe mù để đánh giá giọng nói, overlap và backchannel cần người đánh giá và không nằm trong điểm tự động.
+## Chạy và theo dõi tiến độ
 
-Nguồn thiết kế [AudioMC Dataset Card](https://huggingface.co/datasets/ScaleAI/audiomc) và [hướng dẫn eSpeak NG](https://github.com/espeak-ng/espeak-ng/blob/master/src/include/espeak-ng/speak_lib.h).
+Nếu cần thoát SSH trong khi chạy, gõ `tmux new -s audiomc` trước khi chạy lệnh. Nhấn Ctrl+B rồi D để rời phiên. Dùng `tmux attach -t audiomc` để quay lại.
+
+```bash
+cd /media/volume/RealtimeSpeechLM/moshi-audiomc
+git pull --ff-only
+run=/media/volume/RealtimeSpeechLM/runs/moshiko-audiomc-e0
+bash scripts/run_audiomc.sh generate "$run"
+```
+
+`tqdm` hiển thị bước tính checksum checkpoint, sau đó là số hội thoại hoàn tất và thời gian còn lại ước tính. Có thể mở terminal thứ hai để theo dõi:
+
+```bash
+tail -f /media/volume/RealtimeSpeechLM/runs/moshiko-audiomc-e0/progress.log
+```
+
+Khi generation hoàn tất, chạy judge **trong terminal đã export API key**. Nếu vào phiên mới, nhập lại key bằng lệnh dưới đây; có thể bỏ qua ba dòng đầu nếu biến đã có. Judge thực hiện một yêu cầu API cho mỗi rubric có câu trả lời cần chấm, cộng các lần thử lại khi gặp lỗi.
+
+```bash
+read -rsp 'OpenAI API key: ' OPENAI_API_KEY
+echo
+export OPENAI_API_KEY
+bash scripts/run_audiomc.sh judge "$run"
+```
+
+Có thể dùng `bash scripts/run_audiomc.sh all "$run"` để chạy hai bước liên tiếp. `all` kiểm tra API key và khả năng import package trước khi chạy GPU. API sẽ kiểm tra quyền truy cập model và hạn mức ở lần gọi judge đầu tiên.
+
+Nếu gián đoạn, chạy lại cùng lệnh với cùng thư mục. Generation dùng lại các hội thoại đã ghi đủ JSON và WAV. Judge tiếp tục từ hội thoại đã chấm xong gần nhất. Manifest đối chiếu checksum, cấu hình và commit. Khi chạy tiếp, giữ checkout ở commit đã chạy trước đó. Nếu muốn đổi cấu hình, dùng thư mục run mới. Script khóa thư mục để hai tiến trình không ghi cùng lúc.
+
+Để kiểm tra nhanh một vài hội thoại, dùng thư mục khác với lần chạy đầy đủ:
+
+```bash
+bash scripts/run_audiomc.sh generate \
+    /media/volume/RealtimeSpeechLM/runs/moshiko-audiomc-smoke \
+    --limit 3 --verify-replay
+```
+
+Có thể thay `--limit` bằng một hoặc nhiều tham số `--conversation-id ID` để chọn case. `--verify-replay` kiểm tra mọi frame lịch sử trả về khớp token text và audio đã khóa. Số liệu smoke chỉ dùng để kiểm chứng pipeline.
+
+## Giao thức inference và chấm
+
+1. Giữ bản ghi người dùng, gồm cả khoảng ngừng và phần tự sửa. Resample sang mono 24 kHz để nạp Mimi. Mỗi frame tương ứng 80 ms.
+2. Dùng eSpeak NG en-us ở 155 từ/phút để đọc phần transcript của assistant trong lịch sử. Căn token SentencePiece theo mốc bắt đầu từ của bộ tổng hợp và dùng PAD/EPAD theo các khoảng ngắt. Chèn 240 ms im lặng giữa các lượt trong lịch sử. Nếu transcript assistant bị khuyết, giữ thứ tự các lượt user và bỏ qua phần assistant trống, theo cách dựng lịch sử của Scale. Dataset hiện có một trường hợp như vậy.
+3. Replay lịch sử trong một session streaming, ép cả token text và audio của assistant. Tại ranh giới lượt user cuối, giữ những token của lịch sử còn trễ theo từng codebook và để các token của lượt mới được sinh tự do. Dùng sampling mặc định của Moshiko với seed cố định theo hội thoại. Sau lượt user cuối có tối đa khoảng 30 giây im lặng. Nếu đã có phản hồi và đã phát hết audio user, dừng khi 1,2 giây liên tục không có lời đáp. Ngưỡng RMS phát hiện lời là 0,01, với yêu cầu hai frame liền nhau vượt ngưỡng để xác nhận thời điểm bắt đầu.
+4. Chấm Inner Monologue của câu trả lời cuối, kèm lịch sử transcript, từng rubric một. Prompt đang dùng là bản diễn đạt lại prompt của Scale. Câu trả lời text rỗng nhận điểm 0 cho các rubric. Lỗi API hoặc lỗi định dạng làm dừng bước chấm để có thể chạy tiếp. APR là tỷ lệ hội thoại đạt tất cả rubric. ARS lấy trung bình trong từng hội thoại trước rồi lấy trung bình giữa các hội thoại.
+
+Scale nạp lịch sử assistant dưới dạng text. Pipeline này nạp cả text và audio tổng hợp do Moshiko dùng các luồng song song. Khi so sánh với Prefix Tuning, giữ chung dữ liệu, cách dựng lịch sử, sampling và judge. Để đánh giá chất lượng nghe, ngắt lời và backchannel, cần một bài đánh giá bổ sung trên audio thực tế.
+
+## Đọc và lưu kết quả
+
+| File | Nội dung |
+| --- | --- |
+| `progress.log` | Tiến độ và lỗi của lần chạy. |
+| `generation_manifest.json`, `judge_manifest.json` | Git commit, fingerprint đầu vào, cấu hình inference, model chấm và fingerprint prompt. |
+| `conversations/*.json`, `conversations/*.wav`, `responses.jsonl` | Kết quả theo hội thoại, gồm audio và text để kiểm tra hoặc chấm lại. |
+| `performance.json` | p50/p95 thời gian xử lý frame ở lượt cuối, RTF, độ trễ đến tiếng nói đầu tiên tính từ khi user dứt lời, số lần trả lời sớm hoặc im lặng, số lần chạm giới hạn sinh, và peak VRAM. Độ trễ phản hồi đo theo timeline replay, chưa gồm đường truyền và thiết bị audio. |
+| `verdicts.jsonl`, `scores.json` | Quyết định theo rubric, APR/ARS toàn tập, theo trục, theo độ dài lịch sử và nhóm Audio-Cue khi metadata cung cấp ID. |
+
+Giữ WAV, câu trả lời, verdict chi tiết và log trên volume. Khi báo cáo lên GitHub, commit các JSON tổng hợp và manifest đã rà soát, kèm số hội thoại hoàn tất và commit của harness.
+
+Nguồn: [Giao thức AudioMC](https://arxiv.org/html/2512.14865v1#S3), [hướng dẫn chấm của Scale](https://huggingface.co/datasets/ScaleAI/audiomc#evals), [callback của eSpeak NG](https://github.com/espeak-ng/espeak-ng/blob/master/src/include/espeak-ng/speak_lib.h).
