@@ -89,10 +89,24 @@ def sample_token(
     temp: float = 1.0,
     top_k: int = 0,
     top_p: float = 0.0,
+    *,
+    uniform: torch.Tensor | None = None,
 ) -> torch.Tensor:
     """Given logits of shape [*, Card], returns a LongTensor of shape [*]."""
     # Apply softmax for sampling if temp > 0. Else, do greedy sampling to avoid zero division error.
-    if use_sampling and temp > 0.0:
+    if use_sampling and temp > 0.0 and uniform is not None:
+        if top_p > 0:
+            raise ValueError("Explicit uniform sampling supports top-k or the full vocabulary")
+        if uniform.shape != logits.shape[:-1]:
+            raise ValueError("Expected one uniform draw per logit vector")
+        indices = None
+        if top_k > 0:
+            logits, indices = torch.topk(logits, min(top_k, logits.shape[-1]), dim=-1)
+        cdf = torch.softmax(logits / temp, dim=-1).cumsum(dim=-1)
+        choice = (cdf <= uniform.unsqueeze(-1)).sum(dim=-1, keepdim=True)
+        choice = choice.clamp_max(logits.shape[-1] - 1)
+        next_token = choice if indices is None else indices.gather(-1, choice)
+    elif use_sampling and temp > 0.0:
         probs = torch.softmax(logits / temp, dim=-1)
         if top_p > 0.0:
             next_token = sample_top_p(probs, p=top_p)
