@@ -42,8 +42,8 @@ fi
 if [[ "$stage" == judge-one ]]; then
     "$judge_python" scripts/judge_audiomc.py "$dataset" "$run_dir/responses.jsonl" \
         "$run_dir/api-smoke/$1" --conversation-id "$1" \
-        --model "${AUDIOMC_JUDGE_MODEL:-o4-mini-2025-04-16}"
+        --model "${AUDIOMC_JUDGE_MODEL:-gpt-6-luna}"
 elif [[ "$stage" != generate ]]; then
     "$judge_python" scripts/judge_audiomc.py "$dataset" "$run_dir/responses.jsonl" "$run_dir" \
-        --model "${AUDIOMC_JUDGE_MODEL:-o4-mini-2025-04-16}"
+        --model "${AUDIOMC_JUDGE_MODEL:-gpt-6-luna}"
 fi
