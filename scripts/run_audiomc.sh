@@ -2,13 +2,17 @@
 set -euo pipefail
 
 if (( $# < 2 )); then
-    echo "Usage: bash scripts/run_audiomc.sh {generate|judge|all} RUN_DIR [generator options]" >&2
+    echo "Usage: bash scripts/run_audiomc.sh {generate|judge|all} RUN_DIR [options for generate]" >&2
     exit 2
 fi
 stage=$1
 run_dir=$(realpath -m -- "$2")
 shift 2
 case "$stage" in generate|judge|all) ;; *) echo "Unknown stage: $stage" >&2; exit 2 ;; esac
+if [[ "$stage" != generate ]] && (( $# )); then
+    echo "Generator options such as --limit require the generate stage" >&2
+    exit 2
+fi
 
 root=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)
 cd "$root"
@@ -17,6 +21,10 @@ dataset=${AUDIOMC_PARQUET:-"$volume/datasets/audiomc/90ea11040fd05f41cf433b90f97
 checkpoints=${AUDIOMC_CHECKPOINTS:-"$volume/moshiko-trace/checkpoints"}
 python=${AUDIOMC_PYTHON:-"$volume/moshi/.venv/bin/python"}
 judge_python=${AUDIOMC_JUDGE_PYTHON:-"$python"}
+if [[ "$stage" != generate ]]; then
+    : "${OPENAI_API_KEY:?Export OPENAI_API_KEY in this terminal before judging}"
+    "$judge_python" -c 'import openai, pyarrow, tqdm'
+fi
 export PYTHONPATH="$root/moshi${PYTHONPATH:+:$PYTHONPATH}"
 export PYTHONUNBUFFERED=1
 mkdir -p "$run_dir"
@@ -27,7 +35,6 @@ if [[ "$stage" != judge ]]; then
     "$python" scripts/benchmark_audiomc.py "$dataset" "$checkpoints" "$run_dir" "$@"
 fi
 if [[ "$stage" != generate ]]; then
-    : "${OPENAI_API_KEY:?Export OPENAI_API_KEY in this terminal before judging}"
     "$judge_python" scripts/judge_audiomc.py "$dataset" "$run_dir/responses.jsonl" "$run_dir" \
         --model "${AUDIOMC_JUDGE_MODEL:-o4-mini-2025-04-16}"
 fi
