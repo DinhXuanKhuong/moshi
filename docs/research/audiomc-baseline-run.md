@@ -51,6 +51,22 @@ Có thể dùng `bash scripts/run_audiomc.sh all "$run"` để chạy hai bướ
 
 Judge mặc định là `gpt-6-luna`. Nếu lần trước gặp HTTP 404 với `o4-mini` và chưa lưu verdict nào, có thể chạy lại ngay trong cùng thư mục. Khi đã có verdict, dùng cùng model để chấm tiếp. Báo tên judge cùng APR/ARS và giữ cùng judge khi so sánh các checkpoint. [Thông tin model và giá](https://developers.openai.com/api/docs/models/gpt-6-luna).
 
+### Chấm rubric bằng OpenAI Batch API
+
+Khi `responses.jsonl` đã có đầy đủ 452 câu trả lời, chạy trên nhánh `codex/moshi-prefix-tuning` trong terminal đã export `OPENAI_API_KEY`:
+
+```bash
+cd /media/volume/RealtimeSpeechLM/moshi-prefix-tuning
+run=/media/volume/RealtimeSpeechLM/runs/moshiko-audiomc-b8
+bash scripts/run_audiomc.sh judge-batch "$run"
+```
+
+Lần đầu gửi job và in Batch ID. Chạy lại **cùng lệnh** để xem trạng thái và số rubric đã chấm, hoặc tải kết quả khi job hoàn tất. Có thể đóng SSH trong lúc chờ. Job chạy trên OpenAI với cửa sổ 24 giờ và mức giá Batch. Mỗi request vẫn có đúng một rubric và dùng cùng prompt với `judge`. Các câu trả lời rỗng được xử lý cục bộ. [OpenAI Batch API](https://developers.openai.com/api/docs/guides/batch).
+
+Xem `$run/judge-batch/scores.json` và `$run/judge-batch/verdicts.jsonl` khi đủ kết quả. Nếu batch hết hạn hoặc có rubric lỗi, script giữ những kết quả đã nhận và ghi file lỗi để kiểm tra. Sau đó có thể dùng `bash scripts/run_audiomc.sh judge-batch "$run" --retry-failed` để chỉ gửi rubric còn thiếu. Điểm tổng chỉ được xuất khi đã có đủ verdict.
+
+Để thử Batch API với một hội thoại đã sinh, dùng `judge-batch-one RUN_DIR ID` rồi lặp lại lệnh để lấy kết quả. Kết quả thử nằm trong `RUN_DIR/judge-batch/api-smoke/ID/`.
+
 Nếu gián đoạn, chạy lại cùng lệnh với cùng thư mục. Generation dùng lại các hội thoại đã ghi đủ JSON và WAV. Judge tiếp tục từ hội thoại đã chấm xong gần nhất. Manifest đối chiếu checksum, cấu hình và commit. Khi chạy tiếp, giữ checkout ở commit đã chạy trước đó. Nếu muốn đổi cấu hình, dùng thư mục run mới. Script khóa thư mục để hai tiến trình không ghi cùng lúc.
 
 Để kiểm tra nhanh một vài hội thoại, dùng thư mục khác với lần chạy đầy đủ:
