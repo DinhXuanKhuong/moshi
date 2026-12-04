@@ -22,6 +22,7 @@ from tqdm import tqdm
 
 from audiomc_tts import Espeak
 from moshi.models import LMGen, loaders
+from moshi.models.prefix_tuning import load_prefix
 
 
 RATE = 24000
@@ -273,6 +274,7 @@ def main():
     subset.add_argument("--conversation-id", action="append", help="Select a test ID; may be repeated")
     parser.add_argument("--verify-replay", action="store_true",
                         help="Check every aligned history frame against the forced tokens")
+    parser.add_argument("--prefix-adapter", type=Path, help="Optional Temporal Transformer K/V adapter")
     args = parser.parse_args()
     if args.limit is not None and args.limit < 1:
         parser.error("--limit must be positive")
@@ -310,6 +312,9 @@ def main():
         "tail_frames": TAIL_FRAMES, "stop_silence_frames": STOP_SILENCE,
         "vad_rms_threshold": RMS_THRESHOLD,
     }
+    if args.prefix_adapter is not None:
+        with args.prefix_adapter.open("rb") as stream:
+            manifest["prefix_adapter_sha256"] = hashlib.file_digest(stream, "sha256").hexdigest()
     args.run.mkdir(parents=True, exist_ok=True)
     manifest_path = args.run / "generation_manifest.json"
     if manifest_path.exists() and json.loads(manifest_path.read_text()) != manifest:
@@ -337,7 +342,10 @@ def main():
         if gen is None:
             checkpoint = loaders.CheckpointInfo(*files)
             mimi = checkpoint.get_mimi(device)
-            gen = LMGen(checkpoint.get_moshi(device, dtype=torch.bfloat16).eval())
+            model = checkpoint.get_moshi(device, dtype=torch.bfloat16).eval()
+            if args.prefix_adapter is not None:
+                load_prefix(model, args.prefix_adapter, base_sha256=hashes[loaders.MOSHI_NAME])
+            gen = LMGen(model)
             tokenizer = checkpoint.get_text_tokenizer()
         timeline = make_timeline(row, tts, tokenizer, gen.lm_model.text_padding_token_id,
                                  gen.lm_model.end_of_text_padding_id)
