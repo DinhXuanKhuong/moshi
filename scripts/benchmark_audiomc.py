@@ -287,7 +287,9 @@ def main():
         "git_sha": subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip(),
         "torch": str(torch.__version__), "gpu": torch.cuda.get_device_name(device),
         "tts": tts.version, "tts_voice": "en-us", "tts_words_per_minute": 155,
-        "sampling": "greedy", "seed": 42, "dtype": "bfloat16",
+        "sampling": {"audio_temperature": 0.8, "text_temperature": 0.7,
+                     "audio_top_k": 250, "text_top_k": 25},
+        "seed": 42, "dtype": "bfloat16",
         "frame_ms": 1000 * FRAME_SECONDS, "gap_frames": GAP_FRAMES,
         "tail_frames": TAIL_FRAMES, "stop_silence_frames": STOP_SILENCE,
         "vad_rms_threshold": RMS_THRESHOLD,
@@ -316,7 +318,7 @@ def main():
         if gen is None:
             checkpoint = loaders.CheckpointInfo(*files)
             mimi = checkpoint.get_mimi(device)
-            gen = LMGen(checkpoint.get_moshi(device, dtype=torch.bfloat16).eval(), use_sampling=False)
+            gen = LMGen(checkpoint.get_moshi(device, dtype=torch.bfloat16).eval())
             tokenizer = checkpoint.get_text_tokenizer()
         timeline = make_timeline(row, tts, tokenizer, gen.lm_model.text_padding_token_id,
                                  gen.lm_model.end_of_text_padding_id)
