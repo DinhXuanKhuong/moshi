@@ -61,6 +61,19 @@ bash scripts/run_audiomc.sh generate \
 
 Có thể thay `--limit` bằng một hoặc nhiều tham số `--conversation-id ID` để chọn case. `--verify-replay` kiểm tra mọi frame lịch sử trả về khớp token text và audio đã khóa. Số liệu smoke chỉ dùng để kiểm chứng pipeline.
 
+### Thử API judge trên một hội thoại
+
+Server đã có kết quả sinh audio và text cho hội thoại `plrw2n71ditatq03`. Trong phiên đã export `OPENAI_API_KEY`, chạy lệnh sau để chấm các rubric của hội thoại này mà không chạy lại GPU:
+
+```bash
+cd /media/volume/RealtimeSpeechLM/moshi-audiomc
+bash scripts/run_audiomc.sh judge-one \
+    /media/volume/RealtimeSpeechLM/runs/moshiko-audiomc-smoke-6fa429b \
+    plrw2n71ditatq03
+```
+
+Hoặc dùng `generate RUN_DIR --conversation-id ID` trước để sinh một mẫu mới. AudioMC chấm một hội thoại có rubric, vì vậy một file WAV tùy ý chưa đủ để chạy judge. Bước `judge-one` cần câu trả lời text không rỗng và ghi kết quả vào `RUN_DIR/api-smoke/ID/`. Nếu chạy lại cùng lệnh sau khi chấm xong, script đọc verdict đã lưu. Trong `verdicts.jsonl`, trường `judge_model` xác nhận model trả về từ API.
+
 ### Kiểm chứng trước khi chạy đầy đủ
 
 Đã kiểm tra schema và số lượng của toàn bộ test split. Trên A100, hai hội thoại AudioMC chạy qua launcher với `--verify-replay`, gồm trường hợp khuyết transcript assistant. Cả hai ghi WAV và số đo, trong đó một hội thoại phát ra câu trả lời và một hội thoại im lặng đến hết cửa sổ sinh. Một câu hỏi tổng hợp ngắn, cùng seed, cho cùng text, số frame và biên độ đỉnh giữa đường gọi `LMGen` chuẩn và đường benchmark khi tắt replay. Bật replay với một lịch sử ngắn vẫn sinh được audio và text. Đã thử bước chấm bằng API giả lập, gồm kiểm tra APR/ARS, phản hồi sai định dạng và chạy tiếp từ verdict đã lưu. Lần gọi judge thật dùng API key của phiên SSH chạy benchmark.
