@@ -57,6 +57,12 @@ bash scripts/run_moshi_prefix.sh train \
 
 Để chọn cấu hình GPU, giữ nguyên dữ liệu và số frame tối đa mỗi mẫu. Chạy một epoch ngắn với batch size 1 hoặc cấu hình trên, rồi tăng `--batch-frames` lên 768 hay 1.024 cùng với `--batch-size 2` hoặc 4. So sánh `frames_per_second`, `frame_utilization` và peak CUDA allocated/reserved trong `metrics.jsonl`. Nếu còn dư VRAM, thử bỏ activation checkpointing và đo lại. Khi chạm OOM, giảm trần microbatch hoặc độ dài tối đa trước, sau đó tăng gradient accumulation nếu cần giữ lượng dữ liệu trên mỗi optimizer step. Các giá trị này là điểm khởi đầu; chưa đo throughput của lần huấn luyện Moshiko 7B trên A100.
 
+### Đọc peak CUDA memory
+
+Trainer in một dòng `CUDA peak` ngay sau train và sau validation. Trong `metrics.jsonl`, xem `train.peak_cuda_allocated_gib`, `train.peak_cuda_reserved_gib` và hai trường tương ứng dưới `val`. Các trường cùng tên ở cấp epoch là giá trị lớn nhất của hai giai đoạn.
+
+`Allocated` là bộ nhớ tensor PyTorch đang sử dụng ở thời điểm đỉnh. `Reserved` là bộ nhớ cao nhất mà allocator của PyTorch giữ, gồm cả vùng đệm còn giữ lại. Trainer reset bộ đếm mỗi giai đoạn, nên phép đo vẫn tính trọng số và vùng nhớ đã có lúc bắt đầu. Validation có thể kế thừa vùng nhớ đã reserve từ train. Số liệu này đo tiến trình PyTorch, còn `nvidia-smi` có thể báo số khác do CUDA runtime và tiến trình khác. Nếu gặp OOM, `train.log` ghi peak đã quan sát được trước lỗi; giá trị này không gồm phần cấp phát thất bại.
+
 Text loss chỉ tính tại frame mục tiêu, dùng alignment và delay/BOS của Moshiko. Với audio loss, Depformer chạy trên các frame có ít nhất một codebook cần chấm, vẫn truyền gradient về prefix. Loss validation chọn `best.safetensors`. `last.safetensors` là adapter của epoch gần nhất. `training_state.pt` giúp tiếp tục tại ranh giới epoch bằng cùng lệnh với `--resume`. Có thể tăng `--epochs` khi resume; các tham số khác và manifest phải trùng.
 
 ## Đánh giá adapter
