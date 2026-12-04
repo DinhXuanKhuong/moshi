@@ -106,6 +106,15 @@ Trong batch, các hội thoại có độ dài gần nhau được xử lý cùn
 
 Xem `batch_inference.audio_seconds_per_second`, `conversations_per_minute`, `active_frame_fraction` và peak VRAM trong `performance.json`. Thời gian batch gồm mã hóa lịch sử, inference và gom đầu ra của các hội thoại, chưa tính render eSpeak và ghi file. Dùng batch 1 để đo thời gian xử lý từng frame và RTF của đường mặc định.
 
+Thử trên A100 40 GB với checkpoint Moshiko gốc, cùng 16 hội thoại ngắn và `--verify-replay`:
+
+| Batch size tối đa | Giây audio xử lý mỗi giây | Peak allocated (GiB) | Peak reserved (GiB) |
+| --- | ---: | ---: | ---: |
+| 8 | 12,25 | 26,70 | 27,06 |
+| 16 | 17,33 | 38,60 | 38,93 |
+
+Cả hai lần thử đều vượt qua kiểm tra replay trên tất cả frame lịch sử. Batch 16 nhanh hơn khoảng 42% trong lần thử này nhưng gần chạm VRAM của GPU. Khởi đầu **batch 8 khi chạy toàn tập**. Kết quả trên nhóm chọn theo thời lượng ngắn chưa xác lập giới hạn VRAM của các hội thoại dài.
+
 | File | Nội dung |
 | --- | --- |
 | `progress.log` | Tiến độ và lỗi của lần chạy. |
