@@ -1,0 +1,329 @@
+#!/usr/bin/env python3
+"""Generate fixed-context AudioMC responses with the original Moshiko checkpoint."""
+
+import argparse
+from bisect import bisect_right
+import hashlib
+import io
+from itertools import islice
+import json
+import math
+from pathlib import Path
+import re
+import subprocess
+import time
+
+import numpy as np
+import pyarrow.parquet as pq
+from scipy.signal import resample_poly
+import soundfile as sf
+import torch
+from tqdm import tqdm
+
+from audiomc_tts import Espeak
+from moshi.models import LMGen, loaders
+
+
+RATE = 24000
+FRAME = 1920
+FRAME_SECONDS = FRAME / RATE
+RMS_THRESHOLD = 0.01
+GAP_FRAMES = 3
+TAIL_FRAMES = 375
+STOP_SILENCE = 15
+PROTOCOL = "moshiko-audiomc-fixed-espeak-v1"
+MODEL = "kyutai/moshiko-pytorch-bf16"
+
+
+def atomic_json(path, data):
+    temporary = path.with_suffix(".tmp")
+    temporary.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
+    temporary.replace(path)
+
+
+def resample(samples, rate):
+    gcd = math.gcd(rate, RATE)
+    return resample_poly(samples, RATE // gcd, rate // gcd).astype(np.float32)
+
+
+def frames(samples, count=None):
+    needed = math.ceil(len(samples) / FRAME)
+    count = max(needed, count or 0)
+    return np.pad(samples, (0, count * FRAME - len(samples))).reshape(-1, FRAME)
+
+
+def render_turn(transcript, tts, tokenizer, pad, epad):
+    pcm, onsets = tts.render(transcript)
+    waveform = resample(np.frombuffer(pcm, dtype=np.int16).astype(np.float32) / 32768, tts.rate)
+    chars, times = zip(*onsets)
+    tokens = {}
+    next_frame = 0
+    for piece in tokenizer.encode(transcript, out_type="immutable_proto").pieces:
+        # A SentencePiece may include the preceding space. Anchor it to the
+        # first non-whitespace character that it represents.
+        offset = piece.begin + len(piece.surface) - len(piece.surface.lstrip())
+        word = max(0, bisect_right(chars, offset) - 1)
+        target = round(times[word] / (1000 * FRAME_SECONDS))
+        index = max(target, next_frame)
+        if index > next_frame:
+            tokens[index - 1] = epad
+        tokens[index] = piece.id
+        next_frame = index + 1
+    audio = frames(waveform, next_frame)
+    text = np.full(len(audio), pad, dtype=np.int64)
+    for index, token in tokens.items():
+        text[index] = token
+    return audio, text
+
+
+def read_user(blob):
+    samples, rate = sf.read(io.BytesIO(blob["bytes"]), dtype="float32", always_2d=True)
+    if len(samples) == 0:
+        raise ValueError("User audio is empty")
+    return frames(resample(samples.mean(axis=1), rate))
+
+
+def make_timeline(row, tts, tokenizer, pad, epad):
+    user, assistant, text = [], [], []
+    turns = [i for i in range(1, 9) if (row.get(f"user_turn_{i}_audio") or {}).get("bytes")]
+    if not turns or turns != list(range(1, turns[-1] + 1)):
+        raise ValueError(f"Invalid user turn sequence for {row['id']}")
+    gap = np.zeros((GAP_FRAMES, FRAME), dtype=np.float32)
+    for i in turns:
+        audio = read_user(row[f"user_turn_{i}_audio"])
+        if i == turns[-1]:
+            final_user = audio
+            break
+        spoken = row.get(f"assistant_turn_{i}_transcript")
+        if not spoken or not spoken.strip():
+            raise ValueError(f"Missing reference assistant turn {i} for {row['id']}")
+        reply, reply_text = render_turn(spoken.strip(), tts, tokenizer, pad, epad)
+        user.extend([audio, gap, np.zeros_like(reply), gap])
+        assistant.extend([np.zeros_like(audio), gap, reply, gap])
+        text.extend([
+            np.full(len(audio) + len(gap), pad, dtype=np.int64),
+            reply_text, np.full(len(gap), pad, dtype=np.int64),
+        ])
+    history = sum(map(len, user))
+    user.extend([final_user, np.zeros((TAIL_FRAMES, FRAME), dtype=np.float32)])
+    assistant.extend([np.zeros_like(final_user), np.zeros((TAIL_FRAMES, FRAME), dtype=np.float32)])
+    text.append(np.full(len(final_user) + TAIL_FRAMES, pad, dtype=np.int64))
+    return np.concatenate(user), np.concatenate(assistant), np.concatenate(text), history, len(final_user)
+
+
+def speech_mask(pcm):
+    return np.sqrt(np.mean(pcm ** 2, axis=-1)) >= RMS_THRESHOLD
+
+
+def first_speech(active):
+    return next((i for i in range(len(active) - 1) if active[i] and active[i + 1]), None)
+
+
+def delayed_targets(targets, delays, boundary, initial, sentinel):
+    # LMGen generates output frame t at step t + stream_delay. Past
+    # frames crossing the replay boundary are forced one stream at a time.
+    forced = torch.full_like(targets, sentinel)
+    for stream, delay in enumerate(delays):
+        forced[:, stream, :delay] = initial[:, stream, :]
+        forced[:, stream, delay:delay + boundary] = targets[:, stream, :boundary]
+    return forced
+
+
+@torch.no_grad()
+def generate(mimi, gen, tokenizer, timeline, seed):
+    user, assistant, text, boundary, final_length = timeline
+    device = gen.lm_model.device
+    user_voiced = np.flatnonzero(speech_mask(user[boundary:boundary + final_length]))
+    user_end = int(user_voiced[-1]) + 1 if len(user_voiced) else final_length
+    user_end += boundary
+    last_input = boundary + final_length
+    user = torch.from_numpy(user).to(device)
+    assistant = torch.from_numpy(assistant[:boundary].reshape(1, 1, -1)).to(device)
+    text = torch.from_numpy(text).to(device)
+    model = gen.lm_model
+    if boundary:
+        with mimi.streaming(1):
+            assistant_codes = torch.cat(
+                [mimi.encode(chunk) for chunk in assistant.split(FRAME, dim=-1)], dim=-1
+            )
+        if assistant_codes.shape[-1] != boundary:
+            raise RuntimeError("Mimi assistant codes and frame-aligned transcript disagree")
+    else:
+        assistant_codes = torch.empty((1, model.dep_q, 0), device=device, dtype=torch.long)
+    outputs = torch.full((1, model.dep_q + 1, len(user)), model.ungenerated_token_id,
+                         device=device, dtype=torch.long)
+    outputs[0, 0, :boundary] = text[:boundary]
+    outputs[:, 1:, :boundary] = assistant_codes
+    delays = model.delays[:model.dep_q + 1]
+    forced = delayed_targets(outputs, delays, boundary, model._get_initial_token(), model.ungenerated_token_id)
+    pcm, tokens, timings, output_steps, warmup = [], [], [], [], []
+    pad_ids = {model.text_padding_token_id, model.end_of_text_padding_id, tokenizer.bos_id(), tokenizer.eos_id()}
+    torch.manual_seed(seed)
+    spoken = False
+    quiet = 0
+    stopped = False
+    torch.cuda.synchronize(device)
+    start_session = time.perf_counter()
+    with mimi.streaming(1), gen.streaming(1):
+        torch.cuda.synchronize(device)
+        setup = time.perf_counter() - start_session
+        for step in range(len(user)):
+            start = time.perf_counter()
+            if step < 2:
+                if step == 0:
+                    first = mimi.encode(user[0].reshape(1, 1, FRAME))
+                user_codes = first
+            else:
+                user_codes = mimi.encode(user[step - 1].reshape(1, 1, FRAME))
+            output = gen.step(user_codes, forced_tokens=forced[:, :, step])
+            if output is not None:
+                chunk = mimi.decode(output[:, 1:])[0, 0].float().cpu().numpy().copy()
+                token = int(output[0, 0, 0])
+            torch.cuda.synchronize(device)
+            elapsed = time.perf_counter() - start
+            if step < 4:
+                warmup.append(elapsed)
+            elif step >= boundary:
+                timings.append(elapsed)
+            if output is None or step - gen.max_delay < boundary:
+                continue
+            pcm.append(chunk)
+            tokens.append(token)
+            output_steps.append(step)
+            is_active = bool(speech_mask(chunk)) or token not in pad_ids
+            spoken |= is_active
+            quiet = 0 if is_active else quiet + 1
+            if step >= last_input + gen.max_delay and spoken and quiet >= STOP_SILENCE:
+                stopped = True
+                break
+    audio = np.stack(pcm) if pcm else np.empty((0, FRAME), dtype=np.float32)
+    onset = first_speech(speech_mask(audio))
+    response_tokens = [token for token in tokens if token not in pad_ids]
+    onset_step = output_steps[onset] if onset is not None else None
+    return audio.flatten(), {
+        "response": tokenizer.decode(response_tokens).strip(),
+        "response_tokens": len(response_tokens),
+        "history_seconds": boundary * FRAME_SECONDS,
+        "final_user_seconds": final_length * FRAME_SECONDS,
+        "time_to_first_speech_ms": None if onset_step is None else (onset_step - user_end + 1) * FRAME_SECONDS * 1000,
+        "early_speech": onset_step is not None and onset_step + 1 < user_end,
+        "no_audible_response": onset_step is None,
+        "reached_limit": not stopped,
+        "setup_seconds": setup,
+        "warmup_seconds": sum(warmup),
+        "frame_ms": [1000 * elapsed for elapsed in timings],
+        "peak_vram_allocated_bytes": torch.cuda.max_memory_allocated(device),
+        "peak_vram_reserved_bytes": torch.cuda.max_memory_reserved(device),
+    }
+
+
+def dataset_rows(path):
+    for batch in pq.ParquetFile(path).iter_batches(batch_size=4):
+        yield from batch.to_pylist()
+
+
+def percentile(values):
+    if not values:
+        return {"p50": None, "p95": None}
+    p50, p95 = np.percentile(values, [50, 95])
+    return {"p50": float(p50), "p95": float(p95)}
+
+
+def finish(run, records):
+    times = [item for row in records for item in row["frame_ms"]]
+    latencies = [row["time_to_first_speech_ms"] for row in records if row["time_to_first_speech_ms"] is not None]
+    totals = {
+        "conversations": len(records),
+        "frame_processing_ms": percentile(times),
+        "rtf": sum(times) / (1000 * len(times) * FRAME_SECONDS) if times else None,
+        "time_to_first_speech_ms": percentile([value for value in latencies if value >= 0]),
+        "early_speech_count": sum(row["early_speech"] for row in records),
+        "no_audible_response_count": sum(row["no_audible_response"] for row in records),
+        "empty_text_count": sum(not row["response"] for row in records),
+        "reached_limit_count": sum(row["reached_limit"] for row in records),
+        "response_tokens": percentile([row["response_tokens"] for row in records]),
+        "session_setup_seconds": percentile([row["setup_seconds"] for row in records]),
+        "peak_vram_allocated_bytes": max(row["peak_vram_allocated_bytes"] for row in records),
+        "peak_vram_reserved_bytes": max(row["peak_vram_reserved_bytes"] for row in records),
+    }
+    temp = run / "responses.tmp"
+    with temp.open("w") as stream:
+        for row in records:
+            stream.write(json.dumps({"id": row["id"], "response": row["response"]}) + "\n")
+    temp.replace(run / "responses.jsonl")
+    atomic_json(run / "performance.json", totals)
+    print(json.dumps(totals, indent=2))
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("dataset", type=Path)
+    parser.add_argument("checkpoints", type=Path)
+    parser.add_argument("run", type=Path)
+    parser.add_argument("--limit", type=int, help="Run only the first N rows for a smoke check")
+    args = parser.parse_args()
+    if args.limit is not None and args.limit < 1:
+        parser.error("--limit must be positive")
+    total = pq.ParquetFile(args.dataset).metadata.num_rows
+    if total != 452:
+        parser.error(f"Expected the 452-row AudioMC test snapshot, found {total}")
+    resume_total = min(args.limit, total) if args.limit else total
+    device = torch.device("cuda")
+    tts = Espeak()
+    files = [args.checkpoints / name for name in (loaders.MOSHI_NAME, loaders.MIMI_NAME, loaders.TEXT_TOKENIZER_NAME)]
+    hashes = {}
+    for file in tqdm(files, desc="Fingerprinting checkpoint", unit="file"):
+        with file.open("rb") as stream:
+            hashes[file.name] = hashlib.file_digest(stream, "sha256").hexdigest()
+    with args.dataset.open("rb") as stream:
+        dataset_hash = hashlib.file_digest(stream, "sha256").hexdigest()
+    manifest = {
+        "protocol": PROTOCOL, "model": MODEL, "checkpoints": hashes, "dataset_sha256": dataset_hash,
+        "dataset_revision": args.dataset.parent.parent.name, "expected_rows": resume_total,
+        "git_sha": subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip(),
+        "torch": str(torch.__version__), "gpu": torch.cuda.get_device_name(device),
+        "tts": tts.version, "tts_voice": "en-us", "tts_words_per_minute": 155,
+        "sampling": "greedy", "seed": 42, "dtype": "bfloat16",
+        "frame_ms": 1000 * FRAME_SECONDS, "gap_frames": GAP_FRAMES,
+        "tail_frames": TAIL_FRAMES, "stop_silence_frames": STOP_SILENCE,
+        "vad_rms_threshold": RMS_THRESHOLD,
+    }
+    args.run.mkdir(parents=True, exist_ok=True)
+    manifest_path = args.run / "generation_manifest.json"
+    if manifest_path.exists() and json.loads(manifest_path.read_text()) != manifest:
+        raise ValueError("Run directory belongs to different inputs or configuration")
+    atomic_json(manifest_path, manifest)
+    cache = args.run / "conversations"
+    cache.mkdir(exist_ok=True)
+    mimi = gen = tokenizer = None
+    results = []
+    seen = set()
+    for index, row in enumerate(tqdm(islice(dataset_rows(args.dataset), resume_total),
+                                    total=resume_total, desc="Moshiko inference", unit="conversation")):
+        identifier = row["id"]
+        if not re.fullmatch(r"[A-Za-z0-9_-]+", identifier) or identifier in seen:
+            raise ValueError(f"Invalid or duplicate conversation ID {identifier!r}")
+        seen.add(identifier)
+        metadata = cache / f"{identifier}.json"
+        wave = cache / f"{identifier}.wav"
+        if metadata.exists() and wave.exists():
+            results.append(json.loads(metadata.read_text()))
+            continue
+        if gen is None:
+            checkpoint = loaders.CheckpointInfo(*files)
+            mimi = checkpoint.get_mimi(device)
+            gen = LMGen(checkpoint.get_moshi(device, dtype=torch.bfloat16).eval(), use_sampling=False)
+            tokenizer = checkpoint.get_text_tokenizer()
+        timeline = make_timeline(row, tts, tokenizer, gen.lm_model.text_padding_token_id,
+                                 gen.lm_model.end_of_text_padding_id)
+        torch.cuda.reset_peak_memory_stats(device)
+        audio, result = generate(mimi, gen, tokenizer, timeline, 42 + index)
+        sf.write(wave, audio, RATE)
+        result.update(id=identifier, axis=row["axis"])
+        atomic_json(metadata, result)
+        results.append(result)
+    finish(args.run, results)
+
+
+if __name__ == "__main__":
+    main()
