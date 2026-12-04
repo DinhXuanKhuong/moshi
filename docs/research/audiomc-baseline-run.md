@@ -19,7 +19,7 @@ Script mặc định dùng `moshi/.venv/bin/python` trên volume và import mã 
 | Dataset | `datasets/audiomc/90ea11040fd05f41cf433b90f97ada45d847c500/data/test-00000-of-00001.parquet` | `AUDIOMC_PARQUET` |
 | Model, Mimi và tokenizer | `moshiko-trace/checkpoints/` | `AUDIOMC_CHECKPOINTS` |
 | Python inference | `moshi/.venv/bin/python` | `AUDIOMC_PYTHON` |
-| Python và model chấm | Cùng Python, `o4-mini-2025-04-16` | `AUDIOMC_JUDGE_PYTHON`, `AUDIOMC_JUDGE_MODEL` |
+| Python và model chấm | Cùng Python, `gpt-6-luna` | `AUDIOMC_JUDGE_PYTHON`, `AUDIOMC_JUDGE_MODEL` |
 
 ## Chạy và theo dõi tiến độ
 
@@ -48,6 +48,8 @@ bash scripts/run_audiomc.sh judge "$run"
 ```
 
 Có thể dùng `bash scripts/run_audiomc.sh all "$run"` để chạy hai bước liên tiếp. `all` kiểm tra API key và khả năng import package trước khi chạy GPU. API sẽ kiểm tra quyền truy cập model và hạn mức ở lần gọi judge đầu tiên.
+
+Judge mặc định là `gpt-6-luna`. Nếu lần trước gặp HTTP 404 với `o4-mini` và chưa lưu verdict nào, có thể chạy lại ngay trong cùng thư mục. Khi đã có verdict, dùng cùng model để chấm tiếp. Báo tên judge cùng APR/ARS và giữ cùng judge khi so sánh các checkpoint. [Thông tin model và giá](https://developers.openai.com/api/docs/models/gpt-6-luna).
 
 Nếu gián đoạn, chạy lại cùng lệnh với cùng thư mục. Generation dùng lại các hội thoại đã ghi đủ JSON và WAV. Judge tiếp tục từ hội thoại đã chấm xong gần nhất. Manifest đối chiếu checksum, cấu hình và commit. Khi chạy tiếp, giữ checkout ở commit đã chạy trước đó. Nếu muốn đổi cấu hình, dùng thư mục run mới. Script khóa thư mục để hai tiến trình không ghi cùng lúc.
 
