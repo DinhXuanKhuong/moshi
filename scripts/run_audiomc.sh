@@ -2,20 +2,28 @@
 set -euo pipefail
 
 if (( $# < 2 )); then
-    echo "Usage: bash scripts/run_audiomc.sh {generate|judge|all|judge-one} RUN_DIR [options for generate or ID for judge-one]" >&2
+    echo "Usage: bash scripts/run_audiomc.sh {generate|judge|all|judge-one|judge-batch|judge-batch-one} RUN_DIR [options]" >&2
     exit 2
 fi
 stage=$1
 run_dir=$(realpath -m -- "$2")
 shift 2
-case "$stage" in generate|judge|all|judge-one) ;; *) echo "Unknown stage: $stage" >&2; exit 2 ;; esac
-if [[ "$stage" == judge-one ]]; then
-    if (( $# != 1 )) || [[ ! "$1" =~ ^[A-Za-z0-9_-]+$ ]]; then
-        echo "judge-one requires exactly one AudioMC conversation ID" >&2
+case "$stage" in generate|judge|all|judge-one|judge-batch|judge-batch-one) ;; *) echo "Unknown stage: $stage" >&2; exit 2 ;; esac
+if [[ "$stage" == judge-one || "$stage" == judge-batch-one ]]; then
+    if (( $# < 1 )) || [[ ! "$1" =~ ^[A-Za-z0-9_-]+$ ]]; then
+        echo "$stage requires one AudioMC conversation ID" >&2
+        exit 2
+    fi
+    conversation_id=$1
+    shift
+fi
+if [[ "$stage" == judge-batch || "$stage" == judge-batch-one ]]; then
+    if (( $# > 1 )) || { (( $# == 1 )) && [[ "$1" != --retry-failed ]]; }; then
+        echo "$stage accepts only --retry-failed after the required arguments" >&2
         exit 2
     fi
 elif [[ "$stage" != generate ]] && (( $# )); then
-    echo "Generator options such as --limit require the generate stage" >&2
+    echo "Unexpected options for $stage" >&2
     exit 2
 fi
 
@@ -39,11 +47,16 @@ exec > >(tee -a "$run_dir/progress.log") 2>&1
 if [[ "$stage" == generate || "$stage" == all ]]; then
     "$python" scripts/benchmark_audiomc.py "$dataset" "$checkpoints" "$run_dir" "$@"
 fi
-if [[ "$stage" == judge-one ]]; then
-    "$judge_python" scripts/judge_audiomc.py "$dataset" "$run_dir/responses.jsonl" \
-        "$run_dir/api-smoke/$1" --conversation-id "$1" \
-        --model "${AUDIOMC_JUDGE_MODEL:-gpt-6-luna}"
-elif [[ "$stage" != generate ]]; then
-    "$judge_python" scripts/judge_audiomc.py "$dataset" "$run_dir/responses.jsonl" "$run_dir" \
-        --model "${AUDIOMC_JUDGE_MODEL:-gpt-6-luna}"
+if [[ "$stage" != generate ]]; then
+    judge_dir=$run_dir
+    judge_options=()
+    if [[ "$stage" == judge-batch || "$stage" == judge-batch-one ]]; then
+        judge_dir="$run_dir/judge-batch"
+        judge_options+=(--batch "$@")
+    fi
+    if [[ "$stage" == judge-one || "$stage" == judge-batch-one ]]; then
+        judge_dir="$judge_dir/api-smoke/$conversation_id"
+        judge_options+=(--conversation-id "$conversation_id")
+    fi
+    "$judge_python" scripts/judge_audiomc.py "$dataset" "$run_dir/responses.jsonl" "$judge_dir" --model "${AUDIOMC_JUDGE_MODEL:-gpt-6-luna}" "${judge_options[@]}"
 fi
