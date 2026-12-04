@@ -45,6 +45,7 @@ def main():
     parser.add_argument("responses", type=Path, help="JSONL with id and response fields")
     parser.add_argument("output_dir", type=Path, help="New or previously initialized run directory")
     parser.add_argument("--model", default="o4-mini")
+    parser.add_argument("--conversation-id", help="Smoke test the API on one saved nonempty response")
     args = parser.parse_args()
     columns = ["id", "axis", "rubric"]
     columns += [f"user_turn_{i}_transcript" for i in range(1, 9)]
@@ -61,7 +62,17 @@ def main():
     rubric_by_id = {row["id"]: json.loads(row["rubric"]) for row in records}
     if len(records) != 452 or sum(map(len, rubric_by_id.values())) != 1712:
         raise ValueError("Expected the full AudioMC test split (452 conversations, 1712 rubrics)")
-    if len(expected) != len(records) or set(answers) != expected:
+    if len(expected) != len(records):
+        raise ValueError("Dataset IDs must be unique")
+    if args.conversation_id is not None:
+        identifier = args.conversation_id
+        if identifier not in expected or identifier not in answers:
+            parser.error(f"No saved AudioMC response for {identifier}")
+        if not answers[identifier].strip():
+            parser.error(f"Response for {identifier} is empty, so it cannot test the judge API")
+        records = [row for row in records if row["id"] == identifier]
+        expected = {identifier}
+    elif set(answers) != expected:
         raise ValueError("Response IDs must match all dataset IDs exactly")
     fingerprint = hashlib.sha256(args.responses.read_bytes()).hexdigest()
     dataset_hash = hashlib.sha256(json.dumps(records, sort_keys=True).encode()).hexdigest()
@@ -71,6 +82,8 @@ def main():
         "dataset_metadata_sha256": dataset_hash,
         "judge_prompt_sha256": hashlib.sha256(JUDGE_PROMPT.encode()).hexdigest(),
     }
+    if args.conversation_id is not None:
+        metadata["smoke_conversation_id"] = args.conversation_id
     args.output_dir.mkdir(parents=True, exist_ok=True)
     manifest = args.output_dir / "judge_manifest.json"
     if manifest.exists():
@@ -137,6 +150,8 @@ def main():
     for row in finished.values():
         grouped.setdefault(row["axis"], []).append(row)
     summary = {"overall": summarize(list(finished.values())), "by_axis": {axis: summarize(items) for axis, items in sorted(grouped.items())}}
+    if args.conversation_id is not None:
+        summary["scope"] = "single_conversation_api_smoke"
     cue_file = args.dataset.parent.parent / "metadata" / "audio-cue-im.txt"
     if cue_file.is_file():
         memory_ids = {row["id"] for row in grouped.get("INFERENCE_MEMORY", [])}
