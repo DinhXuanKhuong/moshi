@@ -175,6 +175,38 @@ def run_epoch(model, loader, args, device, optimizer=None):
     )
 
 
+CUDA_PEAK_KEYS = ("peak_cuda_allocated_gib", "peak_cuda_reserved_gib")
+
+
+def cuda_peaks(device):
+    return {
+        CUDA_PEAK_KEYS[0]: torch.cuda.max_memory_allocated(device) / 2**30,
+        CUDA_PEAK_KEYS[1]: torch.cuda.max_memory_reserved(device) / 2**30,
+    }
+
+
+def run_phase(model, loader, args, device, optimizer, epoch, label):
+    if device.type != "cuda":
+        return run_epoch(model, loader, args, device, optimizer)
+
+    torch.cuda.synchronize(device)
+    torch.cuda.reset_peak_memory_stats(device)
+    try:
+        metrics = run_epoch(model, loader, args, device, optimizer)
+        torch.cuda.synchronize(device)
+    except torch.cuda.OutOfMemoryError:
+        allocated, reserved = cuda_peaks(device).values()
+        tqdm.write(f"[epoch {epoch} {label}] CUDA OOM | "
+                   f"peak before failure: {allocated:.2f} GiB allocated, {reserved:.2f} GiB reserved")
+        raise
+
+    peaks = cuda_peaks(device)
+    allocated, reserved = peaks.values()
+    tqdm.write(f"[epoch {epoch} {label}] CUDA peak: "
+               f"{allocated:.2f} GiB allocated, {reserved:.2f} GiB reserved")
+    return {**metrics, **peaks}
+
+
 def arguments():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--train", type=Path, required=True, help="Training token manifest JSONL")
@@ -272,11 +304,14 @@ def main():
         raise ValueError("Output directory already contains a run; choose a new directory or --resume")
     config_path.write_text(json.dumps(config, indent=2) + "\n", encoding="utf-8")
     print(f"Training {sum(p.numel() for p in parameters.values()):,} parameters on layers {layers}", flush=True)
+    if device.type == "cuda":
+        gpu = torch.cuda.get_device_properties(device)
+        print(f"CUDA device: {gpu.name}, {gpu.total_memory / 2**30:.2f} GiB total | "
+              f"batch_size={args.batch_size}, batch_frames={args.batch_frames}, "
+              f"grad_accum={args.grad_accum}", flush=True)
     if first_epoch >= args.epochs:
         print("Requested epochs already completed.", flush=True)
     for epoch in range(first_epoch, args.epochs):
-        if device.type == "cuda":
-            torch.cuda.reset_peak_memory_stats(device)
         results = {"epoch": epoch + 1}
         for label, dataset in (("train", train), ("val", validation)):
             batches = bucket_batches(
@@ -286,10 +321,11 @@ def main():
             loader = DataLoader(dataset, batch_sampler=batches, collate_fn=collator,
                                 num_workers=args.workers, pin_memory=device.type == "cuda",
                                 multiprocessing_context="spawn" if args.workers else None)
-            results[label] = run_epoch(model, loader, args, device, optimizer if label == "train" else None)
+            results[label] = run_phase(model, loader, args, device, optimizer if label == "train" else None,
+                                       epoch + 1, label)
         if device.type == "cuda":
-            results["peak_cuda_allocated_gib"] = torch.cuda.max_memory_allocated(device) / 2**30
-            results["peak_cuda_reserved_gib"] = torch.cuda.max_memory_reserved(device) / 2**30
+            for key in CUDA_PEAK_KEYS:
+                results[key] = max(results["train"][key], results["val"][key])
         save_prefix(model, args.output / "last.safetensors", base_sha256=base_hash)
         if results["val"]["loss"] < best_loss:
             best_loss = results["val"]["loss"]
