@@ -2,14 +2,19 @@
 set -euo pipefail
 
 if (( $# < 2 )); then
-    echo "Usage: bash scripts/run_audiomc.sh {generate|judge|all} RUN_DIR [options for generate]" >&2
+    echo "Usage: bash scripts/run_audiomc.sh {generate|judge|all|judge-one} RUN_DIR [options for generate or ID for judge-one]" >&2
     exit 2
 fi
 stage=$1
 run_dir=$(realpath -m -- "$2")
 shift 2
-case "$stage" in generate|judge|all) ;; *) echo "Unknown stage: $stage" >&2; exit 2 ;; esac
-if [[ "$stage" != generate ]] && (( $# )); then
+case "$stage" in generate|judge|all|judge-one) ;; *) echo "Unknown stage: $stage" >&2; exit 2 ;; esac
+if [[ "$stage" == judge-one ]]; then
+    if (( $# != 1 )) || [[ ! "$1" =~ ^[A-Za-z0-9_-]+$ ]]; then
+        echo "judge-one requires exactly one AudioMC conversation ID" >&2
+        exit 2
+    fi
+elif [[ "$stage" != generate ]] && (( $# )); then
     echo "Generator options such as --limit require the generate stage" >&2
     exit 2
 fi
@@ -31,10 +36,14 @@ mkdir -p "$run_dir"
 exec 9>"$run_dir/.run.lock"
 flock -n 9 || { echo "Another benchmark is using $run_dir" >&2; exit 1; }
 exec > >(tee -a "$run_dir/progress.log") 2>&1
-if [[ "$stage" != judge ]]; then
+if [[ "$stage" == generate || "$stage" == all ]]; then
     "$python" scripts/benchmark_audiomc.py "$dataset" "$checkpoints" "$run_dir" "$@"
 fi
-if [[ "$stage" != generate ]]; then
+if [[ "$stage" == judge-one ]]; then
+    "$judge_python" scripts/judge_audiomc.py "$dataset" "$run_dir/responses.jsonl" \
+        "$run_dir/api-smoke/$1" --conversation-id "$1" \
+        --model "${AUDIOMC_JUDGE_MODEL:-o4-mini-2025-04-16}"
+elif [[ "$stage" != generate ]]; then
     "$judge_python" scripts/judge_audiomc.py "$dataset" "$run_dir/responses.jsonl" "$run_dir" \
         --model "${AUDIOMC_JUDGE_MODEL:-o4-mini-2025-04-16}"
 fi
