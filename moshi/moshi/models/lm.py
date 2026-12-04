@@ -667,7 +667,8 @@ class LMGen(StreamingModule[_LMGenState]):
 
     @torch.no_grad()
     def _step(self, input_tokens: torch.Tensor,
-              depformer_replace_tokens: torch.Tensor | None = None
+              depformer_replace_tokens: torch.Tensor | None = None,
+              *, forced_tokens: torch.Tensor | None = None,
               ) -> tuple[torch.Tensor, torch.Tensor] | None:
         state = self._streaming_state
         if state is None:
@@ -743,13 +744,24 @@ class LMGen(StreamingModule[_LMGenState]):
         assert text_token.shape[2] == 1
         assert text_token.shape[1] == 1, "Only one text stream supported."
         text_token = text_token[:, 0, 0]  # shape is [B]
+        forced_audio = None
+        if forced_tokens is not None:
+            if depformer_replace_tokens is not None:
+                raise ValueError("Provide only one form of forced output")
+            if forced_tokens.shape != (B, 1 + lm_model.dep_q):
+                raise ValueError("Expected forced tokens with shape [batch, 1 + dep_q]")
+            forced_text = forced_tokens[:, 0]
+            text_token = torch.where(
+                forced_text == lm_model.ungenerated_token_id, text_token, forced_text
+            )
+            forced_audio = forced_tokens[:, 1:]
         if self.on_text_hook is not None:
             self.on_text_hook(text_token)
         if state.graphed_depth is None:
             audio_tokens = None
         else:
             if depformer_replace_tokens is None:
-                audio_tokens = state.graphed_depth(text_token, transformer_out)
+                audio_tokens = state.graphed_depth(text_token, transformer_out, forced_audio)
             else:
                 assert depformer_replace_tokens.dim() == 3
                 audio_tokens = depformer_replace_tokens.squeeze(-1)
@@ -784,8 +796,10 @@ class LMGen(StreamingModule[_LMGenState]):
 
     @torch.no_grad()
     def step(self, input_tokens: torch.Tensor,
-             depformer_replace_tokens: torch.Tensor | None = None) -> torch.Tensor | None:
-        out = self._step(input_tokens, depformer_replace_tokens)
+             depformer_replace_tokens: torch.Tensor | None = None, *,
+             forced_tokens: torch.Tensor | None = None) -> torch.Tensor | None:
+        """Advance one step, optionally forcing delayed outputs; use -2 to sample a stream."""
+        out = self._step(input_tokens, depformer_replace_tokens, forced_tokens=forced_tokens)
         if out is None:
             return None
         return out[0]
@@ -810,6 +824,7 @@ class LMGen(StreamingModule[_LMGenState]):
         self,
         text_token: torch.Tensor,
         transformer_out: torch.Tensor,
+        forced_audio: torch.Tensor | None = None,
     ) -> torch.Tensor:
         B, = text_token.shape
         B_cfg = B
@@ -838,6 +853,11 @@ class LMGen(StreamingModule[_LMGenState]):
                 )
                 assert next_token.shape == (B, 1, 1)
                 next_token = next_token[:, 0, 0]  # shape is B
+                if forced_audio is not None:
+                    forced = forced_audio[:, cb_index]
+                    next_token = torch.where(
+                        forced == lm_model.ungenerated_token_id, next_token, forced
+                    )
                 depformer_tokens.append(next_token)
                 prev_token = next_token
 
