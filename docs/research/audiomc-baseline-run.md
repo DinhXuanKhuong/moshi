@@ -91,6 +91,21 @@ Scale nạp lịch sử assistant dưới dạng text. Pipeline này nạp cả 
 
 ## Đọc và lưu kết quả
 
+### Thử batch inference
+
+Trên nhánh `codex/moshi-prefix-tuning`, thêm `--batch-size` vào lệnh `generate`. Dùng thư mục mới cho mỗi cấu hình. Ví dụ thử batch 8 với 16 hội thoại, rồi thay 8 bằng 12 hoặc 16 nếu còn đủ VRAM. Nếu gặp OOM, giảm xuống 4.
+
+```bash
+cd /media/volume/RealtimeSpeechLM/moshi-prefix-tuning
+volume=/media/volume/RealtimeSpeechLM
+bash scripts/run_audiomc.sh generate "$volume/runs/audiomc-probe-b8" \
+    --batch-size 8 --limit 16 --verify-replay
+```
+
+Trong batch, các hội thoại có độ dài gần nhau được xử lý cùng nhóm. Replay và điểm dừng vẫn tính theo từng hội thoại. Sampler dùng các số ngẫu nhiên được seed riêng theo ID/vị trí trong dataset và phép lấy mẫu top-k theo phân phối tích lũy. Do thuật toán lấy mẫu của đường batch 1 khác, cùng seed không đảm bảo câu trả lời giống hệt. Để so sánh điểm giữa checkpoint gốc và adapter, chạy cả hai với cùng chế độ và batch size. Để so sánh tốc độ giữa các batch size, dùng cùng nhóm hội thoại và cùng tùy chọn kiểm chứng.
+
+Xem `batch_inference.audio_seconds_per_second`, `conversations_per_minute`, `active_frame_fraction` và peak VRAM trong `performance.json`. Thời gian batch gồm mã hóa lịch sử, inference và gom đầu ra của các hội thoại, chưa tính render eSpeak và ghi file. Dùng batch 1 để đo thời gian xử lý từng frame và RTF của đường mặc định.
+
 | File | Nội dung |
 | --- | --- |
 | `progress.log` | Tiến độ và lỗi của lần chạy. |
