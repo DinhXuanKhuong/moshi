@@ -134,7 +134,7 @@ def delayed_targets(targets, delays, boundary, initial, sentinel):
 
 
 @torch.no_grad()
-def generate(mimi, gen, tokenizer, timeline, seed):
+def generate(mimi, gen, tokenizer, timeline, seed, verify_replay=False):
     user, assistant, text, boundary, final_length = timeline
     device = gen.lm_model.device
     user_voiced = np.flatnonzero(speech_mask(user[boundary:boundary + final_length]))
@@ -181,6 +181,11 @@ def generate(mimi, gen, tokenizer, timeline, seed):
                 user_codes = mimi.encode(user[step - 1].reshape(1, 1, FRAME))
             output = gen.step(user_codes, forced_tokens=forced[:, :, step])
             if output is not None:
+                aligned_frame = step - gen.max_delay
+                if verify_replay and aligned_frame < boundary:
+                    reference = outputs[:, :, aligned_frame:aligned_frame + 1]
+                    if not torch.equal(output, reference):
+                        raise RuntimeError(f"Forced replay mismatch at input frame {aligned_frame}")
                 chunk = mimi.decode(output[:, 1:])[0, 0].float().cpu().numpy().copy()
                 token = int(output[0, 0, 0])
             torch.cuda.synchronize(device)
@@ -265,6 +270,8 @@ def main():
     parser.add_argument("checkpoints", type=Path)
     parser.add_argument("run", type=Path)
     parser.add_argument("--limit", type=int, help="Run only the first N rows for a smoke check")
+    parser.add_argument("--verify-replay", action="store_true",
+                        help="Check every aligned history frame against the forced tokens")
     args = parser.parse_args()
     if args.limit is not None and args.limit < 1:
         parser.error("--limit must be positive")
@@ -287,6 +294,7 @@ def main():
         "git_sha": subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip(),
         "torch": str(torch.__version__), "gpu": torch.cuda.get_device_name(device),
         "tts": tts.version, "tts_voice": "en-us", "tts_words_per_minute": 155,
+        "verify_replay": args.verify_replay,
         "sampling": {"audio_temperature": 0.8, "text_temperature": 0.7,
                      "audio_top_k": 250, "text_top_k": 25},
         "seed": 42, "dtype": "bfloat16",
@@ -323,7 +331,7 @@ def main():
         timeline = make_timeline(row, tts, tokenizer, gen.lm_model.text_padding_token_id,
                                  gen.lm_model.end_of_text_padding_id)
         torch.cuda.reset_peak_memory_stats(device)
-        audio, result = generate(mimi, gen, tokenizer, timeline, 42 + index)
+        audio, result = generate(mimi, gen, tokenizer, timeline, 42 + index, args.verify_replay)
         sf.write(wave, audio, RATE)
         result.update(id=identifier, axis=row["axis"])
         atomic_json(metadata, result)
