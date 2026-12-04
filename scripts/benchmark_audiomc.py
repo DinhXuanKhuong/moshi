@@ -58,7 +58,11 @@ def render_turn(transcript, tts, tokenizer, pad, epad):
     chars, times = zip(*onsets)
     tokens = {}
     next_frame = 0
-    for piece in tokenizer.encode(transcript, out_type="immutable_proto").pieces:
+    try:
+        encoded = tokenizer.encode(transcript, return_type="proto")
+    except TypeError:
+        encoded = tokenizer.encode(transcript, out_type="immutable_proto")
+    for piece in encoded.pieces:
         # A SentencePiece may include the preceding space. Anchor it to the
         # first non-whitespace character that it represents.
         offset = piece.begin + len(piece.surface) - len(piece.surface.lstrip())
