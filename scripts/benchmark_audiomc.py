@@ -99,15 +99,14 @@ def make_timeline(row, tts, tokenizer, pad, epad):
             final_user = audio
             break
         spoken = row.get(f"assistant_turn_{i}_transcript")
-        if not spoken or not spoken.strip():
-            raise ValueError(f"Missing reference assistant turn {i} for {row['id']}")
-        reply, reply_text = render_turn(spoken.strip(), tts, tokenizer, pad, epad)
-        user.extend([audio, gap, np.zeros_like(reply), gap])
-        assistant.extend([np.zeros_like(audio), gap, reply, gap])
-        text.extend([
-            np.full(len(audio) + len(gap), pad, dtype=np.int64),
-            reply_text, np.full(len(gap), pad, dtype=np.int64),
-        ])
+        user.extend([audio, gap])
+        assistant.extend([np.zeros_like(audio), gap])
+        text.append(np.full(len(audio) + len(gap), pad, dtype=np.int64))
+        if spoken and spoken.strip():
+            reply, reply_text = render_turn(spoken.strip(), tts, tokenizer, pad, epad)
+            user.extend([np.zeros_like(reply), gap])
+            assistant.extend([reply, gap])
+            text.extend([reply_text, np.full(len(gap), pad, dtype=np.int64)])
     history = sum(map(len, user))
     user.extend([final_user, np.zeros((TAIL_FRAMES, FRAME), dtype=np.float32)])
     assistant.extend([np.zeros_like(final_user), np.zeros((TAIL_FRAMES, FRAME), dtype=np.float32)])
@@ -269,7 +268,9 @@ def main():
     parser.add_argument("dataset", type=Path)
     parser.add_argument("checkpoints", type=Path)
     parser.add_argument("run", type=Path)
-    parser.add_argument("--limit", type=int, help="Run only the first N rows for a smoke check")
+    subset = parser.add_mutually_exclusive_group()
+    subset.add_argument("--limit", type=int, help="Run only the first N rows for a smoke check")
+    subset.add_argument("--conversation-id", action="append", help="Select a test ID; may be repeated")
     parser.add_argument("--verify-replay", action="store_true",
                         help="Check every aligned history frame against the forced tokens")
     args = parser.parse_args()
@@ -278,7 +279,13 @@ def main():
     total = pq.ParquetFile(args.dataset).metadata.num_rows
     if total != 452:
         parser.error(f"Expected the 452-row AudioMC test snapshot, found {total}")
-    resume_total = min(args.limit, total) if args.limit else total
+    identifiers = pq.read_table(args.dataset, columns=["id"])["id"].to_pylist()
+    if len(set(identifiers)) != total:
+        parser.error("AudioMC conversation IDs must be unique")
+    selected = set(args.conversation_id or [])
+    if selected.difference(identifiers):
+        parser.error("One or more --conversation-id values are absent from the test split")
+    resume_total = len(selected) if selected else min(args.limit or total, total)
     device = torch.device("cuda")
     tts = Espeak()
     files = [args.checkpoints / name for name in (loaders.MOSHI_NAME, loaders.MIMI_NAME, loaders.TEXT_TOKENIZER_NAME)]
@@ -291,6 +298,7 @@ def main():
     manifest = {
         "protocol": PROTOCOL, "model": MODEL, "checkpoints": hashes, "dataset_sha256": dataset_hash,
         "dataset_revision": args.dataset.parent.parent.name, "expected_rows": resume_total,
+        "selected_conversation_ids": sorted(selected),
         "git_sha": subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip(),
         "torch": str(torch.__version__), "gpu": torch.cuda.get_device_name(device),
         "tts": tts.version, "tts_voice": "en-us", "tts_words_per_minute": 155,
@@ -312,8 +320,11 @@ def main():
     mimi = gen = tokenizer = None
     results = []
     seen = set()
-    for index, row in enumerate(tqdm(islice(dataset_rows(args.dataset), resume_total),
-                                    total=resume_total, desc="Moshiko inference", unit="conversation")):
+    rows = enumerate(dataset_rows(args.dataset))
+    if selected:
+        rows = ((index, row) for index, row in rows if row["id"] in selected)
+    for index, row in tqdm(islice(rows, resume_total), total=resume_total,
+                           desc="Moshiko inference", unit="conversation"):
         identifier = row["id"]
         if not re.fullmatch(r"[A-Za-z0-9_-]+", identifier) or identifier in seen:
             raise ValueError(f"Invalid or duplicate conversation ID {identifier!r}")
