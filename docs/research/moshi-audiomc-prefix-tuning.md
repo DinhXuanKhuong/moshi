@@ -2,6 +2,8 @@
 
 **Trạng thái:** Thiết kế kỹ thuật, ngày 04/12/2026. Chưa chạy benchmark hoặc huấn luyện.
 
+Lệnh chạy baseline, giao thức replay đã triển khai, cách theo dõi và đọc kết quả được mô tả trong [hướng dẫn chạy AudioMC](audiomc-baseline-run.md).
+
 **Câu hỏi nghiên cứu:** Với checkpoint [`kyutai/moshiko-pytorch-bf16`](https://huggingface.co/kyutai/moshiko-pytorch-bf16) được đóng băng, prefix K/V học được ở Temporal Transformer có cải thiện khả năng dùng ngữ cảnh trong hội thoại tiếng Anh nhiều lượt, trong khi vẫn giữ được tốc độ và hành vi hội thoại của Moshiko không?
 
 Giả thuyết chính là can thiệp vào Temporal Transformer có thể giúp mô hình áp dụng thông tin đã nghe và duy trì chỉ dẫn. Voice Editing còn phụ thuộc vào việc nhận biết tín hiệu tự sửa trong âm thanh, và Audio-Cue Memory còn phụ thuộc vào codec và khả năng nhận biết tín hiệu phi ngôn ngữ. Phân tích các nhóm này riêng. Kết quả trên AudioMC hỗ trợ kết luận về hội thoại nhiều lượt bằng giọng nói. Phạm vi suy luận tổng quát hoặc chuyển sang tiếng Việt cần đánh giá riêng.
