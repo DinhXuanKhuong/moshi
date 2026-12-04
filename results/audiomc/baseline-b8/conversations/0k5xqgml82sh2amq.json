@@ -1,0 +1,21 @@
+{
+  "response": "Thats correct. Youve got nine people coming to the giving. Thats perfect! So now youve got 10 people coming to the giving. Youve got 10 people including yourself. Thats a good number for a big gathering. Now youveve got plenty of chairs to seat everyone.",
+  "response_tokens": 65,
+  "history_seconds": 87.36,
+  "final_user_seconds": 42.0,
+  "time_to_first_speech_ms": -29760.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1724,
+  "batch_seconds": 80.35060307383537,
+  "batch_slots": 8,
+  "batch_steps": 1853,
+  "peak_vram_allocated_bytes": 28729391104,
+  "peak_vram_reserved_bytes": 29884416000,
+  "id": "0k5xqgml82sh2amq",
+  "axis": "VOICE_EDITING",
+  "batch_id": "hqir109o5xzbpwvh"
+}

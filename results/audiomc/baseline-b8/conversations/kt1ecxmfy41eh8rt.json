@@ -1,0 +1,21 @@
+{
+  "response": "It really depends on your group. If your girlfriend and her friends are into action and romance, I'd think *Band of Outlaws* might be a good choice. If they're into more dramatic stories, then maybe *Contempt* or *Breatheless*",
+  "response_tokens": 60,
+  "history_seconds": 75.28,
+  "final_user_seconds": 3.68,
+  "time_to_first_speech_ms": 880.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1194,
+  "batch_seconds": 79.23551050201058,
+  "batch_slots": 8,
+  "batch_steps": 1826,
+  "peak_vram_allocated_bytes": 28725378560,
+  "peak_vram_reserved_bytes": 29576134656,
+  "id": "kt1ecxmfy41eh8rt",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "jfpo5ab5a6igvay0"
+}

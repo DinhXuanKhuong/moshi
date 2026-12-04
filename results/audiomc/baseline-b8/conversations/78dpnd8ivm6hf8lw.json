@@ -1,0 +1,21 @@
+{
+  "response": "Great! The heart is like the big pump that keeps the blood flowing. It's like the one who starts the cars on the highway. The lungs are like the engines that power the cars, giving them the fuel they need to keep driving. The kidneys are like the checkpoints and the liver is like the service station, helping to filter and process everything.",
+  "response_tokens": 74,
+  "history_seconds": 228.24,
+  "final_user_seconds": 6.5600000000000005,
+  "time_to_first_speech_ms": 2000.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3205,
+  "batch_seconds": 250.09672394301742,
+  "batch_slots": 8,
+  "batch_steps": 5775,
+  "peak_vram_allocated_bytes": 28960957952,
+  "peak_vram_reserved_bytes": 29295116288,
+  "id": "78dpnd8ivm6hf8lw",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "003p0ztngelj6glk"
+}

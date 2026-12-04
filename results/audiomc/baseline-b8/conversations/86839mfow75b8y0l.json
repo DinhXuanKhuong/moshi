@@ -1,0 +1,21 @@
+{
+  "response": "For production choices, the names I mentioned, like Quincy Jones, Max Martin, and Gamble and Huff, have all made significant contributions in that realm. They know how to create an ambiance that enhances the message of the song and makes it more engaging.",
+  "response_tokens": 54,
+  "history_seconds": 170.24,
+  "final_user_seconds": 14.48,
+  "time_to_first_speech_ms": 2400.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2524,
+  "batch_seconds": 248.86500330991112,
+  "batch_slots": 8,
+  "batch_steps": 5730,
+  "peak_vram_allocated_bytes": 28969096704,
+  "peak_vram_reserved_bytes": 29326573568,
+  "id": "86839mfow75b8y0l",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "86839mfow75b8y0l"
+}

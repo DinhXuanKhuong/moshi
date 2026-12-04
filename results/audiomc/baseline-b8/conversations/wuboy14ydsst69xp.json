@@ -1,0 +1,21 @@
+{
+  "response": "It's okay. We're all human,",
+  "response_tokens": 11,
+  "history_seconds": 266.88,
+  "final_user_seconds": 21.52,
+  "time_to_first_speech_ms": -9920.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3607,
+  "batch_seconds": 375.25958104408346,
+  "batch_slots": 8,
+  "batch_steps": 8570,
+  "peak_vram_allocated_bytes": 29151838208,
+  "peak_vram_reserved_bytes": 29884416000,
+  "id": "wuboy14ydsst69xp",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "h76stye6gpnyo979"
+}

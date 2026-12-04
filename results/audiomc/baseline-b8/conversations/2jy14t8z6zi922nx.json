@@ -1,0 +1,21 @@
+{
+  "response": "Sure, try to focus on the best shot for each ball. Also, get used to the hill of the lanes. It's a big factor in how the ball will hook. And don't forget to spin the ball a little. That's what makes the ball hook.",
+  "response_tokens": 58,
+  "history_seconds": 108.4,
+  "final_user_seconds": 11.36,
+  "time_to_first_speech_ms": 1840.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1704,
+  "batch_seconds": 108.86012858198956,
+  "batch_slots": 8,
+  "batch_steps": 2506,
+  "peak_vram_allocated_bytes": 28769067008,
+  "peak_vram_reserved_bytes": 29295116288,
+  "id": "2jy14t8z6zi922nx",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "g5wxolsu609vrz87"
+}

@@ -1,0 +1,21 @@
+{
+  "response": "Perfect! Just make sure to keep it in a nice bottle and serve it chilled. Yes, it sure is! They have a rich history and unique cuisine.",
+  "response_tokens": 33,
+  "history_seconds": 199.76,
+  "final_user_seconds": 22.96,
+  "time_to_first_speech_ms": -5760.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2836,
+  "batch_seconds": 125.33871259400621,
+  "batch_slots": 8,
+  "batch_steps": 2896,
+  "peak_vram_allocated_bytes": 28792276480,
+  "peak_vram_reserved_bytes": 29391585280,
+  "id": "jooydq6od0t9hgvf",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "4lohd1lluiqx1rn6"
+}

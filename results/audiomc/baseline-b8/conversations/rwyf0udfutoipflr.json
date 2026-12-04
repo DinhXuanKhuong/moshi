@@ -1,0 +1,21 @@
+{
+  "response": "I'm glad you're excited! Have fun!",
+  "response_tokens": 12,
+  "history_seconds": 357.76,
+  "final_user_seconds": 23.92,
+  "time_to_first_speech_ms": -14000.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 4773,
+  "batch_seconds": 261.381512115011,
+  "batch_slots": 8,
+  "batch_steps": 6007,
+  "peak_vram_allocated_bytes": 28993275392,
+  "peak_vram_reserved_bytes": 29324476416,
+  "id": "rwyf0udfutoipflr",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "c2om30k69uzxjk3z"
+}

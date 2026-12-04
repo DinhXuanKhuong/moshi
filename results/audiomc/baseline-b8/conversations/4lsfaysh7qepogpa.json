@@ -1,0 +1,21 @@
+{
+  "response": "That’s just the beginning. You’ll see many colors and styles as you move up the ranks. But for now, just focus on learning and having fun.",
+  "response_tokens": 34,
+  "history_seconds": 413.04,
+  "final_user_seconds": 8.16,
+  "time_to_first_speech_ms": 560.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 5407,
+  "batch_seconds": 250.09672394301742,
+  "batch_slots": 8,
+  "batch_steps": 5775,
+  "peak_vram_allocated_bytes": 28960957952,
+  "peak_vram_reserved_bytes": 29295116288,
+  "id": "4lsfaysh7qepogpa",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "003p0ztngelj6glk"
+}

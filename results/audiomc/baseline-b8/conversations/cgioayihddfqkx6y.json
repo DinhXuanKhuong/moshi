@@ -1,0 +1,21 @@
+{
+  "response": "I think it's 100, but I'm not 100%.",
+  "response_tokens": 21,
+  "history_seconds": 117.52,
+  "final_user_seconds": 23.04,
+  "time_to_first_speech_ms": -14000.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1759,
+  "batch_seconds": 115.34963400103152,
+  "batch_slots": 8,
+  "batch_steps": 2671,
+  "peak_vram_allocated_bytes": 28758588416,
+  "peak_vram_reserved_bytes": 29481762816,
+  "id": "cgioayihddfqkx6y",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "rtqdfkhnobqahrqi"
+}

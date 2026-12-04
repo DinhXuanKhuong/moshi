@@ -1,0 +1,21 @@
+{
+  "response": "1. 1,     of the   of a       to the. 1s. the the     . s    of a  more, or the  is a, 1s,  a     so  of a,     the   is   is, but Is of the 0s. 1s,   in the    1s.    s  s.  The          as a  the  estates.   ,  s,  s, a     Is,  the     ofs. 0s, but  the        s.    s.  s  to a s  0s.  event,     a  of           of a          s,   1 is,      s,     to the                s  the  ahs,    s, is is,     s,  , the     to  ins,   the   s to the    s more. thes, thes,  s  ats,   s   s.    s to the s,  a      the      s,      estates,          a   a s     s.  And,    s, likes,  s the  estates    thes are  s,   thes,   is,  thes, its.  is, as the    Is, thes,        s,    ats     ,  s,     the   of,    s,  s,              s at  s,     the       the       the            the       the   or, the     s,  then    in.   a.         is, thes to,  in  is to     the, the    1,   as.    ins,        ors,         in.    the   the,          its,  the,       the.                      is.      s, the        , the   is. the,   the,     the.    a    is, the       the s,  in the    the   the,       the   a                         is  is. 4, is.      estates,0s.   the, and at the   s, as   the,      estates,                   in,           s.           then. 8s,  or, which, and thes.   a,  ings,  thes, thes,       s,  ,  or.  the         as, a                                     a      s,  a           a,     the.   a         ,  s, is also.   s,  to,         is,  0,     ,   s,   the    .      s.   s,        event      the, it. The      1,        of    events,  s   a        s. 0, s,        s,    the,         s       the,      .   is, the        is, 4,   is, s,      as,                  ,  , the   estates,        s, the. 0,     is.       s,   or,     a,      0   s     and.     the,       .  4,  s,   as.   event     s,      as, it,  0.    at,   the.         as.        0       s,     s, the.  0,       the.  44s,    1      estates. The          in,                            the.  The    s,       s, and the.  thes. 10     s  of,     of,             legal,            event.             ,    the  s, the    the.      of.  a,     the,      estates.  1,   estates,      s,  the    of the, the,             s        s.     thes, the,   and the,    the  .    of   is.  the,       1,0s.           s, the.",
+  "response_tokens": 1707,
+  "history_seconds": 690.32,
+  "final_user_seconds": 117.44,
+  "time_to_first_speech_ms": -115680.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": true,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 10472,
+  "batch_seconds": 453.7375982638914,
+  "batch_slots": 8,
+  "batch_steps": 10472,
+  "peak_vram_allocated_bytes": 29249467904,
+  "peak_vram_reserved_bytes": 29878124544,
+  "id": "p1z5zscz3ylmvcnf",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "axhvqws4dmfgto8x"
+}

@@ -1,0 +1,21 @@
+{
+  "response": "I'm sure he'll love it.",
+  "response_tokens": 10,
+  "history_seconds": 241.44,
+  "final_user_seconds": 2.0,
+  "time_to_first_speech_ms": -1280.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3049,
+  "batch_seconds": 467.50689258496277,
+  "batch_slots": 8,
+  "batch_steps": 10800,
+  "peak_vram_allocated_bytes": 29269194240,
+  "peak_vram_reserved_bytes": 29915873280,
+  "id": "0boq8i4qnzc8yqls",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "hq46sca5c507fylq"
+}

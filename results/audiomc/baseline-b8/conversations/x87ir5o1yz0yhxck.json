@@ -1,0 +1,21 @@
+{
+  "response": "They're very high in protein and taste great. It's pretty straightforward. You want to rest your meatballs for at least an hour before cooking them. This allows the flavors to meld and creates a juicier texture. To open the sauce, you can use a wooden spoon. Just be careful.",
+  "response_tokens": 67,
+  "history_seconds": 395.6,
+  "final_user_seconds": 23.04,
+  "time_to_first_speech_ms": -22000.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 5430,
+  "batch_seconds": 525.3022931499872,
+  "batch_slots": 8,
+  "batch_steps": 12022,
+  "peak_vram_allocated_bytes": 29345278464,
+  "peak_vram_reserved_bytes": 30345789440,
+  "id": "x87ir5o1yz0yhxck",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "qgfhsipq20m9j758"
+}

@@ -1,0 +1,21 @@
+{
+  "response": "Sure, I can make it easier for you to understand. Why do you want to wallpaper your bathroom? What's the feeling you're going for? How do you want the wallpaper to interact with the natural light? And what themes are you drawn to? And what wall would you like to paint?",
+  "response_tokens": 62,
+  "history_seconds": 108.4,
+  "final_user_seconds": 5.12,
+  "time_to_first_speech_ms": 240.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1629,
+  "batch_seconds": 104.0213917279616,
+  "batch_slots": 8,
+  "batch_steps": 2401,
+  "peak_vram_allocated_bytes": 28751983616,
+  "peak_vram_reserved_bytes": 30249320448,
+  "id": "g9oj0tzsws3aojxy",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "txo2dzkx8h5rzo0u"
+}

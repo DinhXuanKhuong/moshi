@@ -1,0 +1,21 @@
+{
+  "response": "Sure! Here's what I'd suggest. For the starter, you'll need miso paste, sriracha paste, cucumber, and sesame seeds. For the main course, you'll need chicken, jasmine rice, stir-fried veggies, and sesame oil. For dessert, you'll need matcha powder, sweetened condensed milk, heavy cream, and whipped cream. And for the seasoning, you'll need salt, pepper, and ginger.",
+  "response_tokens": 108,
+  "history_seconds": 92.32000000000001,
+  "final_user_seconds": 10.64,
+  "time_to_first_speech_ms": -480.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1614,
+  "batch_seconds": 104.5779956469778,
+  "batch_slots": 8,
+  "batch_steps": 2406,
+  "peak_vram_allocated_bytes": 28756551168,
+  "peak_vram_reserved_bytes": 29976690688,
+  "id": "0fkw26sddx2s1net",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "4cvmg9ainwg15lgv"
+}

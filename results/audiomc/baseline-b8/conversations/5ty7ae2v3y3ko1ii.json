@@ -1,0 +1,21 @@
+{
+  "response": "Well, theoretically, a pair of shorts could be useful.",
+  "response_tokens": 13,
+  "history_seconds": 87.04,
+  "final_user_seconds": 53.6,
+  "time_to_first_speech_ms": -36880.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1760,
+  "batch_seconds": 79.23551050201058,
+  "batch_slots": 8,
+  "batch_steps": 1826,
+  "peak_vram_allocated_bytes": 28725378560,
+  "peak_vram_reserved_bytes": 29576134656,
+  "id": "5ty7ae2v3y3ko1ii",
+  "axis": "VOICE_EDITING",
+  "batch_id": "jfpo5ab5a6igvay0"
+}

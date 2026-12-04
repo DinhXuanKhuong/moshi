@@ -1,0 +1,21 @@
+{
+  "response": "In the case of a bee landing on you, it's best to calmly walk away, keeping your hands visible and not making sudden movements. Avoid touching the bee, as it could sting. When inspecting the hive, wear protective gear and avoid sudden movements. If a colony seems aggressive, it's best to leave them alone and consider consulting a local beekeeper association for advice.",
+  "response_tokens": 85,
+  "history_seconds": 76.08,
+  "final_user_seconds": 17.52,
+  "time_to_first_speech_ms": -3440.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1401,
+  "batch_seconds": 115.34963400103152,
+  "batch_slots": 8,
+  "batch_steps": 2671,
+  "peak_vram_allocated_bytes": 28758588416,
+  "peak_vram_reserved_bytes": 29481762816,
+  "id": "lw42zkwz0l9yq5wf",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "rtqdfkhnobqahrqi"
+}

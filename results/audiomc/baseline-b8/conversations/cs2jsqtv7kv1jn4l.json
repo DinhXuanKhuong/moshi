@@ -1,0 +1,21 @@
+{
+  "response": "uh. uh, 6 0 3 3,      a                                  I's 1 8 1. 3 1  just           not,    a               0,           but           a               I'm 3      even                  a                                                         just                        a                   the    she's          0                                      other                                 in                                               not                                                              a                                                                   200  in               of the                                         0              a                                                                                                                                                                                                  0      minding                     1               0 0                      the          4,        1            3    just         1  a                               10     not a  1                           '        a              8   0 1,   4                        1  other    20   4            0           1      3        9  01  a",
+  "response_tokens": 1114,
+  "history_seconds": 687.6800000000001,
+  "final_user_seconds": 70.56,
+  "time_to_first_speech_ms": -64960.00000000001,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": true,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 9853,
+  "batch_seconds": 426.88963909004815,
+  "batch_slots": 8,
+  "batch_steps": 9853,
+  "peak_vram_allocated_bytes": 29210618368,
+  "peak_vram_reserved_bytes": 29855055872,
+  "id": "cs2jsqtv7kv1jn4l",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "1tgbtcusv8tmby8x"
+}

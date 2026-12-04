@@ -1,0 +1,21 @@
+{
+  "response": "Yes, now we’re close. Next, we need to pour the beaten eggs over a skillet heated over medium heat. The reason we’re doing this is to have a smooth, seamless finish to the omelette. Let me know when you’re ready to add the salt.",
+  "response_tokens": 60,
+  "history_seconds": 92.32000000000001,
+  "final_user_seconds": 7.2,
+  "time_to_first_speech_ms": 240.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1431,
+  "batch_seconds": 113.98116072290577,
+  "batch_slots": 8,
+  "batch_steps": 2625,
+  "peak_vram_allocated_bytes": 28779499008,
+  "peak_vram_reserved_bytes": 29794238464,
+  "id": "ti1hnwr31p4qvh32",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "jx10og2va1tgc2ji"
+}

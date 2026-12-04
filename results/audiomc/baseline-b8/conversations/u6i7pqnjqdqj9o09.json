@@ -1,0 +1,21 @@
+{
+  "response": "I'd start by researching the four-day workweek trend and its impact on employee productivity and employee happiness. You could also explore the arguments for and against it. Once you have a good understanding of the topic, you could brainstorm some specific examples of how the four-day workweek has worked well.",
+  "response_tokens": 64,
+  "history_seconds": 124.24000000000001,
+  "final_user_seconds": 5.28,
+  "time_to_first_speech_ms": 1120.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1841,
+  "batch_seconds": 94.81226910091937,
+  "batch_slots": 8,
+  "batch_steps": 2186,
+  "peak_vram_allocated_bytes": 28735378432,
+  "peak_vram_reserved_bytes": 29735518208,
+  "id": "u6i7pqnjqdqj9o09",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "0nc5r9ik87fhkza4"
+}

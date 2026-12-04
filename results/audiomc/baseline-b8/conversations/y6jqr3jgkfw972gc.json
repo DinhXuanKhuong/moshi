@@ -1,0 +1,21 @@
+{
+  "response": "b.+.  cross.   full.  then.     .  house, end  above.   . house.  then.    house. . co. -     belts.    end. cross.4. best.  . above.    .  full.   above.  .  and...  house-   .  .   .   and .  belt.   cross -  house. v. full. v.  house.  v.  the  move. full. then.   in. -     . the   move.  . v  full. and. . house. . . .- cross-  and- end.  then, .     .  cross....   .  in  .  .  ... best-  .. move.- .. best.    full....  end.. - . end. forum. sl. move. cross. and. b.. end,   then.  above.  house. -... full.  belt,  then. then, full. . .  b.- the.  house..  and.  and.    des. . house.  end. ... forum.  the.... v.  belt.  belt. full.... . forum. full  above..  .  - end.  above. house. . and... . then. v. ...  . . .4.  forum. ....  and.  rent then. full..  ...  above.  move.  and. above.- forum..... then.. full. .4. . house.  end..   and. . body.  best..  of. belt. .... belt. ...  in. then. b.  forum.  belt- cross.  the....   .  full. . club. . .. belt.  house....  house. .  then. 4..  des.",
+  "response_tokens": 511,
+  "history_seconds": 943.84,
+  "final_user_seconds": 11.040000000000001,
+  "time_to_first_speech_ms": -10080.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": true,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 12311,
+  "batch_seconds": 536.8266668228898,
+  "batch_slots": 8,
+  "batch_steps": 12311,
+  "peak_vram_allocated_bytes": 29364051456,
+  "peak_vram_reserved_bytes": 30414995456,
+  "id": "y6jqr3jgkfw972gc",
+  "axis": "VOICE_EDITING",
+  "batch_id": "bqv163pv4mz6orh9"
+}

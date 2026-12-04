@@ -1,0 +1,21 @@
+{
+  "response": "That’s a good question. If you’re looking for podcasts, I recommend using Spotify. It has a great search function that allows you to filter by genre, topic, or even by a recommendation. That way, you can find what you're looking for.",
+  "response_tokens": 58,
+  "history_seconds": 184.08,
+  "final_user_seconds": 7.44,
+  "time_to_first_speech_ms": 320.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2610,
+  "batch_seconds": 217.8133590540383,
+  "batch_slots": 8,
+  "batch_steps": 5012,
+  "peak_vram_allocated_bytes": 28926709248,
+  "peak_vram_reserved_bytes": 29569843200,
+  "id": "rfpmjh0mwk6u5x1d",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "rfpmjh0mwk6u5x1d"
+}

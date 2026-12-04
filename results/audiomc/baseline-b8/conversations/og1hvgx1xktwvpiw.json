@@ -1,0 +1,21 @@
+{
+  "response": "Yes, I can help you with that. The last chance, that's a classic cocktail, but if you want to try the three equal parts version, you can use a gin, a vermouth, and a spirit of your choice, like rum or tequila. That's a great option too.",
+  "response_tokens": 66,
+  "history_seconds": 194.4,
+  "final_user_seconds": 19.04,
+  "time_to_first_speech_ms": -6080.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2824,
+  "batch_seconds": 171.7247920180671,
+  "batch_slots": 8,
+  "batch_steps": 3972,
+  "peak_vram_allocated_bytes": 28848248832,
+  "peak_vram_reserved_bytes": 30414995456,
+  "id": "og1hvgx1xktwvpiw",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "205p4bxjdx4etluo"
+}

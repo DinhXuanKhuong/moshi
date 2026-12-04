@@ -1,0 +1,21 @@
+{
+  "response": "Reframe it as a question,",
+  "response_tokens": 7,
+  "history_seconds": 32.0,
+  "final_user_seconds": 11.040000000000001,
+  "time_to_first_speech_ms": -800.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 549,
+  "batch_seconds": 104.0213917279616,
+  "batch_slots": 8,
+  "batch_steps": 2401,
+  "peak_vram_allocated_bytes": 28751983616,
+  "peak_vram_reserved_bytes": 30249320448,
+  "id": "txo2dzkx8h5rzo0u",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "txo2dzkx8h5rzo0u"
+}

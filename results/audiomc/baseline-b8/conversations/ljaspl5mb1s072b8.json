@@ -1,0 +1,21 @@
+{
+  "response": "Well, the collapse happened in 1991 when US forces left the country, so it was around the 2000’s. The US left Somalia in 2001 and 1999.",
+  "response_tokens": 48,
+  "history_seconds": 470.56,
+  "final_user_seconds": 7.92,
+  "time_to_first_speech_ms": 560.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 6148,
+  "batch_seconds": 269.56721236696467,
+  "batch_slots": 8,
+  "batch_steps": 6160,
+  "peak_vram_allocated_bytes": 28990510592,
+  "peak_vram_reserved_bytes": 29697769472,
+  "id": "ljaspl5mb1s072b8",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "2ghuwgcuvnxvacfo"
+}

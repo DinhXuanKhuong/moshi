@@ -1,0 +1,21 @@
+{
+  "response": "Alright, first grade: Okay, so for first grade, for first grade, I choose a notepad.",
+  "response_tokens": 23,
+  "history_seconds": 280.08,
+  "final_user_seconds": 40.08,
+  "time_to_first_speech_ms": -27600.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 4028,
+  "batch_seconds": 536.8266668228898,
+  "batch_slots": 8,
+  "batch_steps": 12311,
+  "peak_vram_allocated_bytes": 29364051456,
+  "peak_vram_reserved_bytes": 30414995456,
+  "id": "xxk7ekr27hky8oum",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "bqv163pv4mz6orh9"
+}

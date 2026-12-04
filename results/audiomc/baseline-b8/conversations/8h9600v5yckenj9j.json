@@ -1,0 +1,21 @@
+{
+  "response": "Yeah, that’s a smart idea! You could even put some ice in the bottle to keep it colder. So, the most popular candies for Halloween are candy corn, M&M's, and Twizzlers. They're all pretty classic and loved by many.",
+  "response_tokens": 61,
+  "history_seconds": 348.72,
+  "final_user_seconds": 43.28,
+  "time_to_first_speech_ms": -27840.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 4982,
+  "batch_seconds": 375.25958104408346,
+  "batch_slots": 8,
+  "batch_steps": 8570,
+  "peak_vram_allocated_bytes": 29151838208,
+  "peak_vram_reserved_bytes": 29884416000,
+  "id": "8h9600v5yckenj9j",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "h76stye6gpnyo979"
+}

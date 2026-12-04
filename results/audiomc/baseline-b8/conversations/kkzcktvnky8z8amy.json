@@ -1,0 +1,21 @@
+{
+  "response": "Yes, you're right. He did.",
+  "response_tokens": 10,
+  "history_seconds": 104.64,
+  "final_user_seconds": 20.48,
+  "time_to_first_speech_ms": -1520.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1576,
+  "batch_seconds": 105.25714515079744,
+  "batch_slots": 8,
+  "batch_steps": 2444,
+  "peak_vram_allocated_bytes": 28744576000,
+  "peak_vram_reserved_bytes": 29301407744,
+  "id": "kkzcktvnky8z8amy",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "einxe38ws2pbm1ao"
+}

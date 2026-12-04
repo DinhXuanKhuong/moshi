@@ -1,0 +1,21 @@
+{
+  "response": "Of course! For the stew, you'll need some beef stew meat, onions, carrots, celery, and potatoes. For the flour, you'll need some flour. For the chocolate lava cake, you'll need some good quality chocolate, butter, eggs, and sugar. For the drinks,",
+  "response_tokens": 69,
+  "history_seconds": 158.08,
+  "final_user_seconds": 19.84,
+  "time_to_first_speech_ms": -3520.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2422,
+  "batch_seconds": 108.86012858198956,
+  "batch_slots": 8,
+  "batch_steps": 2506,
+  "peak_vram_allocated_bytes": 28769067008,
+  "peak_vram_reserved_bytes": 29295116288,
+  "id": "hjov1tjkmt9z5pqp",
+  "axis": "VOICE_EDITING",
+  "batch_id": "g5wxolsu609vrz87"
+}

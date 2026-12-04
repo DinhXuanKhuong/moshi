@@ -1,0 +1,21 @@
+{
+  "response": "Sure, I'll do that. At quarterback, you've got Josh Allen. At wide receiver, you've got A.J. Brown. At running back, you've got Christian McCaffrey. At running back, you've got Brock Bowers. And at tight end, you've got Josh Allen.",
+  "response_tokens": 69,
+  "history_seconds": 212.08,
+  "final_user_seconds": 7.68,
+  "time_to_first_speech_ms": 1040.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2962,
+  "batch_seconds": 375.25958104408346,
+  "batch_slots": 8,
+  "batch_steps": 8570,
+  "peak_vram_allocated_bytes": 29151838208,
+  "peak_vram_reserved_bytes": 29884416000,
+  "id": "v31tbge851a1sz9c",
+  "axis": "VOICE_EDITING",
+  "batch_id": "h76stye6gpnyo979"
+}

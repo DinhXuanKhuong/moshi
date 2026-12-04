@@ -1,0 +1,21 @@
+{
+  "response": "Yeah, you're right. It's at 4 PM. Okay. Okay. I've updated the schedule with those changes. For Monday, you've got a 4 PM meeting and your CrossFit session at 4 PM. Tuesday and Wednesday are the same, with your 3 PM meeting and your 2 PM production meeting.",
+  "response_tokens": 73,
+  "history_seconds": 359.76,
+  "final_user_seconds": 27.04,
+  "time_to_first_speech_ms": -14720.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 5038,
+  "batch_seconds": 709.6925297330599,
+  "batch_slots": 8,
+  "batch_steps": 16278,
+  "peak_vram_allocated_bytes": 29611860992,
+  "peak_vram_reserved_bytes": 30274486272,
+  "id": "s89vv3zqc4ivmmqu",
+  "axis": "VOICE_EDITING",
+  "batch_id": "tobya4piuau224hu"
+}

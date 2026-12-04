@@ -1,0 +1,21 @@
+{
+  "response": "Okay, no problem. I'll switch your flight to the 19th in Minneapolis. For the 14th, Spirit has a direct flight in the morning, and for the 19th, there's a direct flight in the afternoon. Shall I book this round trip for you?",
+  "response_tokens": 64,
+  "history_seconds": 216.4,
+  "final_user_seconds": 13.200000000000001,
+  "time_to_first_speech_ms": 160.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3066,
+  "batch_seconds": 248.86500330991112,
+  "batch_slots": 8,
+  "batch_steps": 5730,
+  "peak_vram_allocated_bytes": 28969096704,
+  "peak_vram_reserved_bytes": 29326573568,
+  "id": "qbq85ahccae9qulh",
+  "axis": "VOICE_EDITING",
+  "batch_id": "86839mfow75b8y0l"
+}

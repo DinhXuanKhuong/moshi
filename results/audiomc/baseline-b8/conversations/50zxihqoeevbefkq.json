@@ -1,0 +1,21 @@
+{
+  "response": "Of course, here is a completed shopping list based on your preferences. 1. Ham 2. Scalloped potatoes 3. Roasted asparagus 4. Grape juice for the kids 5. Beverages such as champagne, coffee, and tea 6. Simple dessert like a fruit salad or a cheese platter 7. Decor items such as balloons, hats, and noisemakers",
+  "response_tokens": 90,
+  "history_seconds": 172.0,
+  "final_user_seconds": 4.5600000000000005,
+  "time_to_first_speech_ms": 160.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2537,
+  "batch_seconds": 110.75153880380094,
+  "batch_slots": 8,
+  "batch_steps": 2540,
+  "peak_vram_allocated_bytes": 28760378368,
+  "peak_vram_reserved_bytes": 29571940352,
+  "id": "50zxihqoeevbefkq",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "3mdmwb8k56jw83uy"
+}

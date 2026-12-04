@@ -1,0 +1,21 @@
+{
+  "response": "Sure! That sounds amazing! < *The smoky, hearty flavors of this pizza! ♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪♪�",
+  "response_tokens": 406,
+  "history_seconds": 256.88,
+  "final_user_seconds": 29.84,
+  "time_to_first_speech_ms": -19520.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": true,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3959,
+  "batch_seconds": 272.77952999202535,
+  "batch_slots": 8,
+  "batch_steps": 6286,
+  "peak_vram_allocated_bytes": 29003761152,
+  "peak_vram_reserved_bytes": 29334962176,
+  "id": "yet2594zsicgw5kc",
+  "axis": "VOICE_EDITING",
+  "batch_id": "h73egri2foomrpb6"
+}

@@ -1,0 +1,21 @@
+{
+  "response": "It's definitely important to have a clear skills section. Sure, a formatted skills section should start with a list of categories and then under each category, you should list your top values. Nope, you can't.",
+  "response_tokens": 47,
+  "history_seconds": 366.64,
+  "final_user_seconds": 19.52,
+  "time_to_first_speech_ms": -12960.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 4832,
+  "batch_seconds": 338.9942764248699,
+  "batch_slots": 8,
+  "batch_steps": 7781,
+  "peak_vram_allocated_bytes": 29103191552,
+  "peak_vram_reserved_bytes": 29571940352,
+  "id": "mdgnbyytgu4faejn",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "0a9pem4oqz9ty2fi"
+}

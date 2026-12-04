@@ -1,0 +1,21 @@
+{
+  "response": "Of course, for the eras you mentioned, there's a great book you might find interesting. Absolutely, but it's worth it. I'd say the most sought after book from that era is actually quite affordable. It's a magazine called Weird Science. It's a great read, and it's actually quite affordable.",
+  "response_tokens": 71,
+  "history_seconds": 318.64,
+  "final_user_seconds": 32.96,
+  "time_to_first_speech_ms": -25440.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 4515,
+  "batch_seconds": 487.4635884119198,
+  "batch_slots": 8,
+  "batch_steps": 11205,
+  "peak_vram_allocated_bytes": 29294140928,
+  "peak_vram_reserved_bytes": 30127685632,
+  "id": "f3eqnve7311r9dac",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "f3eqnve7311r9dac"
+}

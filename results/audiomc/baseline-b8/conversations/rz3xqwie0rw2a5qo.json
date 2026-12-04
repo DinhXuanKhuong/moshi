@@ -1,0 +1,21 @@
+{
+  "response": "~~ That’s all there is to it. That’s a complete list for your ladies luncheon. Is there anything else?",
+  "response_tokens": 28,
+  "history_seconds": 263.84000000000003,
+  "final_user_seconds": 21.12,
+  "time_to_first_speech_ms": -1920.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3621,
+  "batch_seconds": 709.6925297330599,
+  "batch_slots": 8,
+  "batch_steps": 16278,
+  "peak_vram_allocated_bytes": 29611860992,
+  "peak_vram_reserved_bytes": 30274486272,
+  "id": "rz3xqwie0rw2a5qo",
+  "axis": "VOICE_EDITING",
+  "batch_id": "tobya4piuau224hu"
+}

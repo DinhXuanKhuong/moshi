@@ -1,0 +1,21 @@
+{
+  "response": "Yes, you're right. Most mirrorless cameras support higher quality video formats. Yes, you can. Mirrorless cameras often have larger sensors than their DSLR counterparts, which allows them to capture more detail and produce better results. But if you're happy with the performance of your DSLR's sensor, there's no reason",
+  "response_tokens": 69,
+  "history_seconds": 109.2,
+  "final_user_seconds": 28.240000000000002,
+  "time_to_first_speech_ms": -13680.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1913,
+  "batch_seconds": 98.84949002205394,
+  "batch_slots": 8,
+  "batch_steps": 2278,
+  "peak_vram_allocated_bytes": 28747477504,
+  "peak_vram_reserved_bytes": 30536630272,
+  "id": "3b05h0cufs29gs0j",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "6azct3oiajqi2bv0"
+}

@@ -1,0 +1,21 @@
+{
+  "response": "Sure. I'll update the plans.",
+  "response_tokens": 9,
+  "history_seconds": 286.8,
+  "final_user_seconds": 25.68,
+  "time_to_first_speech_ms": 240.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3930,
+  "batch_seconds": 453.7375982638914,
+  "batch_slots": 8,
+  "batch_steps": 10472,
+  "peak_vram_allocated_bytes": 29249467904,
+  "peak_vram_reserved_bytes": 29878124544,
+  "id": "qk00ftme69l8n1vs",
+  "axis": "VOICE_EDITING",
+  "batch_id": "axhvqws4dmfgto8x"
+}

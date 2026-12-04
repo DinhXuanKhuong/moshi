@@ -1,0 +1,21 @@
+{
+  "response": "Definitely. You can check out the Erie Canal Center Museum in Lockport. It's a great place to learn about the history and significance of the canal, as well as the locks themselves. You can even take a guided tour of the locks for a closer look.",
+  "response_tokens": 56,
+  "history_seconds": 196.4,
+  "final_user_seconds": 12.4,
+  "time_to_first_speech_ms": 240.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2791,
+  "batch_seconds": 380.80177243007347,
+  "batch_slots": 8,
+  "batch_steps": 8748,
+  "peak_vram_allocated_bytes": 29163779584,
+  "peak_vram_reserved_bytes": 29855055872,
+  "id": "oztbs2kgzcj49w6u",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "oztbs2kgzcj49w6u"
+}

@@ -1,0 +1,21 @@
+{
+  "response": "I'm glad you asked. Here are some great strategies. Yes, I have some really effective tips. are some great ways to keep warm and stay dry. I' glad you asked. Alright, let's go over the list. Yes, for sure.",
+  "response_tokens": 55,
+  "history_seconds": 405.84000000000003,
+  "final_user_seconds": 49.44,
+  "time_to_first_speech_ms": -39760.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 5712,
+  "batch_seconds": 293.4983953491319,
+  "batch_slots": 8,
+  "batch_steps": 6745,
+  "peak_vram_allocated_bytes": 29034808832,
+  "peak_vram_reserved_bytes": 29729226752,
+  "id": "m3j59hwhx9qj1p3j",
+  "axis": "VOICE_EDITING",
+  "batch_id": "m0ka7fxpypas3szk"
+}

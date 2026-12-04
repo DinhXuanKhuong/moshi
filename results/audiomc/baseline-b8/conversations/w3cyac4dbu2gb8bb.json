@@ -1,0 +1,21 @@
+{
+  "response": "Be patient. It's better to wait a few minutes for the weather to clear. Certainly! Taking some deep breaths can help you feel more relaxed. Try to focus on your breaths and let your body relax. It' a great way to calm yourself down.",
+  "response_tokens": 55,
+  "history_seconds": 216.0,
+  "final_user_seconds": 19.92,
+  "time_to_first_speech_ms": -9600.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3088,
+  "batch_seconds": 405.43177065602504,
+  "batch_slots": 8,
+  "batch_steps": 9356,
+  "peak_vram_allocated_bytes": 29178801664,
+  "peak_vram_reserved_bytes": 29976690688,
+  "id": "w3cyac4dbu2gb8bb",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "0c279b8w6dvaf67m"
+}

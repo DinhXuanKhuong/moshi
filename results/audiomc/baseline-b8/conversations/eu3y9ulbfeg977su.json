@@ -1,0 +1,21 @@
+{
+  "response": "That’s another good idea, I like that! It makes sense. It gives people incentive to come back for smaller items, while still giving them incentives for bigger purchases. It also helps you manage your inventory better. I like that.",
+  "response_tokens": 49,
+  "history_seconds": 245.04,
+  "final_user_seconds": 39.04,
+  "time_to_first_speech_ms": -22720.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3708,
+  "batch_seconds": 623.6371312239207,
+  "batch_slots": 8,
+  "batch_steps": 14401,
+  "peak_vram_allocated_bytes": 29495162368,
+  "peak_vram_reserved_bytes": 30536630272,
+  "id": "eu3y9ulbfeg977su",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "wllcauaxddxjc6dv"
+}

@@ -1,0 +1,21 @@
+{
+  "response": "For the very old letters, the main concern is keeping them from getting too wet or exposed to acidic materials. stor age is key, but if you need to handle them, try to use acid free gloves and tools. ods and paper clips can dissolve over time.",
+  "response_tokens": 59,
+  "history_seconds": 179.92000000000002,
+  "final_user_seconds": 21.52,
+  "time_to_first_speech_ms": 240.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2716,
+  "batch_seconds": 117.86653936794028,
+  "batch_slots": 8,
+  "batch_steps": 2725,
+  "peak_vram_allocated_bytes": 28773838336,
+  "peak_vram_reserved_bytes": 30127685632,
+  "id": "79lkgsuam7tb5k8r",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "nyhoneqeox27nb6e"
+}

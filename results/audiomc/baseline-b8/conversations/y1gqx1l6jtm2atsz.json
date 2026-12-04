@@ -1,0 +1,21 @@
+{
+  "response": "No problem, I'll do that.",
+  "response_tokens": 9,
+  "history_seconds": 160.56,
+  "final_user_seconds": 15.280000000000001,
+  "time_to_first_speech_ms": 240.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2228,
+  "batch_seconds": 104.48902597907,
+  "batch_slots": 8,
+  "batch_steps": 2395,
+  "peak_vram_allocated_bytes": 28764869632,
+  "peak_vram_reserved_bytes": 29697769472,
+  "id": "y1gqx1l6jtm2atsz",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "ztgq2c1m43esyku0"
+}

@@ -1,0 +1,21 @@
+{
+  "response": "You're right. He is a must. You're right. Yeah, you're right. I didn't say she wasn't a famous athlete. She's just not the top five.",
+  "response_tokens": 44,
+  "history_seconds": 53.68,
+  "final_user_seconds": 72.8,
+  "time_to_first_speech_ms": -56400.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1583,
+  "batch_seconds": 115.48025951301679,
+  "batch_slots": 8,
+  "batch_steps": 2656,
+  "peak_vram_allocated_bytes": 28777647104,
+  "peak_vram_reserved_bytes": 29334962176,
+  "id": "zpyyon2dvwrh1znl",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "ifsy9f6m9boyhgvb"
+}

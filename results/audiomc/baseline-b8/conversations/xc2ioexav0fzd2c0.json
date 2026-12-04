@@ -1,0 +1,21 @@
+{
+  "response": "No problem. The second date was about the Emancipation Proclamation and the Constitution.",
+  "response_tokens": 20,
+  "history_seconds": 230.4,
+  "final_user_seconds": 32.480000000000004,
+  "time_to_first_speech_ms": -2720.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3344,
+  "batch_seconds": 272.77952999202535,
+  "batch_slots": 8,
+  "batch_steps": 6286,
+  "peak_vram_allocated_bytes": 29003761152,
+  "peak_vram_reserved_bytes": 29334962176,
+  "id": "xc2ioexav0fzd2c0",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "h73egri2foomrpb6"
+}

@@ -1,0 +1,21 @@
+{
+  "response": "That's correct, but his connection to Nietzsche is still strong. Yes, exactly. That's correct. *Hofting's work, *A Resonance of Truth*,",
+  "response_tokens": 43,
+  "history_seconds": 118.96000000000001,
+  "final_user_seconds": 32.72,
+  "time_to_first_speech_ms": -25360.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1917,
+  "batch_seconds": 269.56721236696467,
+  "batch_slots": 8,
+  "batch_steps": 6160,
+  "peak_vram_allocated_bytes": 28990510592,
+  "peak_vram_reserved_bytes": 29697769472,
+  "id": "2ghuwgcuvnxvacfo",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "2ghuwgcuvnxvacfo"
+}

@@ -1,0 +1,21 @@
+{
+  "response": "`Edward Munch is a famous Norwegian artist known for his expressionist paintings. Yes, he's covered in the novel `A Sour Fless by Iris Murdoch, and in the film `A Sour Fless` by Woody Allen.",
+  "response_tokens": 55,
+  "history_seconds": 158.24,
+  "final_user_seconds": 22.080000000000002,
+  "time_to_first_speech_ms": -6400.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2363,
+  "batch_seconds": 109.89531523105688,
+  "batch_slots": 8,
+  "batch_steps": 2549,
+  "peak_vram_allocated_bytes": 28774930944,
+  "peak_vram_reserved_bytes": 29678895104,
+  "id": "kjx6bqgi2tqusf1x",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "vxl0w052qh5jpd44"
+}

@@ -1,0 +1,21 @@
+{
+  "response": "That's okay. It's not unusual to have a blockage that deep. The best advice would be to use a combination of pressure and time. Start by applying pressure to the drain with your plunger, then release the pressure and let it sit for a few minutes.",
+  "response_tokens": 57,
+  "history_seconds": 167.6,
+  "final_user_seconds": 16.48,
+  "time_to_first_speech_ms": -1280.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2481,
+  "batch_seconds": 153.9496254560072,
+  "batch_slots": 8,
+  "batch_steps": 3525,
+  "peak_vram_allocated_bytes": 28830086144,
+  "peak_vram_reserved_bytes": 29540483072,
+  "id": "7l9jk8vc7n0tkxed",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "rjl1zsla2uuxj4pg"
+}

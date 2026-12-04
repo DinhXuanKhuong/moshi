@@ -1,0 +1,21 @@
+{
+  "response": "Ride safe. In the rain, always keep your bike's brakes working properly. If they're wet, they might not work as well. Be careful of potholes and puddles. They can cause your ride to be unstable. And try to ride in",
+  "response_tokens": 56,
+  "history_seconds": 82.24,
+  "final_user_seconds": 7.12,
+  "time_to_first_speech_ms": 240.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1316,
+  "batch_seconds": 109.89531523105688,
+  "batch_slots": 8,
+  "batch_steps": 2549,
+  "peak_vram_allocated_bytes": 28774930944,
+  "peak_vram_reserved_bytes": 29678895104,
+  "id": "vxl0w052qh5jpd44",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "vxl0w052qh5jpd44"
+}

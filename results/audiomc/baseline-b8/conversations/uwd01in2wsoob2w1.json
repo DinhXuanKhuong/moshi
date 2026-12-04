@@ -1,0 +1,21 @@
+{
+  "response": "Sounds good, so here's our updated list: Alright, so here’s how it looks now:",
+  "response_tokens": 23,
+  "history_seconds": 78.64,
+  "final_user_seconds": 43.92,
+  "time_to_first_speech_ms": -26880.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1534,
+  "batch_seconds": 92.15369580499828,
+  "batch_slots": 8,
+  "batch_steps": 2104,
+  "peak_vram_allocated_bytes": 28743303680,
+  "peak_vram_reserved_bytes": 29859250176,
+  "id": "uwd01in2wsoob2w1",
+  "axis": "VOICE_EDITING",
+  "batch_id": "y7csy46wrhl7yxh5"
+}

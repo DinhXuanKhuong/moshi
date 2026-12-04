@@ -1,0 +1,21 @@
+{
+  "response": "You could start with this:",
+  "response_tokens": 6,
+  "history_seconds": 125.36,
+  "final_user_seconds": 21.36,
+  "time_to_first_speech_ms": -3840.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1836,
+  "batch_seconds": 113.98116072290577,
+  "batch_slots": 8,
+  "batch_steps": 2625,
+  "peak_vram_allocated_bytes": 28779499008,
+  "peak_vram_reserved_bytes": 29794238464,
+  "id": "2szb3i50pv7yiov0",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "jx10og2va1tgc2ji"
+}

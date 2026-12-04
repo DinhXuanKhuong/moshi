@@ -1,0 +1,21 @@
+{
+  "response": "Of course. Don't worry about it. I'm here to help. Let's go through them one by one.",
+  "response_tokens": 27,
+  "history_seconds": 249.04,
+  "final_user_seconds": 21.76,
+  "time_to_first_speech_ms": -6160.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3453,
+  "batch_seconds": 380.80177243007347,
+  "batch_slots": 8,
+  "batch_steps": 8748,
+  "peak_vram_allocated_bytes": 29163779584,
+  "peak_vram_reserved_bytes": 29855055872,
+  "id": "7maxa0ocp2seu1r6",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "oztbs2kgzcj49w6u"
+}

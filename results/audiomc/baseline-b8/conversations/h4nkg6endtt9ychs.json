@@ -1,0 +1,21 @@
+{
+  "response": "Sure, here's the list: s good luck with your first trip. And don't forget to have fun!",
+  "response_tokens": 26,
+  "history_seconds": 378.32,
+  "final_user_seconds": 17.76,
+  "time_to_first_speech_ms": -2800.0000000000005,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 5003,
+  "batch_seconds": 217.8133590540383,
+  "batch_slots": 8,
+  "batch_steps": 5012,
+  "peak_vram_allocated_bytes": 28926709248,
+  "peak_vram_reserved_bytes": 29569843200,
+  "id": "h4nkg6endtt9ychs",
+  "axis": "VOICE_EDITING",
+  "batch_id": "rfpmjh0mwk6u5x1d"
+}

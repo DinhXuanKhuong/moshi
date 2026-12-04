@@ -1,0 +1,21 @@
+{
+  "response": "I'd say a quick pasta dish would be a good choice. Maybe something like a pasta salad with a lemon vinaigrette dressing. It's a simple, healthy option that you can both enjoy, and it's also easy to adjust if she prefers a different flavor.",
+  "response_tokens": 61,
+  "history_seconds": 130.16,
+  "final_user_seconds": 16.240000000000002,
+  "time_to_first_speech_ms": 0.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2020,
+  "batch_seconds": 104.48902597907,
+  "batch_slots": 8,
+  "batch_steps": 2395,
+  "peak_vram_allocated_bytes": 28764869632,
+  "peak_vram_reserved_bytes": 29697769472,
+  "id": "lajq2eoiljnmqxhs",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "ztgq2c1m43esyku0"
+}

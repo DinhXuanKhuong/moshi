@@ -1,0 +1,21 @@
+{
+  "response": "That was a bit of both. It was a piece called In the Realm of the Wind by Richard Strauss.",
+  "response_tokens": 23,
+  "history_seconds": 200.8,
+  "final_user_seconds": 11.28,
+  "time_to_first_speech_ms": 960.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2740,
+  "batch_seconds": 380.80177243007347,
+  "batch_slots": 8,
+  "batch_steps": 8748,
+  "peak_vram_allocated_bytes": 29163779584,
+  "peak_vram_reserved_bytes": 29855055872,
+  "id": "ys1s9eya1foqx6m5",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "oztbs2kgzcj49w6u"
+}

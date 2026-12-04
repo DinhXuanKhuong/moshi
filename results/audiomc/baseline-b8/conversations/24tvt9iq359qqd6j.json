@@ -1,0 +1,21 @@
+{
+  "response": "For the nylons, you need to handle them with care. Okay, For the polyester or nylon, you can wash them in gentle detergent.",
+  "response_tokens": 30,
+  "history_seconds": 287.28000000000003,
+  "final_user_seconds": 31.92,
+  "time_to_first_speech_ms": -25760.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3992,
+  "batch_seconds": 174.5997055771295,
+  "batch_slots": 8,
+  "batch_steps": 4006,
+  "peak_vram_allocated_bytes": 28865604096,
+  "peak_vram_reserved_bytes": 29571940352,
+  "id": "24tvt9iq359qqd6j",
+  "axis": "VOICE_EDITING",
+  "batch_id": "r0ax3h0l0zf6ikr1"
+}

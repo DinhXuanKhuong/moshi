@@ -1,0 +1,21 @@
+{
+  "response": "Alright, so heres the new schedule for you with the updated flight information. On Tuesday, you take the day off, you'll shop for socks starting at ten-thirty in the morning, and your barbershop appointment is at eleven-thirty. That way, you'll have the afternoon free. The next day...",
+  "response_tokens": 74,
+  "history_seconds": 212.32,
+  "final_user_seconds": 37.52,
+  "time_to_first_speech_ms": 1040.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3365,
+  "batch_seconds": 266.79863648302853,
+  "batch_slots": 8,
+  "batch_steps": 6138,
+  "peak_vram_allocated_bytes": 29001664000,
+  "peak_vram_reserved_bytes": 29332865024,
+  "id": "cvy3gl163thnenmp",
+  "axis": "VOICE_EDITING",
+  "batch_id": "tfl8xnoowkvqbmxc"
+}

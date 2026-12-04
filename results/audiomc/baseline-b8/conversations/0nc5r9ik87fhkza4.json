@@ -1,0 +1,21 @@
+{
+  "response": "A wash-and-go is a hairstyle where you wash your hair and then style it without using any products. It's easy and quick to do, and it gives your hair a clean, fresh look.",
+  "response_tokens": 44,
+  "history_seconds": 89.28,
+  "final_user_seconds": 4.96,
+  "time_to_first_speech_ms": 880.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1311,
+  "batch_seconds": 94.81226910091937,
+  "batch_slots": 8,
+  "batch_steps": 2186,
+  "peak_vram_allocated_bytes": 28735378432,
+  "peak_vram_reserved_bytes": 29735518208,
+  "id": "0nc5r9ik87fhkza4",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "0nc5r9ik87fhkza4"
+}

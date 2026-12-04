@@ -1,0 +1,21 @@
+{
+  "response": "I would say it’s the total calorie balance, meaning if someone is eating more calories than they're",
+  "response_tokens": 23,
+  "history_seconds": 284.72,
+  "final_user_seconds": 10.0,
+  "time_to_first_speech_ms": 1840.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3781,
+  "batch_seconds": 266.79863648302853,
+  "batch_slots": 8,
+  "batch_steps": 6138,
+  "peak_vram_allocated_bytes": 29001664000,
+  "peak_vram_reserved_bytes": 29332865024,
+  "id": "8gks1xxczhiodyf7",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "tfl8xnoowkvqbmxc"
+}

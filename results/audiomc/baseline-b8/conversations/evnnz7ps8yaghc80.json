@@ -1,0 +1,21 @@
+{
+  "response": "That's a great idea!",
+  "response_tokens": 7,
+  "history_seconds": 169.76,
+  "final_user_seconds": 26.16,
+  "time_to_first_speech_ms": -11040.000000000002,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2451,
+  "batch_seconds": 108.86012858198956,
+  "batch_slots": 8,
+  "batch_steps": 2506,
+  "peak_vram_allocated_bytes": 28769067008,
+  "peak_vram_reserved_bytes": 29295116288,
+  "id": "evnnz7ps8yaghc80",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "g5wxolsu609vrz87"
+}

@@ -1,0 +1,21 @@
+{
+  "response": "Study abroad tip: The most popular genre of music in the world is pop, and the most popular sport is soccer. It's always good to check local news and events listings to get an idea of party safety.",
+  "response_tokens": 45,
+  "history_seconds": 119.60000000000001,
+  "final_user_seconds": 9.36,
+  "time_to_first_speech_ms": 1040.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1780,
+  "batch_seconds": 104.5779956469778,
+  "batch_slots": 8,
+  "batch_steps": 2406,
+  "peak_vram_allocated_bytes": 28756551168,
+  "peak_vram_reserved_bytes": 29976690688,
+  "id": "eou76nrp7b8ekrbb",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "4cvmg9ainwg15lgv"
+}

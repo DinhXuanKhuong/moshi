@@ -1,0 +1,21 @@
+{
+  "response": "I've put broccoli in the list. Right, now your list has frozen salmon, spaghetti, pesto, parmesan, four granola bars, two bags of popcorn, one bag of mushrooms, and broccoli.",
+  "response_tokens": 55,
+  "history_seconds": 152.24,
+  "final_user_seconds": 11.76,
+  "time_to_first_speech_ms": 160.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2239,
+  "batch_seconds": 171.7247920180671,
+  "batch_slots": 8,
+  "batch_steps": 3972,
+  "peak_vram_allocated_bytes": 28848248832,
+  "peak_vram_reserved_bytes": 30414995456,
+  "id": "h34kmic3fslavjy7",
+  "axis": "VOICE_EDITING",
+  "batch_id": "205p4bxjdx4etluo"
+}

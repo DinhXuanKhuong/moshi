@@ -1,0 +1,21 @@
+{
+  "response": "Now what comes after it's simmering?",
+  "response_tokens": 12,
+  "history_seconds": 189.6,
+  "final_user_seconds": 3.92,
+  "time_to_first_speech_ms": -2960.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2421,
+  "batch_seconds": 125.33871259400621,
+  "batch_slots": 8,
+  "batch_steps": 2896,
+  "peak_vram_allocated_bytes": 28792276480,
+  "peak_vram_reserved_bytes": 29391585280,
+  "id": "17w81rmvbjs1ywlu",
+  "axis": "VOICE_EDITING",
+  "batch_id": "4lohd1lluiqx1rn6"
+}

@@ -1,0 +1,21 @@
+{
+  "response": "For the chicks, you should use bedding that will keep them dry and clean. I'd recommend using pine or cedar shavings. They're aromatic, natural, and won't cause any health issues for the chicks.",
+  "response_tokens": 52,
+  "history_seconds": 176.08,
+  "final_user_seconds": 9.92,
+  "time_to_first_speech_ms": 240.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2478,
+  "batch_seconds": 110.75153880380094,
+  "batch_slots": 8,
+  "batch_steps": 2540,
+  "peak_vram_allocated_bytes": 28760378368,
+  "peak_vram_reserved_bytes": 29571940352,
+  "id": "vjidcg8gegg90a6q",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "3mdmwb8k56jw83uy"
+}

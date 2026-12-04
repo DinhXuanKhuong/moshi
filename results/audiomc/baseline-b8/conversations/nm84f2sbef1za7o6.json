@@ -1,0 +1,21 @@
+{
+  "response": "I' hear you out.",
+  "response_tokens": 6,
+  "history_seconds": 479.04,
+  "final_user_seconds": 14.72,
+  "time_to_first_speech_ms": 6800.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 6278,
+  "batch_seconds": 272.77952999202535,
+  "batch_slots": 8,
+  "batch_steps": 6286,
+  "peak_vram_allocated_bytes": 29003761152,
+  "peak_vram_reserved_bytes": 29334962176,
+  "id": "nm84f2sbef1za7o6",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "h73egri2foomrpb6"
+}

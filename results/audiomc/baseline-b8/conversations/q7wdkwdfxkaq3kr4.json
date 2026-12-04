@@ -1,0 +1,21 @@
+{
+  "response": "Ronaldo has scored over 750 goals, while Messi has over 700, and Bican scored over 700 as well.",
+  "response_tokens": 32,
+  "history_seconds": 64.72,
+  "final_user_seconds": 7.76,
+  "time_to_first_speech_ms": 160.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1017,
+  "batch_seconds": 98.93249391298741,
+  "batch_slots": 8,
+  "batch_steps": 2273,
+  "peak_vram_allocated_bytes": 28748649984,
+  "peak_vram_reserved_bytes": 30345789440,
+  "id": "q7wdkwdfxkaq3kr4",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "o0iqqj4090dmty1j"
+}

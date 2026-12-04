@@ -1,0 +1,21 @@
+{
+  "response": "Well, since you're a beginner, I'd recommend using a tuner app to start. It's the most efficient way to learn how to tune your guitar. Once you get the hang of it, you can move on to using a tuner device.",
+  "response_tokens": 55,
+  "history_seconds": 201.92000000000002,
+  "final_user_seconds": 3.36,
+  "time_to_first_speech_ms": 640.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2738,
+  "batch_seconds": 261.381512115011,
+  "batch_slots": 8,
+  "batch_steps": 6007,
+  "peak_vram_allocated_bytes": 28993275392,
+  "peak_vram_reserved_bytes": 29324476416,
+  "id": "7tjdfe392g3t3db1",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "c2om30k69uzxjk3z"
+}

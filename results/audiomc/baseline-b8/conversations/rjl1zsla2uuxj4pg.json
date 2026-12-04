@@ -1,0 +1,21 @@
+{
+  "response": "No, it's not necessary. Your cat will be happy with what you have. Sure. Be sure to provide a non slip mat for their food bowl, and a non slip mat for their water fountain. And of course, a comfy bed to rest in.",
+  "response_tokens": 57,
+  "history_seconds": 133.44,
+  "final_user_seconds": 21.12,
+  "time_to_first_speech_ms": -7520.000000000001,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2048,
+  "batch_seconds": 153.9496254560072,
+  "batch_slots": 8,
+  "batch_steps": 3525,
+  "peak_vram_allocated_bytes": 28830086144,
+  "peak_vram_reserved_bytes": 29540483072,
+  "id": "rjl1zsla2uuxj4pg",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "rjl1zsla2uuxj4pg"
+}

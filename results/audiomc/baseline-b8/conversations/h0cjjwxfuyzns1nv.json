@@ -1,0 +1,21 @@
+{
+  "response": "Understood. I've added three gallons of polyurethane and two sanding blocks to your list. I've removed the un sticky tape and added three more to your list. Your list now includes three tape, three rollers, three tape, six gallons of gloss, three rollers, three roller frames, four rolls of painter's tape, three rolls of sanding blocks, three brushes for polyurethane, five gallons of polyurethane.",
+  "response_tokens": 102,
+  "history_seconds": 189.44,
+  "final_user_seconds": 36.24,
+  "time_to_first_speech_ms": -18560.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3044,
+  "batch_seconds": 132.02842037705705,
+  "batch_slots": 8,
+  "batch_steps": 3051,
+  "peak_vram_allocated_bytes": 28792802816,
+  "peak_vram_reserved_bytes": 29397876736,
+  "id": "h0cjjwxfuyzns1nv",
+  "axis": "VOICE_EDITING",
+  "batch_id": "qqnx4j269p1gtwfc"
+}

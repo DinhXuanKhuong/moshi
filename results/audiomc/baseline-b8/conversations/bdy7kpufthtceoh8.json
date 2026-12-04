@@ -1,0 +1,21 @@
+{
+  "response": "Okay, you've got Busch Gardens, visit with family, blue crab and boiled peanuts, Harbor Island, seeing family, blue crab and boiled peanuts, visiting your cousins in Orlando, and visiting your friend in Miami. Is that it?",
+  "response_tokens": 53,
+  "history_seconds": 249.68,
+  "final_user_seconds": 3.92,
+  "time_to_first_speech_ms": 0.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3365,
+  "batch_seconds": 250.09672394301742,
+  "batch_slots": 8,
+  "batch_steps": 5775,
+  "peak_vram_allocated_bytes": 28960957952,
+  "peak_vram_reserved_bytes": 29295116288,
+  "id": "bdy7kpufthtceoh8",
+  "axis": "VOICE_EDITING",
+  "batch_id": "003p0ztngelj6glk"
+}

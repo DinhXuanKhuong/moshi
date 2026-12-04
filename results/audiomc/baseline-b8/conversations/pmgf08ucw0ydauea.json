@@ -1,0 +1,21 @@
+{
+  "response": "Well, it's all about finding a balance. You could try reminding him that he's not really Spider-Man. Or maybe invest in some safety harnesses around the house. But for now, let's focus on your training and nutrition for your marathon. You'll get the benefit of carb-loading when the time comes.",
+  "response_tokens": 72,
+  "history_seconds": 196.4,
+  "final_user_seconds": 30.080000000000002,
+  "time_to_first_speech_ms": -12560.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3047,
+  "batch_seconds": 132.02842037705705,
+  "batch_slots": 8,
+  "batch_steps": 3051,
+  "peak_vram_allocated_bytes": 28792802816,
+  "peak_vram_reserved_bytes": 29397876736,
+  "id": "pmgf08ucw0ydauea",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "qqnx4j269p1gtwfc"
+}

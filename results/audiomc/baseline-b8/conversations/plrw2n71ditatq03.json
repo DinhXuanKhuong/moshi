@@ -1,0 +1,21 @@
+{
+  "response": "Just to confirm, you want a steak frites, and the French onion soup with the additional shrimp. No problem. I've updated your order with the new substitutions. The pan-fried dumplings with shrimp are ordered in. The French onion soup is ordered back in. The steak frites are ordered in, and the grilled chicken breast is ordered in.",
+  "response_tokens": 78,
+  "history_seconds": 310.48,
+  "final_user_seconds": 22.8,
+  "time_to_first_speech_ms": -13120.000000000002,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 4360,
+  "batch_seconds": 289.18486334290355,
+  "batch_slots": 8,
+  "batch_steps": 6609,
+  "peak_vram_allocated_bytes": 29029590528,
+  "peak_vram_reserved_bytes": 29735518208,
+  "id": "plrw2n71ditatq03",
+  "axis": "VOICE_EDITING",
+  "batch_id": "rav7fvve523fnnzy"
+}

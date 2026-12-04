@@ -1,0 +1,21 @@
+{
+  "response": "That’s tough. It's like asking which child you love the most. I’d say consistency. Because once you've got a routine, it’s easier to stick to it. And once you’ve got an audience, it’s easier to grow it. But yeah, all of them are important. It’s just like a balance of a puzzle.",
+  "response_tokens": 78,
+  "history_seconds": 332.48,
+  "final_user_seconds": 32.480000000000004,
+  "time_to_first_speech_ms": -18480.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 4757,
+  "batch_seconds": 709.6925297330599,
+  "batch_slots": 8,
+  "batch_steps": 16278,
+  "peak_vram_allocated_bytes": 29611860992,
+  "peak_vram_reserved_bytes": 30274486272,
+  "id": "b815xfv9jsus0s4d",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "tobya4piuau224hu"
+}

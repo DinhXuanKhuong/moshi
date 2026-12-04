@@ -1,0 +1,21 @@
+{
+  "response": "Sure! Start with site prep, then measure and lay down the underlayment, snap the first row, cut the edges, install the planks, secure the edges, and assess and prepare the subfloor. Remember to let everything dry before moving on to the next step.",
+  "response_tokens": 57,
+  "history_seconds": 147.84,
+  "final_user_seconds": 10.8,
+  "time_to_first_speech_ms": 240.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2183,
+  "batch_seconds": 109.89531523105688,
+  "batch_slots": 8,
+  "batch_steps": 2549,
+  "peak_vram_allocated_bytes": 28774930944,
+  "peak_vram_reserved_bytes": 29678895104,
+  "id": "t9xwucu7ztecsaow",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "vxl0w052qh5jpd44"
+}

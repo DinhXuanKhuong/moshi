@@ -1,0 +1,21 @@
+{
+  "response": "That's a great idea. That sounds like a really cool topic.",
+  "response_tokens": 15,
+  "history_seconds": 256.32,
+  "final_user_seconds": 31.84,
+  "time_to_first_speech_ms": -24800.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3604,
+  "batch_seconds": 269.87888924987055,
+  "batch_slots": 8,
+  "batch_steps": 6212,
+  "peak_vram_allocated_bytes": 29005858304,
+  "peak_vram_reserved_bytes": 29678895104,
+  "id": "8awbif8k0c7s2rig",
+  "axis": "VOICE_EDITING",
+  "batch_id": "3ssrtpw6sztj6oql"
+}

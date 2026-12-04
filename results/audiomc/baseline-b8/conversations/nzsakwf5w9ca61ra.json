@@ -1,0 +1,21 @@
+{
+  "response": "Of course! I recommend checking out The Red Lion, The Golden Heart, and The Olde Firehouse. They're all within a short walk from each other and offer a wide range of cuisines. You're welcome! I'm here to help. Let me know if you have any other ideas or questions.",
+  "response_tokens": 66,
+  "history_seconds": 78.48,
+  "final_user_seconds": 14.88,
+  "time_to_first_speech_ms": -3280.0000000000005,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1328,
+  "batch_seconds": 104.0213917279616,
+  "batch_slots": 8,
+  "batch_steps": 2401,
+  "peak_vram_allocated_bytes": 28751983616,
+  "peak_vram_reserved_bytes": 30249320448,
+  "id": "nzsakwf5w9ca61ra",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "txo2dzkx8h5rzo0u"
+}

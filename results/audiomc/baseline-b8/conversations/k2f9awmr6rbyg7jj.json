@@ -1,0 +1,21 @@
+{
+  "response": "Sure! You won't need to think about it much. Just buy a crab sandwich from the store, and you're done.",
+  "response_tokens": 28,
+  "history_seconds": 109.52,
+  "final_user_seconds": 6.5600000000000005,
+  "time_to_first_speech_ms": 800.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1549,
+  "batch_seconds": 79.23551050201058,
+  "batch_slots": 8,
+  "batch_steps": 1826,
+  "peak_vram_allocated_bytes": 28725378560,
+  "peak_vram_reserved_bytes": 29576134656,
+  "id": "k2f9awmr6rbyg7jj",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "jfpo5ab5a6igvay0"
+}

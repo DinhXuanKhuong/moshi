@@ -1,0 +1,21 @@
+{
+  "response": "I'm um. um,  I'm 1 um...   I  likes  the  is  is.  the family  has the.         s        is   you'       is the      I'   is the  family, you'  also   likes  but  is the        is  is.       is  the others.  is,               is,   is.  just  is  is, but   is. you likes likes.    are               is.    is the            the     is, which like is   likes is. I      of   is yours. has    I'  a        is           I. has  is.  is more is  family. It'    of the...   family  the   the    is  is.  is  is       is.    yours,       is, but is  is. is  the    the  other        is     is, the, but the     this  also,     is.   is, yours.    I is.       is.",
+  "response_tokens": 379,
+  "history_seconds": 674.72,
+  "final_user_seconds": 43.76,
+  "time_to_first_speech_ms": -27120.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": true,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 9356,
+  "batch_seconds": 405.43177065602504,
+  "batch_slots": 8,
+  "batch_steps": 9356,
+  "peak_vram_allocated_bytes": 29178801664,
+  "peak_vram_reserved_bytes": 29976690688,
+  "id": "bou6k5d2g2xaplvw",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "0c279b8w6dvaf67m"
+}

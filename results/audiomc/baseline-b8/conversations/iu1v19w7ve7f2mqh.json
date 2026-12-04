@@ -1,0 +1,21 @@
+{
+  "response": "Design note: Include a diverse audience, like international users.",
+  "response_tokens": 13,
+  "history_seconds": 173.92000000000002,
+  "final_user_seconds": 16.56,
+  "time_to_first_speech_ms": -9760.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2383,
+  "batch_seconds": 104.48902597907,
+  "batch_slots": 8,
+  "batch_steps": 2395,
+  "peak_vram_allocated_bytes": 28764869632,
+  "peak_vram_reserved_bytes": 29697769472,
+  "id": "iu1v19w7ve7f2mqh",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "ztgq2c1m43esyku0"
+}

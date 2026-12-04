@@ -1,0 +1,21 @@
+{
+  "response": "Sure. The light switch is like the physical interaction with the quantum system. The movie production is like the evolution of the quantum system into a clear, understandable film. The movie is like the final result, the quantum solution. The actors are the quantum bits, and the budget is the time it takes to execute the whole process.",
+  "response_tokens": 66,
+  "history_seconds": 224.8,
+  "final_user_seconds": 6.16,
+  "time_to_first_speech_ms": 960.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3146,
+  "batch_seconds": 153.9496254560072,
+  "batch_slots": 8,
+  "batch_steps": 3525,
+  "peak_vram_allocated_bytes": 28830086144,
+  "peak_vram_reserved_bytes": 29540483072,
+  "id": "luvebcfkcyd7h0n6",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "rjl1zsla2uuxj4pg"
+}

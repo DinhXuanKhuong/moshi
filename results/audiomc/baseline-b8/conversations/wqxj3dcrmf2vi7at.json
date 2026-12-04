@@ -1,0 +1,21 @@
+{
+  "response": "Sure! Here's a list of homemade treats you can make for your corgi princess: 1. Freeze Dried Apple Slices: Dehydrated apples make a great treat for your princess. 2.",
+  "response_tokens": 49,
+  "history_seconds": 177.44,
+  "final_user_seconds": 3.6,
+  "time_to_first_speech_ms": 320.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2406,
+  "batch_seconds": 104.5779956469778,
+  "batch_slots": 8,
+  "batch_steps": 2406,
+  "peak_vram_allocated_bytes": 28756551168,
+  "peak_vram_reserved_bytes": 29976690688,
+  "id": "wqxj3dcrmf2vi7at",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "4cvmg9ainwg15lgv"
+}

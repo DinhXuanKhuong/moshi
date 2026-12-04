@@ -1,0 +1,21 @@
+{
+  "response": "The top three car brands known for sedans are Toyota, Honda, and Ford. They all offer a great balance of comfort, performance, and practicality.",
+  "response_tokens": 32,
+  "history_seconds": 118.96000000000001,
+  "final_user_seconds": 6.8,
+  "time_to_first_speech_ms": 240.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1693,
+  "batch_seconds": 125.33871259400621,
+  "batch_slots": 8,
+  "batch_steps": 2896,
+  "peak_vram_allocated_bytes": 28792276480,
+  "peak_vram_reserved_bytes": 29391585280,
+  "id": "4lohd1lluiqx1rn6",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "4lohd1lluiqx1rn6"
+}

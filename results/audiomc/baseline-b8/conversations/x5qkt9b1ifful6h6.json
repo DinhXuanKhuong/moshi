@@ -1,0 +1,21 @@
+{
+  "response": "Ultra processed foods are frequently the worst offenders. Yes, they're often the most unhealthy option in any meal. They can lead to weight gain, diabetes, and chronic diseases, and they can be very unhealthy.",
+  "response_tokens": 45,
+  "history_seconds": 232.0,
+  "final_user_seconds": 8.8,
+  "time_to_first_speech_ms": -5200.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3126,
+  "batch_seconds": 135.97891768999398,
+  "batch_slots": 8,
+  "batch_steps": 3126,
+  "peak_vram_allocated_bytes": 28803696640,
+  "peak_vram_reserved_bytes": 29408362496,
+  "id": "x5qkt9b1ifful6h6",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "ifm017r8prxig8fs"
+}

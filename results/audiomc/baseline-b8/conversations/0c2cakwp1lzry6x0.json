@@ -1,0 +1,21 @@
+{
+  "response": "Certainly! For furniture, Absolutely! Mounting a TV is easy–just use wall mounts or stands that are specifically designed for TVs. For decorations, try using hooks or brackets to hang plants and other items. For floating shelves, you will need a good level of skill—it’s best to have someone help you.",
+  "response_tokens": 69,
+  "history_seconds": 335.04,
+  "final_user_seconds": 20.8,
+  "time_to_first_speech_ms": -15360.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 4670,
+  "batch_seconds": 536.8266668228898,
+  "batch_slots": 8,
+  "batch_steps": 12311,
+  "peak_vram_allocated_bytes": 29364051456,
+  "peak_vram_reserved_bytes": 30414995456,
+  "id": "0c2cakwp1lzry6x0",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "bqv163pv4mz6orh9"
+}

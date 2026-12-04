@@ -1,0 +1,21 @@
+{
+  "response": "Sure, let me just jot that down for you. You mentioned your driver's license, flight number is 5463, seat number is 12D, and you want to have $50 handy for the checked bag. Is there anything else?",
+  "response_tokens": 56,
+  "history_seconds": 238.32,
+  "final_user_seconds": 19.28,
+  "time_to_first_speech_ms": 8000.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3486,
+  "batch_seconds": 426.88963909004815,
+  "batch_slots": 8,
+  "batch_steps": 9853,
+  "peak_vram_allocated_bytes": 29210618368,
+  "peak_vram_reserved_bytes": 29855055872,
+  "id": "lb6l43d346z91mvc",
+  "axis": "VOICE_EDITING",
+  "batch_id": "1tgbtcusv8tmby8x"
+}

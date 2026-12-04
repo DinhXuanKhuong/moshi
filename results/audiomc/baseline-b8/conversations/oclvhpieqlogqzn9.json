@@ -1,0 +1,21 @@
+{
+  "response": "Great! You’re welcome! It's my pleasure to help! The number of permission slips you will be getting depends on the specifics of your trip. In general, schools usually provide a certain number of permission slips per student.",
+  "response_tokens": 50,
+  "history_seconds": 320.0,
+  "final_user_seconds": 21.76,
+  "time_to_first_speech_ms": -15200.000000000002,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 4446,
+  "batch_seconds": 266.79863648302853,
+  "batch_slots": 8,
+  "batch_steps": 6138,
+  "peak_vram_allocated_bytes": 29001664000,
+  "peak_vram_reserved_bytes": 29332865024,
+  "id": "oclvhpieqlogqzn9",
+  "axis": "VOICE_EDITING",
+  "batch_id": "tfl8xnoowkvqbmxc"
+}

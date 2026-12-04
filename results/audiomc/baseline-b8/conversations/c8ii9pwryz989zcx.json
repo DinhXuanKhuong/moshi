@@ -1,0 +1,21 @@
+{
+  "response": "Okay, then how about putting the dresser against Wall C, opposite the door? Well, you could put that against Wall D. Yes, you can put the floor lamp on Wall A, opposite the door.",
+  "response_tokens": 43,
+  "history_seconds": 182.48,
+  "final_user_seconds": 42.32,
+  "time_to_first_speech_ms": -26800.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2812,
+  "batch_seconds": 199.72928894101642,
+  "batch_slots": 8,
+  "batch_steps": 4575,
+  "peak_vram_allocated_bytes": 28901316608,
+  "peak_vram_reserved_bytes": 29576134656,
+  "id": "c8ii9pwryz989zcx",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "jxz5tkwma7iywbk4"
+}

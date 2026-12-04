@@ -1,0 +1,21 @@
+{
+  "response": "Oh, that sounds lovely. I love a good stroll. That sounds perfect. I'm looking forward to it.",
+  "response_tokens": 24,
+  "history_seconds": 106.72,
+  "final_user_seconds": 29.44,
+  "time_to_first_speech_ms": -14000.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1754,
+  "batch_seconds": 104.5779956469778,
+  "batch_slots": 8,
+  "batch_steps": 2406,
+  "peak_vram_allocated_bytes": 28756551168,
+  "peak_vram_reserved_bytes": 29976690688,
+  "id": "ismt8e6diqvmmuvk",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "4cvmg9ainwg15lgv"
+}

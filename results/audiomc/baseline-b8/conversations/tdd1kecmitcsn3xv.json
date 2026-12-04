@@ -1,0 +1,21 @@
+{
+  "response": "The farthest north you can go to see them is from the Arctic Circle, which is in places like Greenland, Iceland, and Norway. The best places to view them are in remote areas where there are less light pollution.",
+  "response_tokens": 46,
+  "history_seconds": 234.56,
+  "final_user_seconds": 16.240000000000002,
+  "time_to_first_speech_ms": 80.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3318,
+  "batch_seconds": 536.8266668228898,
+  "batch_slots": 8,
+  "batch_steps": 12311,
+  "peak_vram_allocated_bytes": 29364051456,
+  "peak_vram_reserved_bytes": 30414995456,
+  "id": "tdd1kecmitcsn3xv",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "bqv163pv4mz6orh9"
+}

@@ -1,0 +1,21 @@
+{
+  "response": "Absolutely! Using a baby gate can definitely help. One idea is to have a food source nearby that they can all eat from. That way, they're not in a position where they're competing for resources. It's less stressful for them.",
+  "response_tokens": 52,
+  "history_seconds": 107.68,
+  "final_user_seconds": 26.16,
+  "time_to_first_speech_ms": -9920.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1812,
+  "batch_seconds": 79.23551050201058,
+  "batch_slots": 8,
+  "batch_steps": 1826,
+  "peak_vram_allocated_bytes": 28725378560,
+  "peak_vram_reserved_bytes": 29576134656,
+  "id": "lm1miasu6hwl6n47",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "jfpo5ab5a6igvay0"
+}

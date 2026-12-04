@@ -1,0 +1,21 @@
+{
+  "response": "Alright, so you'll'll have 20 tables with centerpieces. Great, I back.",
+  "response_tokens": 24,
+  "history_seconds": 163.44,
+  "final_user_seconds": 37.92,
+  "time_to_first_speech_ms": -21920.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2519,
+  "batch_seconds": 248.86500330991112,
+  "batch_slots": 8,
+  "batch_steps": 5730,
+  "peak_vram_allocated_bytes": 28969096704,
+  "peak_vram_reserved_bytes": 29326573568,
+  "id": "ds8ehj5bxgv1agpk",
+  "axis": "VOICE_EDITING",
+  "batch_id": "86839mfow75b8y0l"
+}

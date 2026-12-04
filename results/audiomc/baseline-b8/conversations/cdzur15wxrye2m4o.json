@@ -1,0 +1,21 @@
+{
+  "response": "Yes, as long as you're using the same brand and type of ramps as your friend, there should be no issues. Just ensure that the ramps are properly secured",
+  "response_tokens": 36,
+  "history_seconds": 275.28000000000003,
+  "final_user_seconds": 15.92,
+  "time_to_first_speech_ms": 1520.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3781,
+  "batch_seconds": 266.79863648302853,
+  "batch_slots": 8,
+  "batch_steps": 6138,
+  "peak_vram_allocated_bytes": 29001664000,
+  "peak_vram_reserved_bytes": 29332865024,
+  "id": "cdzur15wxrye2m4o",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "tfl8xnoowkvqbmxc"
+}

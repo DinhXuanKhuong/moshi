@@ -1,0 +1,21 @@
+{
+  "response": "Oh, sure. Check out Mowbray Street. Lots of cool stuff.",
+  "response_tokens": 18,
+  "history_seconds": 57.44,
+  "final_user_seconds": 3.6,
+  "time_to_first_speech_ms": 240.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 833,
+  "batch_seconds": 115.48025951301679,
+  "batch_slots": 8,
+  "batch_steps": 2656,
+  "peak_vram_allocated_bytes": 28777647104,
+  "peak_vram_reserved_bytes": 29334962176,
+  "id": "ifsy9f6m9boyhgvb",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "ifsy9f6m9boyhgvb"
+}

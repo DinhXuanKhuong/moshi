@@ -1,0 +1,21 @@
+{
+  "response": "Great idea, let's update the recipe again with those changes: |Here's the new updated recipe time: ''First,",
+  "response_tokens": 27,
+  "history_seconds": 205.92000000000002,
+  "final_user_seconds": 13.040000000000001,
+  "time_to_first_speech_ms": 880.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2837,
+  "batch_seconds": 124.55399512895383,
+  "batch_slots": 8,
+  "batch_steps": 2863,
+  "peak_vram_allocated_bytes": 28790177792,
+  "peak_vram_reserved_bytes": 29672603648,
+  "id": "m22loypg7tgd4xd8",
+  "axis": "VOICE_EDITING",
+  "batch_id": "ecnmz676mfbsmb62"
+}

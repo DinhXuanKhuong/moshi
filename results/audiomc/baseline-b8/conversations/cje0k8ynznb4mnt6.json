@@ -1,0 +1,21 @@
+{
+  "response": "Yes, it's definitely convenient. Unfortunately, there's no app that can tell you the brand of your guitar. It's usually printed on the back of the guitar, or on the case if it's in a case.",
+  "response_tokens": 49,
+  "history_seconds": 108.64,
+  "final_user_seconds": 24.32,
+  "time_to_first_speech_ms": -18720.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1762,
+  "batch_seconds": 115.34963400103152,
+  "batch_slots": 8,
+  "batch_steps": 2671,
+  "peak_vram_allocated_bytes": 28758588416,
+  "peak_vram_reserved_bytes": 29481762816,
+  "id": "cje0k8ynznb4mnt6",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "rtqdfkhnobqahrqi"
+}

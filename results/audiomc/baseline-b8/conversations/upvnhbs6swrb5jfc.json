@@ -1,0 +1,21 @@
+{
+  "response": "Op-ed comes from the abbreviation for opposite the editorial page. In newspapers, the editorial page is where the editorial board expresses its opinions on various issues. The op-ed page is the opposite of that. It's where writers express their own opinions.",
+  "response_tokens": 52,
+  "history_seconds": 205.84,
+  "final_user_seconds": 18.16,
+  "time_to_first_speech_ms": 240.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2994,
+  "batch_seconds": 140.7511751090642,
+  "batch_slots": 8,
+  "batch_steps": 3227,
+  "peak_vram_allocated_bytes": 28809655808,
+  "peak_vram_reserved_bytes": 29540483072,
+  "id": "upvnhbs6swrb5jfc",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "v2t3sw4pbt7xppud"
+}

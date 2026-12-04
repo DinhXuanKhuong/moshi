@@ -1,0 +1,21 @@
+{
+  "response": "It’ all good. Okay, that's better. Don't worry. I know. Don't worry. That would be bad. I'd be quite annoyed. You are welcome. Let me know if you have any more questions.",
+  "response_tokens": 51,
+  "history_seconds": 126.88000000000001,
+  "final_user_seconds": 54.0,
+  "time_to_first_speech_ms": -50320.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2282,
+  "batch_seconds": 125.33871259400621,
+  "batch_slots": 8,
+  "batch_steps": 2896,
+  "peak_vram_allocated_bytes": 28792276480,
+  "peak_vram_reserved_bytes": 29391585280,
+  "id": "d7utdas75b5lqor5",
+  "axis": "VOICE_EDITING",
+  "batch_id": "4lohd1lluiqx1rn6"
+}

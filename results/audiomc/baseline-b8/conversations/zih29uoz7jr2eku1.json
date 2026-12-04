@@ -1,0 +1,21 @@
+{
+  "response": "To cook Lion's Mane, you can cut off the bottom and stab the head with a long stick, then slice it thinly and pan-fry it with butter or olive oil, and some garlic. It's really tasty and makes a great addition to any salad or stir-fry.<|Silence,",
+  "response_tokens": 71,
+  "history_seconds": 109.68,
+  "final_user_seconds": 10.88,
+  "time_to_first_speech_ms": 2880.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1720,
+  "batch_seconds": 105.25714515079744,
+  "batch_slots": 8,
+  "batch_steps": 2444,
+  "peak_vram_allocated_bytes": 28744576000,
+  "peak_vram_reserved_bytes": 29301407744,
+  "id": "zih29uoz7jr2eku1",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "einxe38ws2pbm1ao"
+}

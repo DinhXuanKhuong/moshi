@@ -1,0 +1,21 @@
+{
+  "response": "`Since you're already doing such a great job with the connection, it's probably more important to focus on that.",
+  "response_tokens": 26,
+  "history_seconds": 201.28,
+  "final_user_seconds": 27.2,
+  "time_to_first_speech_ms": -11840.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2858,
+  "batch_seconds": 453.7375982638914,
+  "batch_slots": 8,
+  "batch_steps": 10472,
+  "peak_vram_allocated_bytes": 29249467904,
+  "peak_vram_reserved_bytes": 29878124544,
+  "id": "g2lb168cpcgsnxyb",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "axhvqws4dmfgto8x"
+}

@@ -1,0 +1,21 @@
+{
+  "response": "< `For your upcoming vacation, I'd suggest checking out the beautiful beaches in Hawaii. &# &#And make sure you also book a tour or activity that will be a day trip.<& I'd suggest looking into a scuba diving tour or a whale watching tour. You could also consider a water sports tour like surfing or snorkeling.",
+  "response_tokens": 77,
+  "history_seconds": 198.08,
+  "final_user_seconds": 44.96,
+  "time_to_first_speech_ms": -24160.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3137,
+  "batch_seconds": 140.7511751090642,
+  "batch_slots": 8,
+  "batch_steps": 3227,
+  "peak_vram_allocated_bytes": 28809655808,
+  "peak_vram_reserved_bytes": 29540483072,
+  "id": "it6r7ugfuqt62ftr",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "v2t3sw4pbt7xppud"
+}

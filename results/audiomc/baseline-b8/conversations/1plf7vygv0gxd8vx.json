@@ -1,0 +1,21 @@
+{
+  "response": "It really depends on the scene. The sound you want to use should be whatever feels most appropriate for the situation.",
+  "response_tokens": 23,
+  "history_seconds": 123.28,
+  "final_user_seconds": 2.4,
+  "time_to_first_speech_ms": 160.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1662,
+  "batch_seconds": 79.23551050201058,
+  "batch_slots": 8,
+  "batch_steps": 1826,
+  "peak_vram_allocated_bytes": 28725378560,
+  "peak_vram_reserved_bytes": 29576134656,
+  "id": "1plf7vygv0gxd8vx",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "jfpo5ab5a6igvay0"
+}

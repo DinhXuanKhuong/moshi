@@ -1,0 +1,21 @@
+{
+  "response": "Well, Calgary has some great outdoor spots for adventure, like the foothills of the Rockies or a bit of hiking. If you want to travel a bit further, there's the hot springs in Nelson, or you could head to Banff for skiing or snowboarding.",
+  "response_tokens": 59,
+  "history_seconds": 153.76,
+  "final_user_seconds": 9.36,
+  "time_to_first_speech_ms": 960.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2228,
+  "batch_seconds": 105.25714515079744,
+  "batch_slots": 8,
+  "batch_steps": 2444,
+  "peak_vram_allocated_bytes": 28744576000,
+  "peak_vram_reserved_bytes": 29301407744,
+  "id": "vtr12ve7j0bd8p16",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "einxe38ws2pbm1ao"
+}

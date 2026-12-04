@@ -1,0 +1,21 @@
+{
+  "response": "Sure, that’s a beep from the car. It means that the engine is running and the car is ready to be driven.",
+  "response_tokens": 28,
+  "history_seconds": 147.12,
+  "final_user_seconds": 5.36,
+  "time_to_first_speech_ms": 160.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1982,
+  "batch_seconds": 94.81226910091937,
+  "batch_slots": 8,
+  "batch_steps": 2186,
+  "peak_vram_allocated_bytes": 28735378432,
+  "peak_vram_reserved_bytes": 29735518208,
+  "id": "1cz9sxqp26vfdlty",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "0nc5r9ik87fhkza4"
+}

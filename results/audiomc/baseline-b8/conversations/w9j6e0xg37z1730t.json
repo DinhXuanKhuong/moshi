@@ -1,0 +1,21 @@
+{
+  "response": "It's all good. We can certainly do that.",
+  "response_tokens": 12,
+  "history_seconds": 384.16,
+  "final_user_seconds": 25.84,
+  "time_to_first_speech_ms": -12880.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 5127,
+  "batch_seconds": 426.88963909004815,
+  "batch_slots": 8,
+  "batch_steps": 9853,
+  "peak_vram_allocated_bytes": 29210618368,
+  "peak_vram_reserved_bytes": 29855055872,
+  "id": "w9j6e0xg37z1730t",
+  "axis": "VOICE_EDITING",
+  "batch_id": "1tgbtcusv8tmby8x"
+}

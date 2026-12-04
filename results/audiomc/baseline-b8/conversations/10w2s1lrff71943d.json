@@ -1,0 +1,21 @@
+{
+  "response": "A twenty pound paper count would be too thick, but a thirty pound paper count is just about ideal.",
+  "response_tokens": 21,
+  "history_seconds": 164.24,
+  "final_user_seconds": 3.92,
+  "time_to_first_speech_ms": 1280.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2206,
+  "batch_seconds": 153.9496254560072,
+  "batch_slots": 8,
+  "batch_steps": 3525,
+  "peak_vram_allocated_bytes": 28830086144,
+  "peak_vram_reserved_bytes": 29540483072,
+  "id": "10w2s1lrff71943d",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "rjl1zsla2uuxj4pg"
+}

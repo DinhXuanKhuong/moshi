@@ -1,0 +1,21 @@
+{
+  "response": "You’re on the right track. Yes, you’re on the right track. Practice makes perfect, and the best way to improve is to keep practicing. Don’t be afraid to make mistakes, because that’s how you’ll learn. Just remember to be yourself, and enjoy the process.",
+  "response_tokens": 63,
+  "history_seconds": 155.04,
+  "final_user_seconds": 18.56,
+  "time_to_first_speech_ms": -2960.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2392,
+  "batch_seconds": 110.75153880380094,
+  "batch_slots": 8,
+  "batch_steps": 2540,
+  "peak_vram_allocated_bytes": 28760378368,
+  "peak_vram_reserved_bytes": 29571940352,
+  "id": "9tf1j4add49ogajl",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "3mdmwb8k56jw83uy"
+}

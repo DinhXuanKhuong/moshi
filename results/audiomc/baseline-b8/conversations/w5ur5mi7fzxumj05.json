@@ -1,0 +1,21 @@
+{
+  "response": "Sure, Alright, you want it to be a completely different name. So the group is now consisting of Simon the Elf Thief, Gwindor the Elf Princess, Mog the Barbarian, Sylvan the Fawn, and Graybar Meanhammer, the Troll. They are on a quest to find the Golden Tree of Prax.",
+  "response_tokens": 73,
+  "history_seconds": 177.6,
+  "final_user_seconds": 35.6,
+  "time_to_first_speech_ms": -30960.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2849,
+  "batch_seconds": 453.7375982638914,
+  "batch_slots": 8,
+  "batch_steps": 10472,
+  "peak_vram_allocated_bytes": 29249467904,
+  "peak_vram_reserved_bytes": 29878124544,
+  "id": "w5ur5mi7fzxumj05",
+  "axis": "VOICE_EDITING",
+  "batch_id": "axhvqws4dmfgto8x"
+}

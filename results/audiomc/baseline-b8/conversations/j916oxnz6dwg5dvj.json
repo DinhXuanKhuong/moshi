@@ -1,0 +1,21 @@
+{
+  "response": "That's a good idea. Okay. No problem. Got it. I'll make the necessary changes. Good luck on your hike!",
+  "response_tokens": 29,
+  "history_seconds": 170.16,
+  "final_user_seconds": 22.16,
+  "time_to_first_speech_ms": -12400.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2458,
+  "batch_seconds": 135.97891768999398,
+  "batch_slots": 8,
+  "batch_steps": 3126,
+  "peak_vram_allocated_bytes": 28803696640,
+  "peak_vram_reserved_bytes": 29408362496,
+  "id": "j916oxnz6dwg5dvj",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "ifm017r8prxig8fs"
+}

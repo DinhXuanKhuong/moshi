@@ -1,0 +1,21 @@
+{
+  "response": "A great starting point is to plant a series of smaller beds along the back of your property, each with a different type of plant. For example, you could have a bed of annuals, a bed of perennials, a bed of native plants, and a bed of food plants.",
+  "response_tokens": 58,
+  "history_seconds": 141.52,
+  "final_user_seconds": 10.64,
+  "time_to_first_speech_ms": 320.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2101,
+  "batch_seconds": 171.7247920180671,
+  "batch_slots": 8,
+  "batch_steps": 3972,
+  "peak_vram_allocated_bytes": 28848248832,
+  "peak_vram_reserved_bytes": 30414995456,
+  "id": "57wur4lhq4e4u461",
+  "axis": "VOICE_EDITING",
+  "batch_id": "205p4bxjdx4etluo"
+}

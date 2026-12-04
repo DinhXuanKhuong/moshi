@@ -1,0 +1,21 @@
+{
+  "response": "''As for a smooth transition, try watching tutorials and learning the tool's features. ''A good balance is to treat it like a job. ''As for a quick meal, try making a quick pasta dish or a grilled fish sandwich. And for flavor, try using herbs like rosemary or thyme.''",
+  "response_tokens": 69,
+  "history_seconds": 180.72,
+  "final_user_seconds": 39.6,
+  "time_to_first_speech_ms": -22480.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2852,
+  "batch_seconds": 269.87888924987055,
+  "batch_slots": 8,
+  "batch_steps": 6212,
+  "peak_vram_allocated_bytes": 29005858304,
+  "peak_vram_reserved_bytes": 29678895104,
+  "id": "0i2smd8v131xhxo4",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "3ssrtpw6sztj6oql"
+}

@@ -1,0 +1,21 @@
+{
+  "response": "That’s a tough question, but I’d say wind power has the edge right now. It’s becoming more and more efficient with better turbines and technology. It’s also very versatile, working well in many different climates and locations.",
+  "response_tokens": 52,
+  "history_seconds": 219.12,
+  "final_user_seconds": 8.96,
+  "time_to_first_speech_ms": 80.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3001,
+  "batch_seconds": 250.09672394301742,
+  "batch_slots": 8,
+  "batch_steps": 5775,
+  "peak_vram_allocated_bytes": 28960957952,
+  "peak_vram_reserved_bytes": 29295116288,
+  "id": "tlyear1f21adwjqg",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "003p0ztngelj6glk"
+}

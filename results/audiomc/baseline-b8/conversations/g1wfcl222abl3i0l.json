@@ -1,0 +1,21 @@
+{
+  "response": "Sorry, I've been busy with my own projects. What seems to be the problem?",
+  "response_tokens": 19,
+  "history_seconds": 109.84,
+  "final_user_seconds": 6.88,
+  "time_to_first_speech_ms": 800.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1549,
+  "batch_seconds": 92.15369580499828,
+  "batch_slots": 8,
+  "batch_steps": 2104,
+  "peak_vram_allocated_bytes": 28743303680,
+  "peak_vram_reserved_bytes": 29859250176,
+  "id": "g1wfcl222abl3i0l",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "y7csy46wrhl7yxh5"
+}

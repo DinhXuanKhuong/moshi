@@ -1,0 +1,21 @@
+{
+  "response": "Great! We'll add the hockey stick to the list. What's the second item you need to pick up? I've got those track shoes on the list too. We'll add socks to the clothes list as well. Good call! So, we have a new hockey stick, track shoes, and socks. I understand. I'm on it! We'll get everything you need.",
+  "response_tokens": 88,
+  "history_seconds": 43.68,
+  "final_user_seconds": 90.0,
+  "time_to_first_speech_ms": -72160.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1675,
+  "batch_seconds": 112.15869570104405,
+  "batch_slots": 8,
+  "batch_steps": 2595,
+  "peak_vram_allocated_bytes": 28759020544,
+  "peak_vram_reserved_bytes": 29628563456,
+  "id": "3510r1orof2yw8r0",
+  "axis": "VOICE_EDITING",
+  "batch_id": "mcfx9dirq5hgldxo"
+}

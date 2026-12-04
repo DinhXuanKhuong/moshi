@@ -1,0 +1,21 @@
+{
+  "response": "Of course. I understand. Of course. I understand. I'm so sorry about the bleeding issues. I'm so glad you've told me. I'll send you a return label now. And I'll update the product description to avoid any confusion in the future.",
+  "response_tokens": 59,
+  "history_seconds": 294.08,
+  "final_user_seconds": 64.96000000000001,
+  "time_to_first_speech_ms": -55520.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 4653,
+  "batch_seconds": 272.77952999202535,
+  "batch_slots": 8,
+  "batch_steps": 6286,
+  "peak_vram_allocated_bytes": 29003761152,
+  "peak_vram_reserved_bytes": 29334962176,
+  "id": "klvkcs0dggmesj0i",
+  "axis": "VOICE_EDITING",
+  "batch_id": "h73egri2foomrpb6"
+}

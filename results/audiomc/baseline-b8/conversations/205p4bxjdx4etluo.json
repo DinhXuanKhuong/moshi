@@ -1,0 +1,21 @@
+{
+  "response": "No problem! I'll update your record right away! No problem! I'll make sure to update your flight details to reflect that.",
+  "response_tokens": 29,
+  "history_seconds": 66.8,
+  "final_user_seconds": 21.12,
+  "time_to_first_speech_ms": -6800.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1168,
+  "batch_seconds": 171.7247920180671,
+  "batch_slots": 8,
+  "batch_steps": 3972,
+  "peak_vram_allocated_bytes": 28848248832,
+  "peak_vram_reserved_bytes": 30414995456,
+  "id": "205p4bxjdx4etluo",
+  "axis": "VOICE_EDITING",
+  "batch_id": "205p4bxjdx4etluo"
+}

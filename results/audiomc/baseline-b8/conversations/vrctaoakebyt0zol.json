@@ -1,0 +1,21 @@
+{
+  "response": "Alright, changing the list to include eggs. Great! Here's the finalized list. You've got eggs, whole eggs,",
+  "response_tokens": 29,
+  "history_seconds": 63.84,
+  "final_user_seconds": 45.6,
+  "time_to_first_speech_ms": -35040.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1370,
+  "batch_seconds": 102.10643690498546,
+  "batch_slots": 8,
+  "batch_steps": 2359,
+  "peak_vram_allocated_bytes": 28745440256,
+  "peak_vram_reserved_bytes": 29324476416,
+  "id": "vrctaoakebyt0zol",
+  "axis": "VOICE_EDITING",
+  "batch_id": "rwudsx5fndr0j71l"
+}

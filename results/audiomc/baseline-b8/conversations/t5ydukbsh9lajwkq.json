@@ -1,0 +1,21 @@
+{
+  "response": "That's a super comprehensive list! You'll want to plan ahead for your daughter's birthday party. I'd suggest starting by brainstorming some ideas for the theme. Black Friday is a great time to get some deals. You' have a to of options. I'd say start by making a list of the items you're looking for and then researching the best deals on those items. You can also check out online sales and deals websites like deals.com or craigslist.com. That should help you plan your shopping strategy.",
+  "response_tokens": 117,
+  "history_seconds": 382.72,
+  "final_user_seconds": 57.28,
+  "time_to_first_speech_ms": -14640.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 5770,
+  "batch_seconds": 250.09672394301742,
+  "batch_slots": 8,
+  "batch_steps": 5775,
+  "peak_vram_allocated_bytes": 28960957952,
+  "peak_vram_reserved_bytes": 29295116288,
+  "id": "t5ydukbsh9lajwkq",
+  "axis": "VOICE_EDITING",
+  "batch_id": "003p0ztngelj6glk"
+}

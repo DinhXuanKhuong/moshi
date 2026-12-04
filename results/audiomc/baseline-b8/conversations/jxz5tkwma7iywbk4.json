@@ -1,0 +1,21 @@
+{
+  "response": "Great, now we've got a new deadline to work with: ~|OK, so we have the team presentation on the second, and then the research projects on the fourth and second. |Sounds good. Let's make you a comprehensive schedule now. We’ll start with the team presentation on November 1st, and then move onto the research project on the fourth, since that's a moveable date. We'll also include the new CPSC 575 deadline on the second.",
+  "response_tokens": 107,
+  "history_seconds": 149.6,
+  "final_user_seconds": 42.88,
+  "time_to_first_speech_ms": -24320.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2625,
+  "batch_seconds": 199.72928894101642,
+  "batch_slots": 8,
+  "batch_steps": 4575,
+  "peak_vram_allocated_bytes": 28901316608,
+  "peak_vram_reserved_bytes": 29576134656,
+  "id": "jxz5tkwma7iywbk4",
+  "axis": "VOICE_EDITING",
+  "batch_id": "jxz5tkwma7iywbk4"
+}

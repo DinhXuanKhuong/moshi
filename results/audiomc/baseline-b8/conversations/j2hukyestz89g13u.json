@@ -1,0 +1,21 @@
+{
+  "response": "Well, the main problem is that the protagonist doesn't actually have any proven knowledge of the virus's cause or origin. He's just assuming it's related to the virus.",
+  "response_tokens": 39,
+  "history_seconds": 62.96,
+  "final_user_seconds": 12.48,
+  "time_to_first_speech_ms": 1360.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1083,
+  "batch_seconds": 113.5104736390058,
+  "batch_slots": 8,
+  "batch_steps": 2522,
+  "peak_vram_allocated_bytes": 28759165952,
+  "peak_vram_reserved_bytes": 29169287168,
+  "id": "j2hukyestz89g13u",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "aptei3ykho74yxb5"
+}

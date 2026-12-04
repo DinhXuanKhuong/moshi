@@ -1,0 +1,21 @@
+{
+  "response": "⟟> For the bird's nest snake plant, you'll want a few for a good growth. But, you'll want to start with a small pot. If you're at a home improvement or garden center, you can ask the experts to help you with the right size for your needs.",
+  "response_tokens": 66,
+  "history_seconds": 161.04,
+  "final_user_seconds": 21.28,
+  "time_to_first_speech_ms": -6480.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2515,
+  "batch_seconds": 113.98116072290577,
+  "batch_slots": 8,
+  "batch_steps": 2625,
+  "peak_vram_allocated_bytes": 28779499008,
+  "peak_vram_reserved_bytes": 29794238464,
+  "id": "5u4350n2uda9f7hc",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "jx10og2va1tgc2ji"
+}

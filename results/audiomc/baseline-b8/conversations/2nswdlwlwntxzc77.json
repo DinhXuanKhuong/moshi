@@ -1,0 +1,21 @@
+{
+  "response": "Sure, I'd suggest using a gel base coat and a gel top coat. This will give you the desired strength, durability, and moisture protection. Just make sure to apply a thin layer of the gel on top of your gel base.",
+  "response_tokens": 49,
+  "history_seconds": 160.16,
+  "final_user_seconds": 14.32,
+  "time_to_first_speech_ms": 160.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2371,
+  "batch_seconds": 157.8984872289002,
+  "batch_slots": 4,
+  "batch_steps": 4152,
+  "peak_vram_allocated_bytes": 22362575360,
+  "peak_vram_reserved_bytes": 29731323904,
+  "id": "2nswdlwlwntxzc77",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "v1a23jr6tw8ybjny"
+}

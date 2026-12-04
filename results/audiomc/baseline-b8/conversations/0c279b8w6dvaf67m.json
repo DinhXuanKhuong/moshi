@@ -1,0 +1,21 @@
+{
+  "response": "After making those changes, you now have 14 cards in your deck. After deleting all those cards,",
+  "response_tokens": 22,
+  "history_seconds": 151.6,
+  "final_user_seconds": 34.64,
+  "time_to_first_speech_ms": -17760.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2330,
+  "batch_seconds": 405.43177065602504,
+  "batch_slots": 8,
+  "batch_steps": 9356,
+  "peak_vram_allocated_bytes": 29178801664,
+  "peak_vram_reserved_bytes": 29976690688,
+  "id": "0c279b8w6dvaf67m",
+  "axis": "VOICE_EDITING",
+  "batch_id": "0c279b8w6dvaf67m"
+}

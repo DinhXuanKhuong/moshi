@@ -1,0 +1,21 @@
+{
+  "response": "Yes, that's correct.",
+  "response_tokens": 7,
+  "history_seconds": 123.12,
+  "final_user_seconds": 22.72,
+  "time_to_first_speech_ms": -8720.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1825,
+  "batch_seconds": 80.35060307383537,
+  "batch_slots": 8,
+  "batch_steps": 1853,
+  "peak_vram_allocated_bytes": 28729391104,
+  "peak_vram_reserved_bytes": 29884416000,
+  "id": "h91zc9n14t4p8398",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "hqir109o5xzbpwvh"
+}

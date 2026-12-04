@@ -1,0 +1,21 @@
+{
+  "response": "For a dinner, you could start with a simple appetizer like rum-dipped clams, followed by a roasted chicken with roasted vegetables, and then a side of creamy mashed potatoes. For dessert, you could have a chocolate mousse, whipped cream, and a fresh fruit salad. All simple, yet delicious!",
+  "response_tokens": 74,
+  "history_seconds": 151.28,
+  "final_user_seconds": 15.36,
+  "time_to_first_speech_ms": 3600.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2346,
+  "batch_seconds": 102.10643690498546,
+  "batch_slots": 8,
+  "batch_steps": 2359,
+  "peak_vram_allocated_bytes": 28745440256,
+  "peak_vram_reserved_bytes": 29324476416,
+  "id": "tw6q9mkwroimmn0s",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "rwudsx5fndr0j71l"
+}

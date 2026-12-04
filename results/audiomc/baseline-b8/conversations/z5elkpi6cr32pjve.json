@@ -1,0 +1,21 @@
+{
+  "response": "Alright, I've got the salmon fillets, saffron, and tarter sauce. Alright, adding tuna to the salmon stir-fry, that should be good stuff. Adding monterre cheese to the mac and cheese, that'll give it a good flavor.",
+  "response_tokens": 63,
+  "history_seconds": 154.96,
+  "final_user_seconds": 45.84,
+  "time_to_first_speech_ms": -24960.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2512,
+  "batch_seconds": 248.86500330991112,
+  "batch_slots": 8,
+  "batch_steps": 5730,
+  "peak_vram_allocated_bytes": 28969096704,
+  "peak_vram_reserved_bytes": 29326573568,
+  "id": "z5elkpi6cr32pjve",
+  "axis": "VOICE_EDITING",
+  "batch_id": "86839mfow75b8y0l"
+}

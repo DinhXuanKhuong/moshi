@@ -1,0 +1,21 @@
+{
+  "response": "One reason that's unsafe is that popcorn is difficult to chew for a child, and if they can't chew it, it can get wedged in their throat and cause suffocation. A safer alternative is to give your child fruits or vegetables that are cut into small pieces, or give them a bottle of water.",
+  "response_tokens": 70,
+  "history_seconds": 77.68,
+  "final_user_seconds": 21.68,
+  "time_to_first_speech_ms": -4320.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1406,
+  "batch_seconds": 115.48025951301679,
+  "batch_slots": 8,
+  "batch_steps": 2656,
+  "peak_vram_allocated_bytes": 28777647104,
+  "peak_vram_reserved_bytes": 29334962176,
+  "id": "sj7qkoqumcsan0sr",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "ifsy9f6m9boyhgvb"
+}

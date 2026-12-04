@@ -1,0 +1,21 @@
+{
+  "response": "''-A good point^ to remember:/< you're moving to a new apartment––/* try to find a local dog park that's close and has a doggy play area– [-a",
+  "response_tokens": 45,
+  "history_seconds": 464.96000000000004,
+  "final_user_seconds": 23.76,
+  "time_to_first_speech_ms": -2000.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 6166,
+  "batch_seconds": 338.9942764248699,
+  "batch_slots": 8,
+  "batch_steps": 7781,
+  "peak_vram_allocated_bytes": 29103191552,
+  "peak_vram_reserved_bytes": 29571940352,
+  "id": "a1w9f9fxyuysbehd",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "0a9pem4oqz9ty2fi"
+}

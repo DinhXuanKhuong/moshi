@@ -1,0 +1,21 @@
+{
+  "response": "Alright, with the catcher moving to second, here’s your lineup Firstly, Ohtani stays at designated hitter. Second, Betts is still the shortstop. Third, Pajes is still in right field. Fourth, Muncy, who was at third, now moves to left field. Fifth, Freeman, who was at first, is now the catcher. Sixth, Dean stays in center field. Seventh, Smith, who was catching, moves to second base. Eighth, Bobby Hernandez, who was at second,",
+  "response_tokens": 110,
+  "history_seconds": 285.84000000000003,
+  "final_user_seconds": 11.36,
+  "time_to_first_speech_ms": 240.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": true,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 4090,
+  "batch_seconds": 269.56721236696467,
+  "batch_slots": 8,
+  "batch_steps": 6160,
+  "peak_vram_allocated_bytes": 28990510592,
+  "peak_vram_reserved_bytes": 29697769472,
+  "id": "cx9isa3t89y62fgf",
+  "axis": "VOICE_EDITING",
+  "batch_id": "2ghuwgcuvnxvacfo"
+}

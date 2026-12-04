@@ -1,0 +1,21 @@
+{
+  "response": "Oh, sorry! Just a toast. I've been cleaning all morning, and I need to refresh my palate. One beer should do the trick.",
+  "response_tokens": 33,
+  "history_seconds": 132.72,
+  "final_user_seconds": 12.56,
+  "time_to_first_speech_ms": -1040.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1920,
+  "batch_seconds": 109.89531523105688,
+  "batch_slots": 8,
+  "batch_steps": 2549,
+  "peak_vram_allocated_bytes": 28774930944,
+  "peak_vram_reserved_bytes": 29678895104,
+  "id": "29pt08qoenwb88ar",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "vxl0w052qh5jpd44"
+}

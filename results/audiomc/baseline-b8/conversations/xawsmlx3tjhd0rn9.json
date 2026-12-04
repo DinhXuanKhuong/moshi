@@ -1,0 +1,21 @@
+{
+  "response": "Alright, got it! Let's get started. That's the plan. That's fine. We'll just pick up the kids from school. Alright, got it! That's good. Let's go over the remaining ingredients. Yeah, that sounds good. That's Good call. We'llll do that. So, that's it. We'veve got everything we need for the dinner. Let's get started on putting together the menu and planning out the rest of the day. Good idea. That's great. Let's do that. That's perfect. We'll get this dinner done. Sure, no problem. Great, I'll do that. Let's schedule a time to go over the menu and the rest of the day next week.",
+  "response_tokens": 171,
+  "history_seconds": 177.44,
+  "final_user_seconds": 144.08,
+  "time_to_first_speech_ms": -129520.00000000001,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 4101,
+  "batch_seconds": 199.72928894101642,
+  "batch_slots": 8,
+  "batch_steps": 4575,
+  "peak_vram_allocated_bytes": 28901316608,
+  "peak_vram_reserved_bytes": 29576134656,
+  "id": "xawsmlx3tjhd0rn9",
+  "axis": "VOICE_EDITING",
+  "batch_id": "jxz5tkwma7iywbk4"
+}

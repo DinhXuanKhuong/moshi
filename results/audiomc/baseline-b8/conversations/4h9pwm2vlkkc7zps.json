@@ -1,0 +1,21 @@
+{
+  "response": "What do these trains have in terms of price? The price Just So, The Scottish train is pretty unique.",
+  "response_tokens": 22,
+  "history_seconds": 522.8,
+  "final_user_seconds": 13.280000000000001,
+  "time_to_first_speech_ms": -11200.000000000002,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 6733,
+  "batch_seconds": 293.4983953491319,
+  "batch_slots": 8,
+  "batch_steps": 6745,
+  "peak_vram_allocated_bytes": 29034808832,
+  "peak_vram_reserved_bytes": 29729226752,
+  "id": "4h9pwm2vlkkc7zps",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "m0ka7fxpypas3szk"
+}

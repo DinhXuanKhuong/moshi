@@ -1,0 +1,21 @@
+{
+  "response": "Well, it does make me think more about public acceptance. While the vaccine campaign might be more effective, it's also more likely to face resistance from those who are wary of vaccines. So, it's not necessarily a better choice.",
+  "response_tokens": 50,
+  "history_seconds": 217.28,
+  "final_user_seconds": 8.96,
+  "time_to_first_speech_ms": 80.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3023,
+  "batch_seconds": 536.8266668228898,
+  "batch_slots": 8,
+  "batch_steps": 12311,
+  "peak_vram_allocated_bytes": 29364051456,
+  "peak_vram_reserved_bytes": 30414995456,
+  "id": "j8jyl7b54ia961nv",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "bqv163pv4mz6orh9"
+}

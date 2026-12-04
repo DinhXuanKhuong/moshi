@@ -1,0 +1,21 @@
+{
+  "response": "And don't forget to keep an eye on your electronics. Oh, I'm always happy to help with food recommendations. In Madrid, you have to try some authentic Spanish cuisine, like paella, sardines, or chorizo. If you're in the city center, try La Bodeguia del Monedal. It's one of the greatest restaurants.",
+  "response_tokens": 81,
+  "history_seconds": 85.52,
+  "final_user_seconds": 13.76,
+  "time_to_first_speech_ms": -12960.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1473,
+  "batch_seconds": 112.15869570104405,
+  "batch_slots": 8,
+  "batch_steps": 2595,
+  "peak_vram_allocated_bytes": 28759020544,
+  "peak_vram_reserved_bytes": 29628563456,
+  "id": "mcfx9dirq5hgldxo",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "mcfx9dirq5hgldxo"
+}

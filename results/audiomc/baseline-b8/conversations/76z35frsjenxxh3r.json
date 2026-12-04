@@ -1,0 +1,21 @@
+{
+  "response": "Yes, *Frankenstein* would be a great adaptation for a modern movie. It's got a unique story, great visuals, and strong cultural relevance. It's just a matter of finding the right way to adapt the novel without making it feel like we've seen it before.",
+  "response_tokens": 60,
+  "history_seconds": 193.28,
+  "final_user_seconds": 8.16,
+  "time_to_first_speech_ms": -720.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2717,
+  "batch_seconds": 405.43177065602504,
+  "batch_slots": 8,
+  "batch_steps": 9356,
+  "peak_vram_allocated_bytes": 29178801664,
+  "peak_vram_reserved_bytes": 29976690688,
+  "id": "76z35frsjenxxh3r",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "0c279b8w6dvaf67m"
+}

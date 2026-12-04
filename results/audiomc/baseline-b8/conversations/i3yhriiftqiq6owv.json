@@ -1,0 +1,21 @@
+{
+  "response": "You’re assuming that cloud solutions are not secure. But cloud providers have strong security measures in place. How did you evaluate the threat of your data being downloaded remotely? What specific measures do you need to protect your data?",
+  "response_tokens": 45,
+  "history_seconds": 122.08,
+  "final_user_seconds": 11.76,
+  "time_to_first_speech_ms": -2960.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1829,
+  "batch_seconds": 113.5104736390058,
+  "batch_slots": 8,
+  "batch_steps": 2522,
+  "peak_vram_allocated_bytes": 28759165952,
+  "peak_vram_reserved_bytes": 29169287168,
+  "id": "i3yhriiftqiq6owv",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "aptei3ykho74yxb5"
+}

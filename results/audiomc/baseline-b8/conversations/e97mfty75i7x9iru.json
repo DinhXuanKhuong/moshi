@@ -1,0 +1,21 @@
+{
+  "response": "No problem. Just remember, listen to your body, drink plenty of fluids and eat what you can. And if you have a fever, take some over-the-counter medicine. And if you have a stuffy nose, try a steamy shower or a humidifier.",
+  "response_tokens": 56,
+  "history_seconds": 119.36,
+  "final_user_seconds": 12.96,
+  "time_to_first_speech_ms": -5120.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1783,
+  "batch_seconds": 124.55399512895383,
+  "batch_slots": 8,
+  "batch_steps": 2863,
+  "peak_vram_allocated_bytes": 28790177792,
+  "peak_vram_reserved_bytes": 29672603648,
+  "id": "e97mfty75i7x9iru",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "ecnmz676mfbsmb62"
+}

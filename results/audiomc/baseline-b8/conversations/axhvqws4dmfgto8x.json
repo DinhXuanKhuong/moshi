@@ -1,0 +1,21 @@
+{
+  "response": "To avoid overcooking, make sure to stir the sauce regularly, and add more liquid if it starts to get too thick. To prevent the noodles from sticking together, you can toss them with a sprinkling of oil or a generous amount of salt.",
+  "response_tokens": 57,
+  "history_seconds": 171.20000000000002,
+  "final_user_seconds": 15.280000000000001,
+  "time_to_first_speech_ms": 240.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2505,
+  "batch_seconds": 453.7375982638914,
+  "batch_slots": 8,
+  "batch_steps": 10472,
+  "peak_vram_allocated_bytes": 29249467904,
+  "peak_vram_reserved_bytes": 29878124544,
+  "id": "axhvqws4dmfgto8x",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "axhvqws4dmfgto8x"
+}

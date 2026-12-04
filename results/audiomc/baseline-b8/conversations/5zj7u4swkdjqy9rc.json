@@ -1,0 +1,21 @@
+{
+  "response": "Okay, um, let me just... Alright, I've got five bunches of plantain. No problem. I've also added the drinks request. Alright, I'm good to go. Let's start preparing for the party.",
+  "response_tokens": 54,
+  "history_seconds": 206.96,
+  "final_user_seconds": 47.12,
+  "time_to_first_speech_ms": -29360.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3227,
+  "batch_seconds": 289.18486334290355,
+  "batch_slots": 8,
+  "batch_steps": 6609,
+  "peak_vram_allocated_bytes": 29029590528,
+  "peak_vram_reserved_bytes": 29735518208,
+  "id": "5zj7u4swkdjqy9rc",
+  "axis": "VOICE_EDITING",
+  "batch_id": "rav7fvve523fnnzy"
+}

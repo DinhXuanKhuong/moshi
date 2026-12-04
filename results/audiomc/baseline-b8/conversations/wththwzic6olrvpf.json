@@ -1,0 +1,21 @@
+{
+  "response": "it's � but the",
+  "response_tokens": 7,
+  "history_seconds": 631.12,
+  "final_user_seconds": 74.56,
+  "time_to_first_speech_ms": -15760.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 8823,
+  "batch_seconds": 383.33938560890965,
+  "batch_slots": 8,
+  "batch_steps": 8833,
+  "peak_vram_allocated_bytes": 29168786944,
+  "peak_vram_reserved_bytes": 29771169792,
+  "id": "wththwzic6olrvpf",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "j2w3ukj4126zg7l0"
+}

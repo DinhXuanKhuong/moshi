@@ -1,0 +1,21 @@
+{
+  "response": "Of course. Here are five questions for you to practice with.",
+  "response_tokens": 13,
+  "history_seconds": 202.96,
+  "final_user_seconds": 4.08,
+  "time_to_first_speech_ms": 1200.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2655,
+  "batch_seconds": 115.48025951301679,
+  "batch_slots": 8,
+  "batch_steps": 2656,
+  "peak_vram_allocated_bytes": 28777647104,
+  "peak_vram_reserved_bytes": 29334962176,
+  "id": "z4ekuxb6hcrj6wzs",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "ifsy9f6m9boyhgvb"
+}

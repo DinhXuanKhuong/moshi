@@ -1,0 +1,21 @@
+{
+  "response": "Got it! You need to call the cleaning team for a deep cleaning, which is at 5. Then you'll need to squeeze the payment issue between the rota and the cleaning team. That should help keep everything on track.",
+  "response_tokens": 48,
+  "history_seconds": 201.44,
+  "final_user_seconds": 24.560000000000002,
+  "time_to_first_speech_ms": -5680.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2891,
+  "batch_seconds": 125.33871259400621,
+  "batch_slots": 8,
+  "batch_steps": 2896,
+  "peak_vram_allocated_bytes": 28792276480,
+  "peak_vram_reserved_bytes": 29391585280,
+  "id": "2wdftg6lmz7n46n6",
+  "axis": "VOICE_EDITING",
+  "batch_id": "4lohd1lluiqx1rn6"
+}

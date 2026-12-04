@@ -1,0 +1,21 @@
+{
+  "response": "I wanted to push the boundaries of what could be considered a traditional French film. I wanted to challenge the status quo and create something that would captivate audiences worldwide. That's...",
+  "response_tokens": 40,
+  "history_seconds": 105.04,
+  "final_user_seconds": 8.56,
+  "time_to_first_speech_ms": -1680.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1558,
+  "batch_seconds": 132.02842037705705,
+  "batch_slots": 8,
+  "batch_steps": 3051,
+  "peak_vram_allocated_bytes": 28792802816,
+  "peak_vram_reserved_bytes": 29397876736,
+  "id": "ad99e7sw4uv7rsyc",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "qqnx4j269p1gtwfc"
+}

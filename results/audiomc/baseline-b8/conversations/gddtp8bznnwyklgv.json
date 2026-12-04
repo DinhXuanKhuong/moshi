@@ -1,0 +1,21 @@
+{
+  "response": "I remember you mentioning some others, but I'm not",
+  "response_tokens": 12,
+  "history_seconds": 291.68,
+  "final_user_seconds": 7.2,
+  "time_to_first_speech_ms": 240.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3783,
+  "batch_seconds": 269.87888924987055,
+  "batch_slots": 8,
+  "batch_steps": 6212,
+  "peak_vram_allocated_bytes": 29005858304,
+  "peak_vram_reserved_bytes": 29678895104,
+  "id": "gddtp8bznnwyklgv",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "3ssrtpw6sztj6oql"
+}

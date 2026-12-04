@@ -1,0 +1,21 @@
+{
+  "response": "No problem, I have it now. Perfect. I have all the members and the numbers. No problem. That's all the information I needed. Take your time. I'll be right here.",
+  "response_tokens": 42,
+  "history_seconds": 186.24,
+  "final_user_seconds": 66.0,
+  "time_to_first_speech_ms": -50000.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3155,
+  "batch_seconds": 293.4983953491319,
+  "batch_slots": 8,
+  "batch_steps": 6745,
+  "peak_vram_allocated_bytes": 29034808832,
+  "peak_vram_reserved_bytes": 29729226752,
+  "id": "jkg5srtnu934jvxl",
+  "axis": "VOICE_EDITING",
+  "batch_id": "m0ka7fxpypas3szk"
+}

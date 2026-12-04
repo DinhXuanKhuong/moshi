@@ -1,0 +1,21 @@
+{
+  "response": "It's about a 400-mile drive. Without traffic, it should take around six and a half to seven hours.",
+  "response_tokens": 28,
+  "history_seconds": 103.76,
+  "final_user_seconds": 12.64,
+  "time_to_first_speech_ms": 80.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1555,
+  "batch_seconds": 113.98116072290577,
+  "batch_slots": 8,
+  "batch_steps": 2625,
+  "peak_vram_allocated_bytes": 28779499008,
+  "peak_vram_reserved_bytes": 29794238464,
+  "id": "6yl17f9d7bhxm56c",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "jx10og2va1tgc2ji"
+}

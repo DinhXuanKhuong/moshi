@@ -1,0 +1,21 @@
+{
+  "response": "Chocolate is always a great option. Here's a delicious chocolate cake recipe. Mix together flour, chocolate chips, sugar, butter, eggs, milk, and vanilla.",
+  "response_tokens": 34,
+  "history_seconds": 111.84,
+  "final_user_seconds": 10.08,
+  "time_to_first_speech_ms": 240.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1727,
+  "batch_seconds": 140.7511751090642,
+  "batch_slots": 8,
+  "batch_steps": 3227,
+  "peak_vram_allocated_bytes": 28809655808,
+  "peak_vram_reserved_bytes": 29540483072,
+  "id": "xx4bn8e3jsb0u3xq",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "v2t3sw4pbt7xppud"
+}

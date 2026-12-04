@@ -1,0 +1,21 @@
+{
+  "response": "Yes, I definitely agree with your analysis. The fit at the waist is the key to getting the whole garment to hang properly. It's a good argument, and I think it will make for a great essay.",
+  "response_tokens": 44,
+  "history_seconds": 85.2,
+  "final_user_seconds": 6.32,
+  "time_to_first_speech_ms": 400.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1304,
+  "batch_seconds": 108.86012858198956,
+  "batch_slots": 8,
+  "batch_steps": 2506,
+  "peak_vram_allocated_bytes": 28769067008,
+  "peak_vram_reserved_bytes": 29295116288,
+  "id": "g5wxolsu609vrz87",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "g5wxolsu609vrz87"
+}

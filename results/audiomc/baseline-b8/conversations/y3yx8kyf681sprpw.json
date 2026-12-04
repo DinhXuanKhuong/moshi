@@ -1,0 +1,21 @@
+{
+  "response": "Great. So we'd need a larger suite for three people and your friend, around four people in total. Should work fine. No problem. Let me just make a note of the new details. You're welcome. I'll make those changes right away. Just let me know if there's anything else you need.",
+  "response_tokens": 68,
+  "history_seconds": 176.16,
+  "final_user_seconds": 35.6,
+  "time_to_first_speech_ms": -21520.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2737,
+  "batch_seconds": 132.02842037705705,
+  "batch_slots": 8,
+  "batch_steps": 3051,
+  "peak_vram_allocated_bytes": 28792802816,
+  "peak_vram_reserved_bytes": 29397876736,
+  "id": "y3yx8kyf681sprpw",
+  "axis": "VOICE_EDITING",
+  "batch_id": "qqnx4j269p1gtwfc"
+}

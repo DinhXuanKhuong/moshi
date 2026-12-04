@@ -1,0 +1,21 @@
+{
+  "response": "Okay, I've made the changes. You should have the same order as before. Got it. I've taken off one regular sausage and peppers and added an extra cheese on one of the cheesey breads. Is that everything for your order?",
+  "response_tokens": 53,
+  "history_seconds": 101.92,
+  "final_user_seconds": 22.16,
+  "time_to_first_speech_ms": -5760.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1670,
+  "batch_seconds": 104.5779956469778,
+  "batch_slots": 8,
+  "batch_steps": 2406,
+  "peak_vram_allocated_bytes": 28756551168,
+  "peak_vram_reserved_bytes": 29976690688,
+  "id": "ya1s5tuql4q274f6",
+  "axis": "VOICE_EDITING",
+  "batch_id": "4cvmg9ainwg15lgv"
+}

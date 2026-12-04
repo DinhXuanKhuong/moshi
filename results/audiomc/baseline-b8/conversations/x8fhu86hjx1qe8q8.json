@@ -1,0 +1,21 @@
+{
+  "response": "Yes, quantum mechanics is definitely a challenging concept, but it's also a very important one. It's the foundation of modern physics, and it's fascinating to learn about. It's also a topic that can help students understand the world around them better.",
+  "response_tokens": 55,
+  "history_seconds": 221.84,
+  "final_user_seconds": 10.88,
+  "time_to_first_speech_ms": -1280.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3072,
+  "batch_seconds": 153.9496254560072,
+  "batch_slots": 8,
+  "batch_steps": 3525,
+  "peak_vram_allocated_bytes": 28830086144,
+  "peak_vram_reserved_bytes": 29540483072,
+  "id": "x8fhu86hjx1qe8q8",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "rjl1zsla2uuxj4pg"
+}

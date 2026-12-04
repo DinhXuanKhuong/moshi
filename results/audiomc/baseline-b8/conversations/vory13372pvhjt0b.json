@@ -1,0 +1,21 @@
+{
+  "response": "it's only reason why the",
+  "response_tokens": 7,
+  "history_seconds": 534.08,
+  "final_user_seconds": 9.76,
+  "time_to_first_speech_ms": 3760.0000000000005,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 6884,
+  "batch_seconds": 301.44940363802016,
+  "batch_slots": 8,
+  "batch_steps": 6887,
+  "peak_vram_allocated_bytes": 29040768512,
+  "peak_vram_reserved_bytes": 29555163136,
+  "id": "vory13372pvhjt0b",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "kxzgjdsawa3n87k0"
+}

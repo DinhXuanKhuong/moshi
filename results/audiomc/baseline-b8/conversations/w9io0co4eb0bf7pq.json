@@ -1,0 +1,21 @@
+{
+  "response": "That sounds like a great addition! Sounds like a fun and delicious spread! I'm sure your family will love it! Toilet is a great option, too. If you're going for a smaller meal, you could do a taco thing. That sounds like a perfect solution! That's a great idea! That would work, too. And for dessert, what do you have in mind? That's a great idea! I'm sure they'll love it! Sounds like a fun and delicious spread! I'm sure your family will love it! That's a great choice! That's a great choice, too! That's a great idea! That's a great idea! That's a great idea! That's a great idea!",
+  "response_tokens": 163,
+  "history_seconds": 148.72,
+  "final_user_seconds": 182.24,
+  "time_to_first_speech_ms": -165840.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 4139,
+  "batch_seconds": 217.8133590540383,
+  "batch_slots": 8,
+  "batch_steps": 5012,
+  "peak_vram_allocated_bytes": 28926709248,
+  "peak_vram_reserved_bytes": 29569843200,
+  "id": "w9io0co4eb0bf7pq",
+  "axis": "VOICE_EDITING",
+  "batch_id": "rfpmjh0mwk6u5x1d"
+}

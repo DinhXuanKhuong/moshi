@@ -1,0 +1,21 @@
+{
+  "response": "You're right. It's a bit of a tricky question, as it's not a black and white issue. The Ottomans' takeover of Constantinople was a significant factor, but it wasn't the only one. The Portuguese were already on the rise in terms of their seafaring prowess.",
+  "response_tokens": 67,
+  "history_seconds": 160.48,
+  "final_user_seconds": 14.64,
+  "time_to_first_speech_ms": -800.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2387,
+  "batch_seconds": 104.0213917279616,
+  "batch_slots": 8,
+  "batch_steps": 2401,
+  "peak_vram_allocated_bytes": 28751983616,
+  "peak_vram_reserved_bytes": 30249320448,
+  "id": "dajs6cw2qo0dwzh2",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "txo2dzkx8h5rzo0u"
+}

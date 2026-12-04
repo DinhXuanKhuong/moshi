@@ -1,0 +1,21 @@
+{
+  "response": "That's a great choice. That's actually quite low. That's a good sign. It will make your ride a little smoother. That's a great sign. I wouldn't say you need to take any extra precautions. Your car is in good condition, and you're driving at a safe speed, so the wind should flow around you, not against you.",
+  "response_tokens": 81,
+  "history_seconds": 233.12,
+  "final_user_seconds": 76.8,
+  "time_to_first_speech_ms": -57600.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 4017,
+  "batch_seconds": 199.72928894101642,
+  "batch_slots": 8,
+  "batch_steps": 4575,
+  "peak_vram_allocated_bytes": 28901316608,
+  "peak_vram_reserved_bytes": 29576134656,
+  "id": "rc7iw0rd5w4phwp6",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "jxz5tkwma7iywbk4"
+}

@@ -1,0 +1,21 @@
+{
+  "response": "Sure. In Account A, you hold a diverse portfolio of various stocks. The value of each stock is listed below. Stock 1, value, one thousand dollars Stock 2, value, two thousand dollars Stock 3, value, four thousand dollars Stock 4, value, five thousand dollars.",
+  "response_tokens": 61,
+  "history_seconds": 120.32000000000001,
+  "final_user_seconds": 21.28,
+  "time_to_first_speech_ms": -2480.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2049,
+  "batch_seconds": 135.97891768999398,
+  "batch_slots": 8,
+  "batch_steps": 3126,
+  "peak_vram_allocated_bytes": 28803696640,
+  "peak_vram_reserved_bytes": 29408362496,
+  "id": "es0spo7iyrmw7o99",
+  "axis": "VOICE_EDITING",
+  "batch_id": "ifm017r8prxig8fs"
+}

@@ -1,0 +1,21 @@
+{
+  "response": "Yeah, definitely. Just rub the  grip with the oily lubrive or beeswax on the handle. It’ll help the grip stick better and keep your sword in your hand without having to redo the entire thing.",
+  "response_tokens": 50,
+  "history_seconds": 475.76,
+  "final_user_seconds": 13.040000000000001,
+  "time_to_first_speech_ms": 2640.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 6300,
+  "batch_seconds": 487.4635884119198,
+  "batch_slots": 8,
+  "batch_steps": 11205,
+  "peak_vram_allocated_bytes": 29294140928,
+  "peak_vram_reserved_bytes": 30127685632,
+  "id": "ron570csvfkjsw3h",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "f3eqnve7311r9dac"
+}

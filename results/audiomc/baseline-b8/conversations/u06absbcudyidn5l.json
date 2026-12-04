@@ -1,0 +1,21 @@
+{
+  "response": "Some common causes of redness and inflammation include skin conditions like rosacea, eczema, and psoriasis. Sure, the following symptoms are typical of vasculitis:",
+  "response_tokens": 36,
+  "history_seconds": 334.56,
+  "final_user_seconds": 41.84,
+  "time_to_first_speech_ms": -24640.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 4707,
+  "batch_seconds": 338.9942764248699,
+  "batch_slots": 8,
+  "batch_steps": 7781,
+  "peak_vram_allocated_bytes": 29103191552,
+  "peak_vram_reserved_bytes": 29571940352,
+  "id": "u06absbcudyidn5l",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "0a9pem4oqz9ty2fi"
+}

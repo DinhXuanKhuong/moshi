@@ -1,0 +1,21 @@
+{
+  "response": "Sure! For the spicy nachos, you'll need some dried chilies, tacos, or chipotle peppers, and some salsa. You can cook the cheese and meat before adding them to the nachos, and then add the salsa and peppers near the end.",
+  "response_tokens": 65,
+  "history_seconds": 145.52,
+  "final_user_seconds": 9.6,
+  "time_to_first_speech_ms": 560.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2140,
+  "batch_seconds": 153.9496254560072,
+  "batch_slots": 8,
+  "batch_steps": 3525,
+  "peak_vram_allocated_bytes": 28830086144,
+  "peak_vram_reserved_bytes": 29540483072,
+  "id": "z7o41boez5s3n7tp",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "rjl1zsla2uuxj4pg"
+}

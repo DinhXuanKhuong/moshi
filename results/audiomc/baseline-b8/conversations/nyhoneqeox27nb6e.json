@@ -1,0 +1,21 @@
+{
+  "response": "Dr. Seuss' Green Eggs and Ham, The Wizard of Oz, and The Cat in the Hat.",
+  "response_tokens": 24,
+  "history_seconds": 48.96,
+  "final_user_seconds": 6.24,
+  "time_to_first_speech_ms": 80.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 772,
+  "batch_seconds": 117.86653936794028,
+  "batch_slots": 8,
+  "batch_steps": 2725,
+  "peak_vram_allocated_bytes": 28773838336,
+  "peak_vram_reserved_bytes": 30127685632,
+  "id": "nyhoneqeox27nb6e",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "nyhoneqeox27nb6e"
+}

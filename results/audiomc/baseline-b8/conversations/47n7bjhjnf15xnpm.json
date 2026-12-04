@@ -1,0 +1,21 @@
+{
+  "response": "12.30 on Wednesday should work perfectly. Just make sure to let me know if you’d like me to follow up with a follow-up email to confirm the meeting or any details.",
+  "response_tokens": 42,
+  "history_seconds": 210.96,
+  "final_user_seconds": 9.28,
+  "time_to_first_speech_ms": -480.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2874,
+  "batch_seconds": 525.3022931499872,
+  "batch_slots": 8,
+  "batch_steps": 12022,
+  "peak_vram_allocated_bytes": 29345278464,
+  "peak_vram_reserved_bytes": 30345789440,
+  "id": "47n7bjhjnf15xnpm",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "qgfhsipq20m9j758"
+}

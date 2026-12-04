@@ -1,0 +1,21 @@
+{
+  "response": "Certainly. Thor would be a 10 for his cosmic power and strength. Iron Man would be a 9, thanks to his incredible suit's abilities. Captain America would be a 7, as he's still a super soldier. Thanos would be a 9, since he's one of the most powerful beings in the universe. And Hela would be a 9, as she's almost unstoppable.",
+  "response_tokens": 92,
+  "history_seconds": 178.0,
+  "final_user_seconds": 6.24,
+  "time_to_first_speech_ms": 1040.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2589,
+  "batch_seconds": 112.15869570104405,
+  "batch_slots": 8,
+  "batch_steps": 2595,
+  "peak_vram_allocated_bytes": 28759020544,
+  "peak_vram_reserved_bytes": 29628563456,
+  "id": "yyb9js21toktza57",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "mcfx9dirq5hgldxo"
+}

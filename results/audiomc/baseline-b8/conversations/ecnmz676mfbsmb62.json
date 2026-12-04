@@ -1,0 +1,21 @@
+{
+  "response": "Yup! Absolutely!",
+  "response_tokens": 5,
+  "history_seconds": 52.32,
+  "final_user_seconds": 14.64,
+  "time_to_first_speech_ms": -2400.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 848,
+  "batch_seconds": 124.55399512895383,
+  "batch_slots": 8,
+  "batch_steps": 2863,
+  "peak_vram_allocated_bytes": 28790177792,
+  "peak_vram_reserved_bytes": 29672603648,
+  "id": "ecnmz676mfbsmb62",
+  "axis": "VOICE_EDITING",
+  "batch_id": "ecnmz676mfbsmb62"
+}

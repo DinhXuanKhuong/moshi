@@ -1,0 +1,21 @@
+{
+  "response": "I’m still struggling with this. Both options have their strengths and weaknesses. It's hard to pick just one.",
+  "response_tokens": 25,
+  "history_seconds": 184.08,
+  "final_user_seconds": 13.200000000000001,
+  "time_to_first_speech_ms": -1440.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2538,
+  "batch_seconds": 405.43177065602504,
+  "batch_slots": 8,
+  "batch_steps": 9356,
+  "peak_vram_allocated_bytes": 29178801664,
+  "peak_vram_reserved_bytes": 29976690688,
+  "id": "ye2g79nt78wrtez9",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "0c279b8w6dvaf67m"
+}

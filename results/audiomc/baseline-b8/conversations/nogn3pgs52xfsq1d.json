@@ -1,0 +1,21 @@
+{
+  "response": "That's correct. Pluto was demoted from planet status in 2006.",
+  "response_tokens": 19,
+  "history_seconds": 116.8,
+  "final_user_seconds": 26.48,
+  "time_to_first_speech_ms": -10240.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1793,
+  "batch_seconds": 121.88092529191636,
+  "batch_slots": 8,
+  "batch_steps": 2817,
+  "peak_vram_allocated_bytes": 28776042496,
+  "peak_vram_reserved_bytes": 29332865024,
+  "id": "nogn3pgs52xfsq1d",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "i8abblfmckouta9g"
+}

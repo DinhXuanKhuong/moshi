@@ -1,0 +1,21 @@
+{
+  "response": "That’s a great idea. Maybe plant them as trees. They could grow to be quite large, but they can also be pruned and shaped to fit a smaller space, if needed. They’ll definitely add a unique flavor to your dishes.",
+  "response_tokens": 52,
+  "history_seconds": 101.92,
+  "final_user_seconds": 21.28,
+  "time_to_first_speech_ms": -2480.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1722,
+  "batch_seconds": 102.07878544391133,
+  "batch_slots": 8,
+  "batch_steps": 2371,
+  "peak_vram_allocated_bytes": 28740069888,
+  "peak_vram_reserved_bytes": 29376905216,
+  "id": "qf21hrteqxw6y5qs",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "3n3kop20spdaguiq"
+}

@@ -1,0 +1,21 @@
+{
+  "response": "That's great news! ''That sounds like a good plan. I'm sure they'll appreciate it.",
+  "response_tokens": 24,
+  "history_seconds": 321.52,
+  "final_user_seconds": 35.36,
+  "time_to_first_speech_ms": -19600.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 4463,
+  "batch_seconds": 525.3022931499872,
+  "batch_slots": 8,
+  "batch_steps": 12022,
+  "peak_vram_allocated_bytes": 29345278464,
+  "peak_vram_reserved_bytes": 30345789440,
+  "id": "6w6ts8jboir26lie",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "qgfhsipq20m9j758"
+}

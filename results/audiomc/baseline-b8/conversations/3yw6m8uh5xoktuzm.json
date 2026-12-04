@@ -1,0 +1,21 @@
+{
+  "response": "That's it! You’ve got everything on your list. And a bottle of beer for the party! Certainly! Here’s the list, and I’ll make sure to give you the chocolates and the beer. Let’s have a fun Halloween party!",
+  "response_tokens": 58,
+  "history_seconds": 83.92,
+  "final_user_seconds": 30.96,
+  "time_to_first_speech_ms": -22400.000000000004,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1547,
+  "batch_seconds": 94.81226910091937,
+  "batch_slots": 8,
+  "batch_steps": 2186,
+  "peak_vram_allocated_bytes": 28735378432,
+  "peak_vram_reserved_bytes": 29735518208,
+  "id": "3yw6m8uh5xoktuzm",
+  "axis": "VOICE_EDITING",
+  "batch_id": "0nc5r9ik87fhkza4"
+}

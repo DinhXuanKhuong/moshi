@@ -1,0 +1,21 @@
+{
+  "response": "There are many meetings, both men and women's, and the experience is shared.",
+  "response_tokens": 18,
+  "history_seconds": 65.44,
+  "final_user_seconds": 10.8,
+  "time_to_first_speech_ms": -80.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1028,
+  "batch_seconds": 79.23551050201058,
+  "batch_slots": 8,
+  "batch_steps": 1826,
+  "peak_vram_allocated_bytes": 28725378560,
+  "peak_vram_reserved_bytes": 29576134656,
+  "id": "q6uxm8qow469vmoe",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "jfpo5ab5a6igvay0"
+}

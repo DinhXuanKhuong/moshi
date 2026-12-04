@@ -1,0 +1,21 @@
+{
+  "response": "Okay, switching that back to one pack. Thats all set! All your shopping is ready! Sure, here's what we’ve got: . . .",
+  "response_tokens": 37,
+  "history_seconds": 215.92000000000002,
+  "final_user_seconds": 33.2,
+  "time_to_first_speech_ms": -27120.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3190,
+  "batch_seconds": 289.18486334290355,
+  "batch_slots": 8,
+  "batch_steps": 6609,
+  "peak_vram_allocated_bytes": 29029590528,
+  "peak_vram_reserved_bytes": 29735518208,
+  "id": "0cedw3t3jbc10muo",
+  "axis": "VOICE_EDITING",
+  "batch_id": "rav7fvve523fnnzy"
+}

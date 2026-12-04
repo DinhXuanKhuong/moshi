@@ -1,0 +1,21 @@
+{
+  "response": "You should call the customer and thank them for their input. You can say something like, Thank you for your input. I'll take your suggestions into account and make sure the mugs are a perfect fit with your wedding theme.",
+  "response_tokens": 48,
+  "history_seconds": 201.84,
+  "final_user_seconds": 4.4,
+  "time_to_first_speech_ms": 320.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2737,
+  "batch_seconds": 250.09672394301742,
+  "batch_slots": 8,
+  "batch_steps": 5775,
+  "peak_vram_allocated_bytes": 28960957952,
+  "peak_vram_reserved_bytes": 29295116288,
+  "id": "003p0ztngelj6glk",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "003p0ztngelj6glk"
+}

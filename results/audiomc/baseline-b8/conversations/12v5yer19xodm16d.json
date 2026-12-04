@@ -1,0 +1,21 @@
+{
+  "response": "You can add more options like a Bluetooth or USB card if you need them. I'm so tired. Maybe just a water.",
+  "response_tokens": 27,
+  "history_seconds": 304.8,
+  "final_user_seconds": 24.96,
+  "time_to_first_speech_ms": -22320.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 4124,
+  "batch_seconds": 467.50689258496277,
+  "batch_slots": 8,
+  "batch_steps": 10800,
+  "peak_vram_allocated_bytes": 29269194240,
+  "peak_vram_reserved_bytes": 29915873280,
+  "id": "12v5yer19xodm16d",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "hq46sca5c507fylq"
+}

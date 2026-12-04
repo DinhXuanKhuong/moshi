@@ -1,0 +1,21 @@
+{
+  "response": "||Sure, thank you. I update your notes with the schedule. ::Sure, thank you. I'm adding the guest count and the coffee order to your notes.",
+  "response_tokens": 38,
+  "history_seconds": 266.0,
+  "final_user_seconds": 25.2,
+  "time_to_first_speech_ms": -16720.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3701,
+  "batch_seconds": 289.18486334290355,
+  "batch_slots": 8,
+  "batch_steps": 6609,
+  "peak_vram_allocated_bytes": 29029590528,
+  "peak_vram_reserved_bytes": 29735518208,
+  "id": "m3dswouauugireez",
+  "axis": "VOICE_EDITING",
+  "batch_id": "rav7fvve523fnnzy"
+}

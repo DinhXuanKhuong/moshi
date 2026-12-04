@@ -1,0 +1,21 @@
+{
+  "response": "You're welcome. It's always good to educate yourself and friends about diabetes. Of course! I' here to help. What's your question?",
+  "response_tokens": 33,
+  "history_seconds": 133.68,
+  "final_user_seconds": 18.0,
+  "time_to_first_speech_ms": -5920.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1956,
+  "batch_seconds": 110.75153880380094,
+  "batch_slots": 8,
+  "batch_steps": 2540,
+  "peak_vram_allocated_bytes": 28760378368,
+  "peak_vram_reserved_bytes": 29571940352,
+  "id": "k0p8b7l6z59leer9",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "3mdmwb8k56jw83uy"
+}

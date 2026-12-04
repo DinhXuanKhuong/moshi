@@ -1,0 +1,21 @@
+{
+  "response": "Begin with the simple stuff.",
+  "response_tokens": 7,
+  "history_seconds": 349.6,
+  "final_user_seconds": 19.84,
+  "time_to_first_speech_ms": -2800.0000000000005,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 4620,
+  "batch_seconds": 250.09672394301742,
+  "batch_slots": 8,
+  "batch_steps": 5775,
+  "peak_vram_allocated_bytes": 28960957952,
+  "peak_vram_reserved_bytes": 29295116288,
+  "id": "f2cbuv036j17x3as",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "003p0ztngelj6glk"
+}

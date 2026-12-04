@@ -1,0 +1,21 @@
+{
+  "response": "Once you’ve got your bagel in hand, you'll take a left onto Rosedale Avenue. Keep going straight and take a right onto Hampstead Highway. Then, you'll take a left onto West End Avenue. Finally, you'll take a right onto Ponce de Leon Avenue. And you'll be right at your stop.",
+  "response_tokens": 73,
+  "history_seconds": 69.60000000000001,
+  "final_user_seconds": 5.12,
+  "time_to_first_speech_ms": 1440.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1184,
+  "batch_seconds": 117.86653936794028,
+  "batch_slots": 8,
+  "batch_steps": 2725,
+  "peak_vram_allocated_bytes": 28773838336,
+  "peak_vram_reserved_bytes": 30127685632,
+  "id": "bb09wp1jko16jogk",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "nyhoneqeox27nb6e"
+}

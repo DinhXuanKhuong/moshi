@@ -1,0 +1,21 @@
+{
+  "response": "Let’s break it down. For the citrus, it’s Mandie, your mother, Christine, Christine, and Alex. That's a total of five. For the pears, it’s your mom, your mother-in-law, Melody, Frank, and Ashton. That's a total of six. For the navel oranges, it’s Penny, Tanya, your mom, your mother-in-law, and Kendra. That’s a total of five. sum that up, it’s Mandie, Christine, Chris, Kendra, and your mom for the",
+  "response_tokens": 128,
+  "history_seconds": 322.24,
+  "final_user_seconds": 14.4,
+  "time_to_first_speech_ms": 160.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": true,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 4583,
+  "batch_seconds": 525.3022931499872,
+  "batch_slots": 8,
+  "batch_steps": 12022,
+  "peak_vram_allocated_bytes": 29345278464,
+  "peak_vram_reserved_bytes": 30345789440,
+  "id": "a0j6un80bl7kraou",
+  "axis": "VOICE_EDITING",
+  "batch_id": "qgfhsipq20m9j758"
+}

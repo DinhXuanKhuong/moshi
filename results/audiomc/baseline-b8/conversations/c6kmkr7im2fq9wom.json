@@ -1,0 +1,21 @@
+{
+  "response": "Of course! I'm happy to help. No problem! I understand your concern. Well, if you're interested, you could try their vegan option, which is a veggie tapa with a fried rice side. It' a great option for those who follow a gluten free diet.",
+  "response_tokens": 62,
+  "history_seconds": 227.76,
+  "final_user_seconds": 19.92,
+  "time_to_first_speech_ms": -11120.000000000002,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3203,
+  "batch_seconds": 217.8133590540383,
+  "batch_slots": 8,
+  "batch_steps": 5012,
+  "peak_vram_allocated_bytes": 28926709248,
+  "peak_vram_reserved_bytes": 29569843200,
+  "id": "c6kmkr7im2fq9wom",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "rfpmjh0mwk6u5x1d"
+}

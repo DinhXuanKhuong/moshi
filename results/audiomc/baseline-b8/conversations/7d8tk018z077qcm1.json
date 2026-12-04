@@ -1,0 +1,21 @@
+{
+  "response": "I see. Alright, the new lineup is as follows. Jurickson Profar is leading off, followed by Sean Murphy, Michael Harris the Second, and Ronald Acuña Jr. After them, it's Bo Bichette, Andrés Giménez, and Mauricio Dubon. Drake Baldwin is now batting eighth, and Bobby Buck Bobby is batting ninth.",
+  "response_tokens": 78,
+  "history_seconds": 268.0,
+  "final_user_seconds": 28.560000000000002,
+  "time_to_first_speech_ms": -11840.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3970,
+  "batch_seconds": 171.7247920180671,
+  "batch_slots": 8,
+  "batch_steps": 3972,
+  "peak_vram_allocated_bytes": 28848248832,
+  "peak_vram_reserved_bytes": 30414995456,
+  "id": "7d8tk018z077qcm1",
+  "axis": "VOICE_EDITING",
+  "batch_id": "205p4bxjdx4etluo"
+}

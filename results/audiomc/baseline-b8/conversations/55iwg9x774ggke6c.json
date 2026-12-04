@@ -1,0 +1,21 @@
+{
+  "response": "What was the unknown cause? And what about Miss Gray? Right. Thank you for sharing all this information. Okay. I understand. I see.",
+  "response_tokens": 30,
+  "history_seconds": 70.48,
+  "final_user_seconds": 65.04,
+  "time_to_first_speech_ms": -46720.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1696,
+  "batch_seconds": 104.0213917279616,
+  "batch_slots": 8,
+  "batch_steps": 2401,
+  "peak_vram_allocated_bytes": 28751983616,
+  "peak_vram_reserved_bytes": 30249320448,
+  "id": "55iwg9x774ggke6c",
+  "axis": "VOICE_EDITING",
+  "batch_id": "txo2dzkx8h5rzo0u"
+}

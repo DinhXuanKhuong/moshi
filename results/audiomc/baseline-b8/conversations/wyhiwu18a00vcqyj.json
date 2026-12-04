@@ -1,0 +1,21 @@
+{
+  "response": "I'm not claiming that I did. I'm saying that you are claiming that all antibiotics are the same. And I'm saying that's not true. I'm just pointing out the difference between your statement and mine. But I'm not saying that all antibiotics are the same.",
+  "response_tokens": 62,
+  "history_seconds": 322.96,
+  "final_user_seconds": 11.040000000000001,
+  "time_to_first_speech_ms": 1520.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 4398,
+  "batch_seconds": 536.8266668228898,
+  "batch_slots": 8,
+  "batch_steps": 12311,
+  "peak_vram_allocated_bytes": 29364051456,
+  "peak_vram_reserved_bytes": 30414995456,
+  "id": "wyhiwu18a00vcqyj",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "bqv163pv4mz6orh9"
+}

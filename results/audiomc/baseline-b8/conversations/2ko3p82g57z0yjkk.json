@@ -1,0 +1,21 @@
+{
+  "response": "I would recommend France, Switzerland, and Italy. They all have stunning landscapes, rich history, and great food.",
+  "response_tokens": 24,
+  "history_seconds": 213.28,
+  "final_user_seconds": 4.8,
+  "time_to_first_speech_ms": 2720.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2856,
+  "batch_seconds": 293.4983953491319,
+  "batch_slots": 8,
+  "batch_steps": 6745,
+  "peak_vram_allocated_bytes": 29034808832,
+  "peak_vram_reserved_bytes": 29729226752,
+  "id": "2ko3p82g57z0yjkk",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "m0ka7fxpypas3szk"
+}

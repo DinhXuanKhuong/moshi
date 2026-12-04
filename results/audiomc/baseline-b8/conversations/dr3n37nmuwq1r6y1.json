@@ -1,0 +1,21 @@
+{
+  "response": "That's a lot, but it's great that you're already hearing from them. We have your main donations from Stuffy's Co. and Blinky's and a couple of companies that are willing to donate specific items. We also have a lot of bubble items and 14 blankets. It's a good start, but we should keep...",
+  "response_tokens": 78,
+  "history_seconds": 223.76,
+  "final_user_seconds": 37.6,
+  "time_to_first_speech_ms": -22000.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3471,
+  "batch_seconds": 171.7247920180671,
+  "batch_slots": 8,
+  "batch_steps": 3972,
+  "peak_vram_allocated_bytes": 28848248832,
+  "peak_vram_reserved_bytes": 30414995456,
+  "id": "dr3n37nmuwq1r6y1",
+  "axis": "VOICE_EDITING",
+  "batch_id": "205p4bxjdx4etluo"
+}

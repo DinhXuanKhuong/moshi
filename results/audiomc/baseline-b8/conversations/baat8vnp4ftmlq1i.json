@@ -1,0 +1,21 @@
+{
+  "response": "Ah, the noise your printer made is a common problem that many people face. It's usually caused by the paper getting stuck inside the printer.",
+  "response_tokens": 30,
+  "history_seconds": 239.36,
+  "final_user_seconds": 6.96,
+  "time_to_first_speech_ms": 2160.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3200,
+  "batch_seconds": 269.56721236696467,
+  "batch_slots": 8,
+  "batch_steps": 6160,
+  "peak_vram_allocated_bytes": 28990510592,
+  "peak_vram_reserved_bytes": 29697769472,
+  "id": "baat8vnp4ftmlq1i",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "2ghuwgcuvnxvacfo"
+}

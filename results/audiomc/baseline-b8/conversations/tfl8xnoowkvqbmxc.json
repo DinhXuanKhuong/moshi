@@ -1,0 +1,21 @@
+{
+  "response": ">>Away, use them. You'll have fun with them! '' just turn off the heat and remove the rib.<–",
+  "response_tokens": 30,
+  "history_seconds": 194.0,
+  "final_user_seconds": 26.16,
+  "time_to_first_speech_ms": -10480.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2771,
+  "batch_seconds": 266.79863648302853,
+  "batch_slots": 8,
+  "batch_steps": 6138,
+  "peak_vram_allocated_bytes": 29001664000,
+  "peak_vram_reserved_bytes": 29332865024,
+  "id": "tfl8xnoowkvqbmxc",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "tfl8xnoowkvqbmxc"
+}

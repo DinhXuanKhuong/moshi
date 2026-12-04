@@ -1,0 +1,21 @@
+{
+  "response": "The fourth component is the scapula, or shoulder blade. It's not a direct part of the joint, but it plays a crucial role in rotation by moving the shoulder blade and keeping the humerus stable in the socket. It also helps stabilize the arm and supports the arm during movement.",
+  "response_tokens": 63,
+  "history_seconds": 170.56,
+  "final_user_seconds": 13.200000000000001,
+  "time_to_first_speech_ms": 1520.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2519,
+  "batch_seconds": 113.5104736390058,
+  "batch_slots": 8,
+  "batch_steps": 2522,
+  "peak_vram_allocated_bytes": 28759165952,
+  "peak_vram_reserved_bytes": 29169287168,
+  "id": "dyp9r9ir1hbfeclo",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "aptei3ykho74yxb5"
+}

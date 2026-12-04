@@ -1,0 +1,21 @@
+{
+  "response": "I've been thinking about the concept of the human spirit, and I've learned that it's a broad term that refers to the intangible part of human nature that includes qualities such as willpower, imagination, and the ability to adapt.",
+  "response_tokens": 52,
+  "history_seconds": 271.28000000000003,
+  "final_user_seconds": 13.52,
+  "time_to_first_speech_ms": 2960.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3771,
+  "batch_seconds": 269.87888924987055,
+  "batch_slots": 8,
+  "batch_steps": 6212,
+  "peak_vram_allocated_bytes": 29005858304,
+  "peak_vram_reserved_bytes": 29678895104,
+  "id": "24u38e9c3yexn6dk",
+  "axis": "VOICE_EDITING",
+  "batch_id": "3ssrtpw6sztj6oql"
+}

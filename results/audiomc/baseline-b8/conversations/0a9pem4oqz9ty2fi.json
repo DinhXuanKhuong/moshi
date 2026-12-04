@@ -1,0 +1,21 @@
+{
+  "response": "In Minneapolis, it's 8 and in New York City, it's 8. That's a 1 hour difference. In Minneapolis, it's still very early, so you could get some good parking space. In New York City, it's too late for parking. It's also a different time zone, so the show might start earlier.",
+  "response_tokens": 77,
+  "history_seconds": 247.36,
+  "final_user_seconds": 8.4,
+  "time_to_first_speech_ms": 720.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3438,
+  "batch_seconds": 338.9942764248699,
+  "batch_slots": 8,
+  "batch_steps": 7781,
+  "peak_vram_allocated_bytes": 29103191552,
+  "peak_vram_reserved_bytes": 29571940352,
+  "id": "0a9pem4oqz9ty2fi",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "0a9pem4oqz9ty2fi"
+}

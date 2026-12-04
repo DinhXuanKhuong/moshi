@@ -1,0 +1,21 @@
+{
+  "response": "All right, so added that to the list. All right, so now David is on pizza and Willy is on drinks. Sure. Willy is on drinks. David is on pizza. Sam is on desserts, including the ones his wife bakes. Panda Royale is brought in by Sam. David is now on pizza, and Willy is on drinks. You're on pizza and Willy is on drinks.",
+  "response_tokens": 87,
+  "history_seconds": 156.64000000000001,
+  "final_user_seconds": 45.28,
+  "time_to_first_speech_ms": -28320.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2736,
+  "batch_seconds": 525.3022931499872,
+  "batch_slots": 8,
+  "batch_steps": 12022,
+  "peak_vram_allocated_bytes": 29345278464,
+  "peak_vram_reserved_bytes": 30345789440,
+  "id": "qgfhsipq20m9j758",
+  "axis": "VOICE_EDITING",
+  "batch_id": "qgfhsipq20m9j758"
+}

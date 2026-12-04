@@ -1,0 +1,21 @@
+{
+  "response": "It can be accented with a gray or white footstool. The most common form for this type of design would be a modern, geometric pattern. Look for something with a subtle hint of orange or a warm cream to tie in with your other design elements.",
+  "response_tokens": 53,
+  "history_seconds": 163.76,
+  "final_user_seconds": 3.2,
+  "time_to_first_speech_ms": -2240.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2223,
+  "batch_seconds": 109.89531523105688,
+  "batch_slots": 8,
+  "batch_steps": 2549,
+  "peak_vram_allocated_bytes": 28774930944,
+  "peak_vram_reserved_bytes": 29678895104,
+  "id": "z27ppq6l3tlf4oo3",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "vxl0w052qh5jpd44"
+}

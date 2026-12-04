@@ -1,0 +1,21 @@
+{
+  "response": "Of course. I’d to be happy to help. I`d create a daily schedule for you. You can start with a full day in Tokyo, including the main attractions and neighborhoods. Then, you can spend a full day in Osaka, covering the same. After that, you can spend a day in Kyoto and Nara. This way, you’ll have enough time for exploration while still keeping a pace.",
+  "response_tokens": 85,
+  "history_seconds": 348.40000000000003,
+  "final_user_seconds": 11.36,
+  "time_to_first_speech_ms": -6720.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 4756,
+  "batch_seconds": 248.86500330991112,
+  "batch_slots": 8,
+  "batch_steps": 5730,
+  "peak_vram_allocated_bytes": 28969096704,
+  "peak_vram_reserved_bytes": 29326573568,
+  "id": "1gpeafenkior8vqu",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "86839mfow75b8y0l"
+}

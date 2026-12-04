@@ -1,0 +1,21 @@
+{
+  "response": "''Sure, here's what we got.",
+  "response_tokens": 11,
+  "history_seconds": 458.64,
+  "final_user_seconds": 31.68,
+  "time_to_first_speech_ms": -15600.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 6131,
+  "batch_seconds": 266.79863648302853,
+  "batch_slots": 8,
+  "batch_steps": 6138,
+  "peak_vram_allocated_bytes": 29001664000,
+  "peak_vram_reserved_bytes": 29332865024,
+  "id": "nczs85z6xcfqwqdf",
+  "axis": "VOICE_EDITING",
+  "batch_id": "tfl8xnoowkvqbmxc"
+}

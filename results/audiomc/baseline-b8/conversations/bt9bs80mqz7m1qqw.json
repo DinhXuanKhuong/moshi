@@ -1,0 +1,21 @@
+{
+  "response": "Yes, that's correct. Toby Maguire played the role of Peter Parker in Spider-Man, Spider-Man 2, and Spider-Man 3, which are some of his best works.",
+  "response_tokens": 44,
+  "history_seconds": 132.72,
+  "final_user_seconds": 16.64,
+  "time_to_first_speech_ms": 240.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2001,
+  "batch_seconds": 115.34963400103152,
+  "batch_slots": 8,
+  "batch_steps": 2671,
+  "peak_vram_allocated_bytes": 28758588416,
+  "peak_vram_reserved_bytes": 29481762816,
+  "id": "bt9bs80mqz7m1qqw",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "rtqdfkhnobqahrqi"
+}

@@ -1,0 +1,21 @@
+{
+  "response": "just the 300 for the 1000.",
+  "response_tokens": 14,
+  "history_seconds": 575.6800000000001,
+  "final_user_seconds": 45.6,
+  "time_to_first_speech_ms": -42560.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 7768,
+  "batch_seconds": 338.9942764248699,
+  "batch_slots": 8,
+  "batch_steps": 7781,
+  "peak_vram_allocated_bytes": 29103191552,
+  "peak_vram_reserved_bytes": 29571940352,
+  "id": "yqj090w2g1vphc3y",
+  "axis": "VOICE_EDITING",
+  "batch_id": "0a9pem4oqz9ty2fi"
+}

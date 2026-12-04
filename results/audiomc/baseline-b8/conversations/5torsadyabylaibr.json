@@ -1,0 +1,21 @@
+{
+  "response": "Oh, I'm excited. Sure, I'd be happy to help. To start, you could make some chocolate chip cookies. They're easy and everyone loves them.",
+  "response_tokens": 37,
+  "history_seconds": 154.64000000000001,
+  "final_user_seconds": 19.04,
+  "time_to_first_speech_ms": -5840.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2266,
+  "batch_seconds": 113.5104736390058,
+  "batch_slots": 8,
+  "batch_steps": 2522,
+  "peak_vram_allocated_bytes": 28759165952,
+  "peak_vram_reserved_bytes": 29169287168,
+  "id": "5torsadyabylaibr",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "aptei3ykho74yxb5"
+}

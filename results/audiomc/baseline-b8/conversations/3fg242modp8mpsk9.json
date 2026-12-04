@@ -1,0 +1,21 @@
+{
+  "response": "That sounds lovely. How about a long walk on the beach, or a swim in the sea? You could even build a small fire and roast marshmallows.",
+  "response_tokens": 35,
+  "history_seconds": 92.64,
+  "final_user_seconds": 18.8,
+  "time_to_first_speech_ms": -2720.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1493,
+  "batch_seconds": 115.34963400103152,
+  "batch_slots": 8,
+  "batch_steps": 2671,
+  "peak_vram_allocated_bytes": 28758588416,
+  "peak_vram_reserved_bytes": 29481762816,
+  "id": "3fg242modp8mpsk9",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "rtqdfkhnobqahrqi"
+}

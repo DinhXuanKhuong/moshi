@@ -1,0 +1,21 @@
+{
+  "response": "safety gear you’ll likely need in Costa Rica is a helmet for biking or hiking, and a whistle for emergencies. Also, make sure your travel insurance is up to date and covers any unexpected incidents.",
+  "response_tokens": 42,
+  "history_seconds": 347.12,
+  "final_user_seconds": 6.640000000000001,
+  "time_to_first_speech_ms": 880.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 4571,
+  "batch_seconds": 261.381512115011,
+  "batch_slots": 8,
+  "batch_steps": 6007,
+  "peak_vram_allocated_bytes": 28993275392,
+  "peak_vram_reserved_bytes": 29324476416,
+  "id": "7oxu8136d87amuse",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "c2om30k69uzxjk3z"
+}

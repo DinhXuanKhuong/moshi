@@ -1,0 +1,21 @@
+{
+  "response": "others.9  events.    large  event,           and a       multi    multi-  co  in     a    multi, a   full  a  co,       0 grand.    ins.  co s. ands   event,  in forums,    s, and   events at  both        plants.   a    in, and plant,  plant,  and               and both,   alongable events,                and    and in a  at   many,   events, full homes,         cross,  plantd  both.  and        event, at   event.  of co, and it  a       fulls       many,  the   netd,                    ,     and   full, event.  plants,  in  co,   .a,    both,  3 and a         gold, plant,  forum,       plant.    . a,  and  ,  and   , but  plant .     both, and         and.  in a event,  bothness,       both, both and.  event,  and   a   both,  along  blue lines, and    of      s, full in event,  and   in,  co  and  plants,       both.  and        and       .    , both, its and,  the        in many, and then,    line,  full.  net.  in   aged     ins. event,   forum,   3, and  s.   co.        event. event,    forum,    net     s.7.    s,    both, and   cross. full of  of.   3 ofd, event.  and             both   and  event, a     co. event cross,    and, a  events, and   event,   others,      full, .    , and  grand,     ins,  event,       nets",
+  "response_tokens": 686,
+  "history_seconds": 841.12,
+  "final_user_seconds": 25.28,
+  "time_to_first_speech_ms": -23680.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": true,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 11205,
+  "batch_seconds": 487.4635884119198,
+  "batch_slots": 8,
+  "batch_steps": 11205,
+  "peak_vram_allocated_bytes": 29294140928,
+  "peak_vram_reserved_bytes": 30127685632,
+  "id": "qljqh3ywkwm03t7m",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "f3eqnve7311r9dac"
+}

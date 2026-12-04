@@ -1,0 +1,21 @@
+{
+  "response": "The first one is a spicy shrimp scampi. The second is a spicy shrimp Fra Diavolo. The third is a Cajun shrimp and grits. And the fourth is a spicy lentil soup.",
+  "response_tokens": 43,
+  "history_seconds": 234.96,
+  "final_user_seconds": 3.52,
+  "time_to_first_speech_ms": 480.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3124,
+  "batch_seconds": 405.43177065602504,
+  "batch_slots": 8,
+  "batch_steps": 9356,
+  "peak_vram_allocated_bytes": 29178801664,
+  "peak_vram_reserved_bytes": 29976690688,
+  "id": "2nwlsk6g3u1nsdbo",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "0c279b8w6dvaf67m"
+}

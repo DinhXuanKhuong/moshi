@@ -1,0 +1,21 @@
+{
+  "response": "No, we don’t have a very long one. I think the dental appointment is the next Saturday,",
+  "response_tokens": 22,
+  "history_seconds": 67.28,
+  "final_user_seconds": 42.96,
+  "time_to_first_speech_ms": -22640.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1380,
+  "batch_seconds": 110.75153880380094,
+  "batch_slots": 8,
+  "batch_steps": 2540,
+  "peak_vram_allocated_bytes": 28760378368,
+  "peak_vram_reserved_bytes": 29571940352,
+  "id": "u72l9l7y1gqay4mc",
+  "axis": "VOICE_EDITING",
+  "batch_id": "3mdmwb8k56jw83uy"
+}

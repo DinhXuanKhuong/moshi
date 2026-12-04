@@ -1,0 +1,21 @@
+{
+  "response": "Wow, that's incredible. I didn't think he was going to be able to play anymore. I'm glad he's still in it.",
+  "response_tokens": 33,
+  "history_seconds": 417.04,
+  "final_user_seconds": 13.36,
+  "time_to_first_speech_ms": -6640.000000000001,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 5392,
+  "batch_seconds": 269.56721236696467,
+  "batch_slots": 8,
+  "batch_steps": 6160,
+  "peak_vram_allocated_bytes": 28990510592,
+  "peak_vram_reserved_bytes": 29697769472,
+  "id": "8if5p7bi6kohlb8r",
+  "axis": "VOICE_EDITING",
+  "batch_id": "2ghuwgcuvnxvacfo"
+}

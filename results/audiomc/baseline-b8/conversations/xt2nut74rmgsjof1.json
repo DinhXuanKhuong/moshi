@@ -1,0 +1,21 @@
+{
+  "response": "That's correct. Yes, that's right.",
+  "response_tokens": 12,
+  "history_seconds": 97.2,
+  "final_user_seconds": 24.8,
+  "time_to_first_speech_ms": -2800.0000000000005,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1530,
+  "batch_seconds": 105.25714515079744,
+  "batch_slots": 8,
+  "batch_steps": 2444,
+  "peak_vram_allocated_bytes": 28744576000,
+  "peak_vram_reserved_bytes": 29301407744,
+  "id": "xt2nut74rmgsjof1",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "einxe38ws2pbm1ao"
+}

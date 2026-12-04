@@ -1,0 +1,21 @@
+{
+  "response": "Got it. I've got it. Okay. Great. Thanks for keeping me updated. Understood. I'll keep track of that. Okay. I'll keep track of that too. Understood. So, the complete list is now: Grass under two and a half inches, no bush branches touching the ground, trash cans back by 9:30 AM, and the shutters match the house, which is cream or baby blue.",
+  "response_tokens": 96,
+  "history_seconds": 165.92000000000002,
+  "final_user_seconds": 69.2,
+  "time_to_first_speech_ms": -49840.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3120,
+  "batch_seconds": 623.6371312239207,
+  "batch_slots": 8,
+  "batch_steps": 14401,
+  "peak_vram_allocated_bytes": 29495162368,
+  "peak_vram_reserved_bytes": 30536630272,
+  "id": "wllcauaxddxjc6dv",
+  "axis": "VOICE_EDITING",
+  "batch_id": "wllcauaxddxjc6dv"
+}

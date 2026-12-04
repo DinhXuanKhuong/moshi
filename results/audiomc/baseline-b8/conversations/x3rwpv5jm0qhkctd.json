@@ -1,0 +1,21 @@
+{
+  "response": "I’d say child.",
+  "response_tokens": 6,
+  "history_seconds": 154.64000000000001,
+  "final_user_seconds": 9.040000000000001,
+  "time_to_first_speech_ms": 640.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2083,
+  "batch_seconds": 124.55399512895383,
+  "batch_slots": 8,
+  "batch_steps": 2863,
+  "peak_vram_allocated_bytes": 28790177792,
+  "peak_vram_reserved_bytes": 29672603648,
+  "id": "x3rwpv5jm0qhkctd",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "ecnmz676mfbsmb62"
+}

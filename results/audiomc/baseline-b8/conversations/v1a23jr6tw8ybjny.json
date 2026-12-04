@@ -1,0 +1,21 @@
+{
+  "response": "Okay, so it looks like you need to reorder the napkins then.",
+  "response_tokens": 16,
+  "history_seconds": 96.56,
+  "final_user_seconds": 21.28,
+  "time_to_first_speech_ms": -3920.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1475,
+  "batch_seconds": 157.8984872289002,
+  "batch_slots": 4,
+  "batch_steps": 4152,
+  "peak_vram_allocated_bytes": 22362575360,
+  "peak_vram_reserved_bytes": 29731323904,
+  "id": "v1a23jr6tw8ybjny",
+  "axis": "VOICE_EDITING",
+  "batch_id": "v1a23jr6tw8ybjny"
+}

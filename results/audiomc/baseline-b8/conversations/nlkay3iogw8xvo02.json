@@ -1,0 +1,21 @@
+{
+  "response": "Alright, remove the four apples. Got it. Here's our updated list: Three bananas, a small pouch of oats for two bowls, one apple, a change of clothes–that’s one shirt, shorts, four water bottles, Got it. Here's our new list: Got it. Let's bump that up to two pairs of socks.",
+  "response_tokens": 84,
+  "history_seconds": 209.76,
+  "final_user_seconds": 60.72,
+  "time_to_first_speech_ms": -48000.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3401,
+  "batch_seconds": 199.72928894101642,
+  "batch_slots": 8,
+  "batch_steps": 4575,
+  "peak_vram_allocated_bytes": 28901316608,
+  "peak_vram_reserved_bytes": 29576134656,
+  "id": "nlkay3iogw8xvo02",
+  "axis": "VOICE_EDITING",
+  "batch_id": "jxz5tkwma7iywbk4"
+}

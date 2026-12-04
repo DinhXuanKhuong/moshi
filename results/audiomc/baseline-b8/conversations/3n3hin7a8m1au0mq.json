@@ -1,0 +1,21 @@
+{
+  "response": "Yes, you could get four jumps in, including your final one at 3:30. That would get you all done by around 3:30 PM.",
+  "response_tokens": 35,
+  "history_seconds": 197.6,
+  "final_user_seconds": 7.36,
+  "time_to_first_speech_ms": 240.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2665,
+  "batch_seconds": 121.88092529191636,
+  "batch_slots": 8,
+  "batch_steps": 2817,
+  "peak_vram_allocated_bytes": 28776042496,
+  "peak_vram_reserved_bytes": 29332865024,
+  "id": "3n3hin7a8m1au0mq",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "i8abblfmckouta9g"
+}

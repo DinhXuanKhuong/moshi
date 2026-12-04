@@ -1,0 +1,21 @@
+{
+  "response": "The most critical factor is confidence. You can prepare by gathering all your data and making a strong case for your worth. This includes highlighting your achievements, the value you bring to the team, and how you've gone above and beyond.",
+  "response_tokens": 48,
+  "history_seconds": 110.88,
+  "final_user_seconds": 12.8,
+  "time_to_first_speech_ms": -4400.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1673,
+  "batch_seconds": 104.0213917279616,
+  "batch_slots": 8,
+  "batch_steps": 2401,
+  "peak_vram_allocated_bytes": 28751983616,
+  "peak_vram_reserved_bytes": 30249320448,
+  "id": "3jgmlkqj20tt0iu1",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "txo2dzkx8h5rzo0u"
+}

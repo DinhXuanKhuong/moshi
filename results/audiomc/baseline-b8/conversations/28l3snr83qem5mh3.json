@@ -1,0 +1,21 @@
+{
+  "response": "No problem. That's a good update. So you're going to leave home at 12 p.m. for lunch with your in-laws. After that, you'll head to the theater at 1 p.m. to be there at 1:45 p.m., which is 15 minutes early.",
+  "response_tokens": 74,
+  "history_seconds": 266.32,
+  "final_user_seconds": 17.04,
+  "time_to_first_speech_ms": 400.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3746,
+  "batch_seconds": 293.4983953491319,
+  "batch_slots": 8,
+  "batch_steps": 6745,
+  "peak_vram_allocated_bytes": 29034808832,
+  "peak_vram_reserved_bytes": 29729226752,
+  "id": "28l3snr83qem5mh3",
+  "axis": "VOICE_EDITING",
+  "batch_id": "m0ka7fxpypas3szk"
+}

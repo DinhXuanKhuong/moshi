@@ -1,0 +1,21 @@
+{
+  "response": "That's a really easy way to go, but it's fine. Well, I'm going to go shop for the flowers. That's a good plan. Sure. First, you need to purchase the flowers for the dining room and the living room. Then, you need to order the food for the party. Next, you need to plan the decor for the party. After that, you need to set up the dining room table and the living room and set up the food and the drinks.",
+  "response_tokens": 104,
+  "history_seconds": 313.44,
+  "final_user_seconds": 66.48,
+  "time_to_first_speech_ms": -29920.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 4955,
+  "batch_seconds": 301.44940363802016,
+  "batch_slots": 8,
+  "batch_steps": 6887,
+  "peak_vram_allocated_bytes": 29040768512,
+  "peak_vram_reserved_bytes": 29555163136,
+  "id": "kguaaoeuvu193olu",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "kxzgjdsawa3n87k0"
+}

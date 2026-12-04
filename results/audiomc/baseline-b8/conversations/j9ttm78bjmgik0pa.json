@@ -1,0 +1,21 @@
+{
+  "response": "And some more variety, that's what I like to hear. That's gonna be a lot of food for the cat. Are you sure it's not too much? No problem, I'm making the list now. That's gonna be a lot of food for the cat. Are you sure it's not too much?",
+  "response_tokens": 71,
+  "history_seconds": 304.08,
+  "final_user_seconds": 39.28,
+  "time_to_first_speech_ms": -30960.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 4342,
+  "batch_seconds": 301.44940363802016,
+  "batch_slots": 8,
+  "batch_steps": 6887,
+  "peak_vram_allocated_bytes": 29040768512,
+  "peak_vram_reserved_bytes": 29555163136,
+  "id": "j9ttm78bjmgik0pa",
+  "axis": "VOICE_EDITING",
+  "batch_id": "kxzgjdsawa3n87k0"
+}

@@ -1,0 +1,21 @@
+{
+  "response": "If you're making it an intro for kids to  stay, people will like your show. They’ll like it. That's a good idea.<�rend.**Ash!’L–Tutor’s, like.�L–Tutor’s, likes it. Now,",
+  "response_tokens": 70,
+  "history_seconds": 532.4,
+  "final_user_seconds": 37.52,
+  "time_to_first_speech_ms": -36480.00000000001,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 7126,
+  "batch_seconds": 487.4635884119198,
+  "batch_slots": 8,
+  "batch_steps": 11205,
+  "peak_vram_allocated_bytes": 29294140928,
+  "peak_vram_reserved_bytes": 30127685632,
+  "id": "xw2r9pbhbfehonny",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "f3eqnve7311r9dac"
+}

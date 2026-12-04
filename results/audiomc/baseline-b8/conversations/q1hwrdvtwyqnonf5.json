@@ -1,0 +1,21 @@
+{
+  "response": "Well, there are a few ways to reduce noise. You could use earplugs, white noise machines, or even just a small, quiet fan to help block out the noise. Another option is to speak to your wife about her habits. You might need to set some boundaries, but it could help to resolve the issue.",
+  "response_tokens": 67,
+  "history_seconds": 316.72,
+  "final_user_seconds": 19.04,
+  "time_to_first_speech_ms": 160.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 4414,
+  "batch_seconds": 623.6371312239207,
+  "batch_slots": 8,
+  "batch_steps": 14401,
+  "peak_vram_allocated_bytes": 29495162368,
+  "peak_vram_reserved_bytes": 30536630272,
+  "id": "q1hwrdvtwyqnonf5",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "wllcauaxddxjc6dv"
+}

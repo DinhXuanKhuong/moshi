@@ -1,0 +1,21 @@
+{
+  "response": "You’ could also play a character from the Goblin of the Goblin of the Star of Harry Potter series–flaws with a fun, sexy twist. `�r_a^-slaughtering",
+  "response_tokens": 48,
+  "history_seconds": 461.76,
+  "final_user_seconds": 50.64,
+  "time_to_first_speech_ms": 3600.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 6543,
+  "batch_seconds": 383.33938560890965,
+  "batch_slots": 8,
+  "batch_steps": 8833,
+  "peak_vram_allocated_bytes": 29168786944,
+  "peak_vram_reserved_bytes": 29771169792,
+  "id": "z6x19nl0wykyti33",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "j2w3ukj4126zg7l0"
+}

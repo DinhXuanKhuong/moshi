@@ -1,0 +1,21 @@
+{
+  "response": "Oh, I see. I'll make the change. Thanks. I've updated the plan with the changes you've made.",
+  "response_tokens": 28,
+  "history_seconds": 59.68,
+  "final_user_seconds": 25.6,
+  "time_to_first_speech_ms": -13040.000000000002,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1123,
+  "batch_seconds": 104.5779956469778,
+  "batch_slots": 8,
+  "batch_steps": 2406,
+  "peak_vram_allocated_bytes": 28756551168,
+  "peak_vram_reserved_bytes": 29976690688,
+  "id": "1so0e289a1uchw4i",
+  "axis": "VOICE_EDITING",
+  "batch_id": "4cvmg9ainwg15lgv"
+}

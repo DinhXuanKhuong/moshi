@@ -1,0 +1,21 @@
+{
+  "response": "Let me know if you have any more questions. Sure, I'd be happy to help. I'd suggest starting with some easy to grow vegetables like lettuce, spinach, or carrots. These are perfect for beginners and will grow quickly in warm temperatures.",
+  "response_tokens": 57,
+  "history_seconds": 182.56,
+  "final_user_seconds": 5.6000000000000005,
+  "time_to_first_speech_ms": -4960.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2496,
+  "batch_seconds": 108.86012858198956,
+  "batch_slots": 8,
+  "batch_steps": 2506,
+  "peak_vram_allocated_bytes": 28769067008,
+  "peak_vram_reserved_bytes": 29295116288,
+  "id": "yuiu3kikvrhpdgi1",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "g5wxolsu609vrz87"
+}

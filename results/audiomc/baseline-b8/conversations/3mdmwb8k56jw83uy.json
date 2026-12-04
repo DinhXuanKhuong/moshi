@@ -1,0 +1,21 @@
+{
+  "response": "You're asking for an alternative to a seaweed wrap that doesn't use seaweed. I understand your concern. You might want to try a wrap made of sago, a common food ingredient in Hawaii. It's a type of starch made from the tapper root of the talinum palm.",
+  "response_tokens": 66,
+  "history_seconds": 39.28,
+  "final_user_seconds": 16.0,
+  "time_to_first_speech_ms": 160.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 891,
+  "batch_seconds": 110.75153880380094,
+  "batch_slots": 8,
+  "batch_steps": 2540,
+  "peak_vram_allocated_bytes": 28760378368,
+  "peak_vram_reserved_bytes": 29571940352,
+  "id": "3mdmwb8k56jw83uy",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "3mdmwb8k56jw83uy"
+}

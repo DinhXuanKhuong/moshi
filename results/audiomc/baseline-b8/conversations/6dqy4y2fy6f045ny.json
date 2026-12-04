@@ -1,0 +1,21 @@
+{
+  "response": "It's a special event, and I think it's great that your grandmother will be there. That's wonderful. It's great to see families coming together for a fun event.",
+  "response_tokens": 40,
+  "history_seconds": 140.4,
+  "final_user_seconds": 29.12,
+  "time_to_first_speech_ms": -10720.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2194,
+  "batch_seconds": 269.56721236696467,
+  "batch_slots": 8,
+  "batch_steps": 6160,
+  "peak_vram_allocated_bytes": 28990510592,
+  "peak_vram_reserved_bytes": 29697769472,
+  "id": "6dqy4y2fy6f045ny",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "2ghuwgcuvnxvacfo"
+}

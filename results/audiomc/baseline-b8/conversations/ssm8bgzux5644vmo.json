@@ -1,0 +1,21 @@
+{
+  "response": "It’s called a handwritten letter! It's a romantic gesture that's personal and shows real effort.",
+  "response_tokens": 24,
+  "history_seconds": 212.16,
+  "final_user_seconds": 6.4,
+  "time_to_first_speech_ms": 1360.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2830,
+  "batch_seconds": 124.55399512895383,
+  "batch_slots": 8,
+  "batch_steps": 2863,
+  "peak_vram_allocated_bytes": 28790177792,
+  "peak_vram_reserved_bytes": 29672603648,
+  "id": "ssm8bgzux5644vmo",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "ecnmz676mfbsmb62"
+}

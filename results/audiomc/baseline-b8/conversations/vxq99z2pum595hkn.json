@@ -1,0 +1,21 @@
+{
+  "response": "Shift buddy, checking in. movies are amazing. I've been meaning to try that.",
+  "response_tokens": 19,
+  "history_seconds": 113.12,
+  "final_user_seconds": 26.240000000000002,
+  "time_to_first_speech_ms": -10880.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1744,
+  "batch_seconds": 132.02842037705705,
+  "batch_slots": 8,
+  "batch_steps": 3051,
+  "peak_vram_allocated_bytes": 28792802816,
+  "peak_vram_reserved_bytes": 29397876736,
+  "id": "vxq99z2pum595hkn",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "qqnx4j269p1gtwfc"
+}

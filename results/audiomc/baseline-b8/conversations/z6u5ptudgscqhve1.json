@@ -1,0 +1,21 @@
+{
+  "response": "It’s all about personal preference. Some people prefer to unwind by stretching or yawning, while others like to do some light cardio. It's all about finding what works for you.",
+  "response_tokens": 41,
+  "history_seconds": 108.16,
+  "final_user_seconds": 12.96,
+  "time_to_first_speech_ms": 2000.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1689,
+  "batch_seconds": 124.55399512895383,
+  "batch_slots": 8,
+  "batch_steps": 2863,
+  "peak_vram_allocated_bytes": 28790177792,
+  "peak_vram_reserved_bytes": 29672603648,
+  "id": "z6u5ptudgscqhve1",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "ecnmz676mfbsmb62"
+}

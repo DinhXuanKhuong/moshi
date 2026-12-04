@@ -1,0 +1,21 @@
+{
+  "response": "Sure, so you want to buy an extension cord with an order number ending in 7, a box of granola bars, two green t-shirts, two packs of crayons, and two extension cords.",
+  "response_tokens": 47,
+  "history_seconds": 230.64000000000001,
+  "final_user_seconds": 15.76,
+  "time_to_first_speech_ms": 240.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3269,
+  "batch_seconds": 623.6371312239207,
+  "batch_slots": 8,
+  "batch_steps": 14401,
+  "peak_vram_allocated_bytes": 29495162368,
+  "peak_vram_reserved_bytes": 30536630272,
+  "id": "7l18tvghbqtt3loo",
+  "axis": "VOICE_EDITING",
+  "batch_id": "wllcauaxddxjc6dv"
+}

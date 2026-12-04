@@ -1,0 +1,21 @@
+{
+  "response": "Yes, I can do that. |< Okay, first, try to separate their feeding spaces and use timed feeders for better control of food intake. Second, look for signs of sickness and treat them early, even without a vet visit. Third, focus on basic nutrition, and finally, play with them using homemade toys to keep them active.",
+  "response_tokens": 72,
+  "history_seconds": 200.32,
+  "final_user_seconds": 8.24,
+  "time_to_first_speech_ms": -2400.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2835,
+  "batch_seconds": 248.86500330991112,
+  "batch_slots": 8,
+  "batch_steps": 5730,
+  "peak_vram_allocated_bytes": 28969096704,
+  "peak_vram_reserved_bytes": 29326573568,
+  "id": "0yzohn65g06ycm6w",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "86839mfow75b8y0l"
+}

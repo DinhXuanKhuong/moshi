@@ -1,0 +1,21 @@
+{
+  "response": "I'm right! Sounds great! I've added seven white and pink sea thrift. Sure. Your garden will now include 7 white crocus, 7 purple salvia,",
+  "response_tokens": 42,
+  "history_seconds": 244.56,
+  "final_user_seconds": 49.44,
+  "time_to_first_speech_ms": -33840.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3760,
+  "batch_seconds": 453.7375982638914,
+  "batch_slots": 8,
+  "batch_steps": 10472,
+  "peak_vram_allocated_bytes": 29249467904,
+  "peak_vram_reserved_bytes": 29878124544,
+  "id": "ru1w4hiajpinvd46",
+  "axis": "VOICE_EDITING",
+  "batch_id": "axhvqws4dmfgto8x"
+}

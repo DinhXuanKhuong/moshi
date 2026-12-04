@@ -1,0 +1,21 @@
+{
+  "response": "Yes, that's correct. Remember, the goal is to keep things as pricey and efficient as possible. So if you can get a good deal on the shipping or shipping terms, that's something you should consider as well. Let me know when you've ordered your games.",
+  "response_tokens": 59,
+  "history_seconds": 110.56,
+  "final_user_seconds": 5.92,
+  "time_to_first_speech_ms": 2080.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1656,
+  "batch_seconds": 121.88092529191636,
+  "batch_slots": 8,
+  "batch_steps": 2817,
+  "peak_vram_allocated_bytes": 28776042496,
+  "peak_vram_reserved_bytes": 29332865024,
+  "id": "pvcp14gwpqibka7n",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "i8abblfmckouta9g"
+}

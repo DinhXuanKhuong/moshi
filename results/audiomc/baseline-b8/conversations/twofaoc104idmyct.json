@@ -1,0 +1,21 @@
+{
+  "response": "Alright, so your main protagonist is now Detective Cassie Mooney. That's a good one. Now the sidekick is Manny Delgado– *slight chuckle*– *giggles*– *sigh** *laughs**–*sigh*** *giggles*–*sigh*****sigh*–**************************************^*****************†******************–*********«*^*$*^*******\\$*« *laughs**********************************************************************************^***********************•**•***•****(•** (****†",
+  "response_tokens": 309,
+  "history_seconds": 141.52,
+  "final_user_seconds": 88.08,
+  "time_to_first_speech_ms": -72400.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2985,
+  "batch_seconds": 171.7247920180671,
+  "batch_slots": 8,
+  "batch_steps": 3972,
+  "peak_vram_allocated_bytes": 28848248832,
+  "peak_vram_reserved_bytes": 30414995456,
+  "id": "twofaoc104idmyct",
+  "axis": "VOICE_EDITING",
+  "batch_id": "205p4bxjdx4etluo"
+}

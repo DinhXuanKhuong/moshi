@@ -1,0 +1,21 @@
+{
+  "response": "If you make a U-turn without a permit, you could get a ticket or a ticket. Sure, you can do that! Sure, you’ll need a pot, plates, spoons, forks, knives, a trivet, a roasting pan, a pan for boiling, a pressure cooker, a frying pan, and a strainer.",
+  "response_tokens": 78,
+  "history_seconds": 194.4,
+  "final_user_seconds": 19.68,
+  "time_to_first_speech_ms": -7360.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2826,
+  "batch_seconds": 250.09672394301742,
+  "batch_slots": 8,
+  "batch_steps": 5775,
+  "peak_vram_allocated_bytes": 28960957952,
+  "peak_vram_reserved_bytes": 29295116288,
+  "id": "1lcvbum5ps65rioh",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "003p0ztngelj6glk"
+}

@@ -1,0 +1,21 @@
+{
+  "response": "I'm sorry, I'm just trying to help. If I was more serious, I'd be a therapist, and I really don't think that's what you need right now.",
+  "response_tokens": 43,
+  "history_seconds": 151.52,
+  "final_user_seconds": 7.04,
+  "time_to_first_speech_ms": -800.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2110,
+  "batch_seconds": 153.9496254560072,
+  "batch_slots": 8,
+  "batch_steps": 3525,
+  "peak_vram_allocated_bytes": 28830086144,
+  "peak_vram_reserved_bytes": 29540483072,
+  "id": "fr5pitmojyk48i43",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "rjl1zsla2uuxj4pg"
+}

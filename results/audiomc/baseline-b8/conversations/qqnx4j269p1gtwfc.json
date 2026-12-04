@@ -1,0 +1,21 @@
+{
+  "response": "If you ask me politely, most people will be more than happy to help.",
+  "response_tokens": 17,
+  "history_seconds": 39.2,
+  "final_user_seconds": 12.48,
+  "time_to_first_speech_ms": 1280.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 724,
+  "batch_seconds": 132.02842037705705,
+  "batch_slots": 8,
+  "batch_steps": 3051,
+  "peak_vram_allocated_bytes": 28792802816,
+  "peak_vram_reserved_bytes": 29397876736,
+  "id": "qqnx4j269p1gtwfc",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "qqnx4j269p1gtwfc"
+}

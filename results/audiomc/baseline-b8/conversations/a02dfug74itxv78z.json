@@ -1,0 +1,21 @@
+{
+  "response": "For a 450 horsepower V11 or 450 horsepower V12, Porsche. The Porsche 911 is a fantastic option.",
+  "response_tokens": 35,
+  "history_seconds": 232.72,
+  "final_user_seconds": 12.72,
+  "time_to_first_speech_ms": 560.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3176,
+  "batch_seconds": 214.68537988583557,
+  "batch_slots": 8,
+  "batch_steps": 4968,
+  "peak_vram_allocated_bytes": 28925541888,
+  "peak_vram_reserved_bytes": 29326573568,
+  "id": "a02dfug74itxv78z",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "vcoetdhhtg9q4l4q"
+}

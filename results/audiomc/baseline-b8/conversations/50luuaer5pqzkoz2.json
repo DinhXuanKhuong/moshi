@@ -1,0 +1,21 @@
+{
+  "response": "I'll be around later to try it out together. I know, it’s gonna be a sight. But don’t worry, we can make it look good. And hey, I'll help you out with the camera if you need it.",
+  "response_tokens": 54,
+  "history_seconds": 104.24000000000001,
+  "final_user_seconds": 15.120000000000001,
+  "time_to_first_speech_ms": -14400.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1603,
+  "batch_seconds": 140.7511751090642,
+  "batch_slots": 8,
+  "batch_steps": 3227,
+  "peak_vram_allocated_bytes": 28809655808,
+  "peak_vram_reserved_bytes": 29540483072,
+  "id": "50luuaer5pqzkoz2",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "v2t3sw4pbt7xppud"
+}

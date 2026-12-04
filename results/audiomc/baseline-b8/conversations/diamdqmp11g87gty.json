@@ -1,0 +1,21 @@
+{
+  "response": "Well, there’s always building igloos, sledding, or just hanging out with friends in a bonfire. The winter is a great time for outdoor fun.",
+  "response_tokens": 38,
+  "history_seconds": 314.40000000000003,
+  "final_user_seconds": 17.12,
+  "time_to_first_speech_ms": 160.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 4261,
+  "batch_seconds": 405.43177065602504,
+  "batch_slots": 8,
+  "batch_steps": 9356,
+  "peak_vram_allocated_bytes": 29178801664,
+  "peak_vram_reserved_bytes": 29976690688,
+  "id": "diamdqmp11g87gty",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "0c279b8w6dvaf67m"
+}

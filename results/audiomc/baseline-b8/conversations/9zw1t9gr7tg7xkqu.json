@@ -1,0 +1,21 @@
+{
+  "response": "Great! For ambiance, you have a subtle room tone with occasional family chatter and distant soundscapes. That should create a casual, homey vibe that matches the tone of the show. Keep it light and engaging, and you’ve got a fun podcast on your hands!",
+  "response_tokens": 59,
+  "history_seconds": 122.08,
+  "final_user_seconds": 20.48,
+  "time_to_first_speech_ms": 320.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1987,
+  "batch_seconds": 125.33871259400621,
+  "batch_slots": 8,
+  "batch_steps": 2896,
+  "peak_vram_allocated_bytes": 28792276480,
+  "peak_vram_reserved_bytes": 29391585280,
+  "id": "9zw1t9gr7tg7xkqu",
+  "axis": "VOICE_EDITING",
+  "batch_id": "4lohd1lluiqx1rn6"
+}

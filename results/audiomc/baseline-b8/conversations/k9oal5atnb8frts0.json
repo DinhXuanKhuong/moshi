@@ -1,0 +1,21 @@
+{
+  "response": "Sounds good. Of course! For lunch, you could go with \"Breaky Breakfast Day\" where everyone has a separate breakfast item, like savory or sweet, and everyone's meal is completely different. It's a fun and unique way to show off your creativity in the kitchen. Another idea could be \"A ...Battle of the Berries\" where everyone brings a different type of fruit, and you have to eat them all in one sitting. It's a great way to get your sugar fix and have a fun challenge. Lastly, \"A ...Wednesday",
+  "response_tokens": 123,
+  "history_seconds": 233.44,
+  "final_user_seconds": 38.88,
+  "time_to_first_speech_ms": -20160.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": true,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3779,
+  "batch_seconds": 453.7375982638914,
+  "batch_slots": 8,
+  "batch_steps": 10472,
+  "peak_vram_allocated_bytes": 29249467904,
+  "peak_vram_reserved_bytes": 29878124544,
+  "id": "k9oal5atnb8frts0",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "axhvqws4dmfgto8x"
+}

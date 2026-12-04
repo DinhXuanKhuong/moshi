@@ -1,0 +1,21 @@
+{
+  "response": "That's called a tempo ario.< That's called a change in time signature. You might have seen it as 4/4 or 3 /4. It's just a way of notating how many beats there are in a measure.",
+  "response_tokens": 55,
+  "history_seconds": 98.88,
+  "final_user_seconds": 17.44,
+  "time_to_first_speech_ms": -16720.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1585,
+  "batch_seconds": 140.7511751090642,
+  "batch_slots": 8,
+  "batch_steps": 3227,
+  "peak_vram_allocated_bytes": 28809655808,
+  "peak_vram_reserved_bytes": 29540483072,
+  "id": "93e02ly8lsa8347y",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "v2t3sw4pbt7xppud"
+}

@@ -1,0 +1,21 @@
+{
+  "response": "It's a classic by Michael Jackson. You got it! \"Train Place is a wonderful movie that's a classic! That's correct! It's one of the most famous Thanksgiving movies of all time, and it's a great choice for a family movie night.",
+  "response_tokens": 59,
+  "history_seconds": 100.72,
+  "final_user_seconds": 23.84,
+  "time_to_first_speech_ms": -22960.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1663,
+  "batch_seconds": 104.5779956469778,
+  "batch_slots": 8,
+  "batch_steps": 2406,
+  "peak_vram_allocated_bytes": 28756551168,
+  "peak_vram_reserved_bytes": 29976690688,
+  "id": "el694m5cgk0rdi6d",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "4cvmg9ainwg15lgv"
+}

@@ -1,0 +1,21 @@
+{
+  "response": "You're asking about bears and how to protect yourself if you don't have bear spray. In general, it's good to follow the bear safety rules and be aware of your surroundings. If you're really concerned, you could also bring a bear bell.",
+  "response_tokens": 56,
+  "history_seconds": 142.08,
+  "final_user_seconds": 11.200000000000001,
+  "time_to_first_speech_ms": -1520.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2108,
+  "batch_seconds": 117.86653936794028,
+  "batch_slots": 8,
+  "batch_steps": 2725,
+  "peak_vram_allocated_bytes": 28773838336,
+  "peak_vram_reserved_bytes": 30127685632,
+  "id": "rc6ojcfusjqlx0rt",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "nyhoneqeox27nb6e"
+}

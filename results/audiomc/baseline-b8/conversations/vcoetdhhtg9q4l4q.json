@@ -1,0 +1,21 @@
+{
+  "response": "Absolutely! Well, I think it's time for a high-speed cooking challenge! You can start with a high-heat pan, like a cast iron skillet. Add some olive oil and heat it until it's just smoking. Then add your protein and sauce. Stir everything together for a few seconds.",
+  "response_tokens": 65,
+  "history_seconds": 191.28,
+  "final_user_seconds": 25.12,
+  "time_to_first_speech_ms": -7360.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2911,
+  "batch_seconds": 214.68537988583557,
+  "batch_slots": 8,
+  "batch_steps": 4968,
+  "peak_vram_allocated_bytes": 28925541888,
+  "peak_vram_reserved_bytes": 29326573568,
+  "id": "vcoetdhhtg9q4l4q",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "vcoetdhhtg9q4l4q"
+}

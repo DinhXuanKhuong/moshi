@@ -1,0 +1,21 @@
+{
+  "response": "It has grown into this massive gathering of people.",
+  "response_tokens": 10,
+  "history_seconds": 294.32,
+  "final_user_seconds": 10.8,
+  "time_to_first_speech_ms": -9840.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3816,
+  "batch_seconds": 214.68537988583557,
+  "batch_slots": 8,
+  "batch_steps": 4968,
+  "peak_vram_allocated_bytes": 28925541888,
+  "peak_vram_reserved_bytes": 29326573568,
+  "id": "63mwzf33sa5acwk8",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "vcoetdhhtg9q4l4q"
+}

@@ -1,0 +1,21 @@
+{
+  "response": "Of course! For drinks, you should include water bottles, juice boxes, and individual bags of pretzels or trail mix. For snacks, you should pack hummus and pita sticks, cheese sticks, grapes, and baby carrots. For lunch, you could include calzones, sandwiches, or even leftovers from your house. For dessert, cupcakes, brownies, or even a mini cake would be great. I hope that helps!",
+  "response_tokens": 101,
+  "history_seconds": 190.4,
+  "final_user_seconds": 4.8,
+  "time_to_first_speech_ms": 480.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": true,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2815,
+  "batch_seconds": 121.88092529191636,
+  "batch_slots": 8,
+  "batch_steps": 2817,
+  "peak_vram_allocated_bytes": 28776042496,
+  "peak_vram_reserved_bytes": 29332865024,
+  "id": "w06db6cmo0wf1a56",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "i8abblfmckouta9g"
+}

@@ -1,0 +1,21 @@
+{
+  "response": "Sure! To start off, we have Bulbasaur, rated at a 6, Bulbasaur can be useful early game but falls off later. Next, we have Squirtle, rated at a 7, Squirtle is strong and versatile throughout the game. Next, we have Gyarados, rated at a 9, Gyarados is incredibly strong once it evolves, making it one of the most powerful water types. Next, we have Staryu, rated at a 6, Staryu is not the strongest but it does evolve into a powerful water type. Lastly, we have Mag",
+  "response_tokens": 129,
+  "history_seconds": 156.32,
+  "final_user_seconds": 9.200000000000001,
+  "time_to_first_speech_ms": 2320.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": true,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2444,
+  "batch_seconds": 105.25714515079744,
+  "batch_slots": 8,
+  "batch_steps": 2444,
+  "peak_vram_allocated_bytes": 28744576000,
+  "peak_vram_reserved_bytes": 29301407744,
+  "id": "c8b80spjmqr98c2c",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "einxe38ws2pbm1ao"
+}

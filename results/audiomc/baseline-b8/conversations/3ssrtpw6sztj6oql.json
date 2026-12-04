@@ -1,0 +1,21 @@
+{
+  "response": "The real first line of defense is having robust security protocols in place. It's not just about the people guarding the entrance, but also about the technology and physical barriers they're designed to support.",
+  "response_tokens": 42,
+  "history_seconds": 186.96,
+  "final_user_seconds": 11.84,
+  "time_to_first_speech_ms": -80.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2651,
+  "batch_seconds": 269.87888924987055,
+  "batch_slots": 8,
+  "batch_steps": 6212,
+  "peak_vram_allocated_bytes": 29005858304,
+  "peak_vram_reserved_bytes": 29678895104,
+  "id": "3ssrtpw6sztj6oql",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "3ssrtpw6sztj6oql"
+}

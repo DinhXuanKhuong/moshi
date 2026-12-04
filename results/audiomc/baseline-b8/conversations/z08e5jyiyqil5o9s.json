@@ -1,0 +1,21 @@
+{
+  "response": "Sure, let me see what I can find for you. I found a couple of hotels that fit your needs. One is the W Hotels & Resorts in downtown Atlanta. It's a diverse hotel with a pool, a spa, and a good location for your needs. It's around $250 per night. Another option is the J.W. Marriott Hotel & Spa in the urban area. It's a good location for your needs. It's around $250 per night. No worries! I'll make it 5th floor. Yeah, it does. Sure, I can provide a king bed. And you can check in at 5 p.m. Okay, that's 5 p.m. And you can check out at 8 a.m. Okay, I can provide a king bed. It's around $250 per night. So, you want a king bed with a window?",
+  "response_tokens": 201,
+  "history_seconds": 308.32,
+  "final_user_seconds": 113.12,
+  "time_to_first_speech_ms": -96720.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 5270,
+  "batch_seconds": 426.88963909004815,
+  "batch_slots": 8,
+  "batch_steps": 9853,
+  "peak_vram_allocated_bytes": 29210618368,
+  "peak_vram_reserved_bytes": 29855055872,
+  "id": "z08e5jyiyqil5o9s",
+  "axis": "VOICE_EDITING",
+  "batch_id": "1tgbtcusv8tmby8x"
+}

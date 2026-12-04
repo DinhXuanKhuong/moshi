@@ -1,0 +1,21 @@
+{
+  "response": "Alright! I've removed the dryer sheets, and the extra items you mentioned.",
+  "response_tokens": 19,
+  "history_seconds": 148.0,
+  "final_user_seconds": 22.16,
+  "time_to_first_speech_ms": -6640.000000000001,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2131,
+  "batch_seconds": 112.15869570104405,
+  "batch_slots": 8,
+  "batch_steps": 2595,
+  "peak_vram_allocated_bytes": 28759020544,
+  "peak_vram_reserved_bytes": 29628563456,
+  "id": "n7fhaa5do96iddqh",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "mcfx9dirq5hgldxo"
+}

@@ -1,0 +1,21 @@
+{
+  "response": "The High Line is an amazing park built on an old railroad.",
+  "response_tokens": 13,
+  "history_seconds": 97.28,
+  "final_user_seconds": 4.8,
+  "time_to_first_speech_ms": 240.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1327,
+  "batch_seconds": 121.88092529191636,
+  "batch_slots": 8,
+  "batch_steps": 2817,
+  "peak_vram_allocated_bytes": 28776042496,
+  "peak_vram_reserved_bytes": 29332865024,
+  "id": "i8abblfmckouta9g",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "i8abblfmckouta9g"
+}

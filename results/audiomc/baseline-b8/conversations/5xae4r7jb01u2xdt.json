@@ -1,0 +1,21 @@
+{
+  "response": "In this scenario, the blue team is in offside position when the ball is passed to player number nine. However, it's not an offside offense because the offside rule doesn't apply in this case.",
+  "response_tokens": 45,
+  "history_seconds": 110.88,
+  "final_user_seconds": 11.36,
+  "time_to_first_speech_ms": 240.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1652,
+  "batch_seconds": 115.48025951301679,
+  "batch_slots": 8,
+  "batch_steps": 2656,
+  "peak_vram_allocated_bytes": 28777647104,
+  "peak_vram_reserved_bytes": 29334962176,
+  "id": "5xae4r7jb01u2xdt",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "ifsy9f6m9boyhgvb"
+}

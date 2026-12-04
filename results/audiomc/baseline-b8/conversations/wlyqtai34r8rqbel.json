@@ -1,0 +1,21 @@
+{
+  "response": "That's a great question. The first thing to do is to ask the parents about any specific instructions or concerns they have. If you don't have any more information than that, it's best to just let the parents know you're checking on their daughter and that you're willing to help with the injury. You can also offer to call a doctor or take her to the hospital.",
+  "response_tokens": 82,
+  "history_seconds": 200.0,
+  "final_user_seconds": 7.5200000000000005,
+  "time_to_first_speech_ms": -1920.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2831,
+  "batch_seconds": 132.02842037705705,
+  "batch_slots": 8,
+  "batch_steps": 3051,
+  "peak_vram_allocated_bytes": 28792802816,
+  "peak_vram_reserved_bytes": 29397876736,
+  "id": "wlyqtai34r8rqbel",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "qqnx4j269p1gtwfc"
+}

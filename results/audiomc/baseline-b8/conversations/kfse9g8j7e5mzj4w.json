@@ -1,0 +1,21 @@
+{
+  "response": "Understood. Let me make those changes for you. Got it. Let me update the list again. I've updated the list. I've added a trifold board, and for the markers, I've added two large markers and two smaller ones. Understood. I've updated the list. I've reduced the list to one each.",
+  "response_tokens": 76,
+  "history_seconds": 96.96000000000001,
+  "final_user_seconds": 106.56,
+  "time_to_first_speech_ms": -88720.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2546,
+  "batch_seconds": 109.89531523105688,
+  "batch_slots": 8,
+  "batch_steps": 2549,
+  "peak_vram_allocated_bytes": 28774930944,
+  "peak_vram_reserved_bytes": 29678895104,
+  "id": "kfse9g8j7e5mzj4w",
+  "axis": "VOICE_EDITING",
+  "batch_id": "vxl0w052qh5jpd44"
+}

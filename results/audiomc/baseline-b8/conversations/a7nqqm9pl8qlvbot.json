@@ -1,0 +1,21 @@
+{
+  "response": "Alright, that's it. I've scheduled your day for you. Sounds good. Perfect. You're not missing out on anything. That's a good plan. Great! What's the first change? Let's take a look.",
+  "response_tokens": 54,
+  "history_seconds": 94.56,
+  "final_user_seconds": 54.64,
+  "time_to_first_speech_ms": -39280.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1867,
+  "batch_seconds": 104.48902597907,
+  "batch_slots": 8,
+  "batch_steps": 2395,
+  "peak_vram_allocated_bytes": 28764869632,
+  "peak_vram_reserved_bytes": 29697769472,
+  "id": "a7nqqm9pl8qlvbot",
+  "axis": "VOICE_EDITING",
+  "batch_id": "ztgq2c1m43esyku0"
+}

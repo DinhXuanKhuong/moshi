@@ -1,0 +1,21 @@
+{
+  "response": "low productivity in marketing can be attributed to a variety of factors, including lack of clear goals, lack of resources, lack of teamwork, and lack of time to focus on marketing activities.",
+  "response_tokens": 38,
+  "history_seconds": 220.72,
+  "final_user_seconds": 5.36,
+  "time_to_first_speech_ms": 240.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3012,
+  "batch_seconds": 217.8133590540383,
+  "batch_slots": 8,
+  "batch_steps": 5012,
+  "peak_vram_allocated_bytes": 28926709248,
+  "peak_vram_reserved_bytes": 29569843200,
+  "id": "haau1o61rdezicem",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "rfpmjh0mwk6u5x1d"
+}

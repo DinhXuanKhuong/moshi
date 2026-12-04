@@ -1,0 +1,21 @@
+{
+  "response": "Got it. I've added two pairs of sunglasses. Is there anything else? Great. I've updated the list.",
+  "response_tokens": 28,
+  "history_seconds": 148.48,
+  "final_user_seconds": 18.400000000000002,
+  "time_to_first_speech_ms": -12640.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2088,
+  "batch_seconds": 108.86012858198956,
+  "batch_slots": 8,
+  "batch_steps": 2506,
+  "peak_vram_allocated_bytes": 28769067008,
+  "peak_vram_reserved_bytes": 29295116288,
+  "id": "hkwanzm0offia2ni",
+  "axis": "VOICE_EDITING",
+  "batch_id": "g5wxolsu609vrz87"
+}

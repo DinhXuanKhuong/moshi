@@ -1,0 +1,21 @@
+{
+  "response": "Yeah, it's a great place. Red Hook is a perfect spot for this during the day. You can take a walk along the beach, have a yoga session, or just relax and enjoy the sun. It' a great place to explore and get a taste of the local culture.",
+  "response_tokens": 59,
+  "history_seconds": 169.20000000000002,
+  "final_user_seconds": 11.200000000000001,
+  "time_to_first_speech_ms": -4560.000000000001,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2403,
+  "batch_seconds": 108.86012858198956,
+  "batch_slots": 8,
+  "batch_steps": 2506,
+  "peak_vram_allocated_bytes": 28769067008,
+  "peak_vram_reserved_bytes": 29295116288,
+  "id": "hrznx0nw969nxlmp",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "g5wxolsu609vrz87"
+}

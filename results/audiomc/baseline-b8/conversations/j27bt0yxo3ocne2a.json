@@ -1,0 +1,21 @@
+{
+  "response": "Sure! Your route goes from Novosibirsk to Tomsk, Irkutsk, Baikalsk, Birobidzhan, and then further east to Birobidzhan. There are a total of seven cities on the route, and I hope that helps you organize your trip better.",
+  "response_tokens": 60,
+  "history_seconds": 144.72,
+  "final_user_seconds": 7.5200000000000005,
+  "time_to_first_speech_ms": 1360.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2112,
+  "batch_seconds": 94.81226910091937,
+  "batch_slots": 8,
+  "batch_steps": 2186,
+  "peak_vram_allocated_bytes": 28735378432,
+  "peak_vram_reserved_bytes": 29735518208,
+  "id": "j27bt0yxo3ocne2a",
+  "axis": "VOICE_EDITING",
+  "batch_id": "0nc5r9ik87fhkza4"
+}

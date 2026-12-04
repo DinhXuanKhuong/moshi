@@ -1,0 +1,21 @@
+{
+  "response": "Great, you’ on the right track. Step one: Keep your friend as comfortable as possible. Step two: Make sure they’rere not alone. Keep them company and talk to them. Step three: Keep monitoring their breathing and stay with them until help arrives. It’s really important.",
+  "response_tokens": 61,
+  "history_seconds": 134.96,
+  "final_user_seconds": 13.68,
+  "time_to_first_speech_ms": 1040.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2093,
+  "batch_seconds": 125.33871259400621,
+  "batch_slots": 8,
+  "batch_steps": 2896,
+  "peak_vram_allocated_bytes": 28792276480,
+  "peak_vram_reserved_bytes": 29391585280,
+  "id": "dw5i9v1cmrq01fjg",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "4lohd1lluiqx1rn6"
+}

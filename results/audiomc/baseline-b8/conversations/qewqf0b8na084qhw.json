@@ -1,0 +1,21 @@
+{
+  "response": "Sure, no problem! What's the name of your friend and where are they coming from?",
+  "response_tokens": 20,
+  "history_seconds": 153.84,
+  "final_user_seconds": 14.72,
+  "time_to_first_speech_ms": -560.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2176,
+  "batch_seconds": 104.0213917279616,
+  "batch_slots": 8,
+  "batch_steps": 2401,
+  "peak_vram_allocated_bytes": 28751983616,
+  "peak_vram_reserved_bytes": 30249320448,
+  "id": "qewqf0b8na084qhw",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "txo2dzkx8h5rzo0u"
+}

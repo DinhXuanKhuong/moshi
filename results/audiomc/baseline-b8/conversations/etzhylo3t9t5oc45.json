@@ -1,0 +1,21 @@
+{
+  "response": "No problem. It's hard to hear about accidents, I understand.",
+  "response_tokens": 15,
+  "history_seconds": 272.4,
+  "final_user_seconds": 13.44,
+  "time_to_first_speech_ms": -4000.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3587,
+  "batch_seconds": 272.77952999202535,
+  "batch_slots": 8,
+  "batch_steps": 6286,
+  "peak_vram_allocated_bytes": 29003761152,
+  "peak_vram_reserved_bytes": 29334962176,
+  "id": "etzhylo3t9t5oc45",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "h73egri2foomrpb6"
+}

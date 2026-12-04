@@ -1,0 +1,21 @@
+{
+  "response": "In terms of cost, it varies greatly depending on the type of horse and the stable but can be anywhere from a few hundred to thousands of dollars a year. Yes, Yes.",
+  "response_tokens": 36,
+  "history_seconds": 426.72,
+  "final_user_seconds": 59.120000000000005,
+  "time_to_first_speech_ms": -57600.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 6075,
+  "batch_seconds": 338.9942764248699,
+  "batch_slots": 8,
+  "batch_steps": 7781,
+  "peak_vram_allocated_bytes": 29103191552,
+  "peak_vram_reserved_bytes": 29571940352,
+  "id": "66mchrs2fdl7i21m",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "0a9pem4oqz9ty2fi"
+}

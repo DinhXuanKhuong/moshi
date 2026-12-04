@@ -1,0 +1,21 @@
+{
+  "response": "Okay, here’s the updated list:<=_____________________<_>•>|<: || [x| ||x`| |x*|x<xʀ |` You don't really need spare binoculars since you’ve already got two. But if something happens to them, you could always borrow a set from someone else.",
+  "response_tokens": 97,
+  "history_seconds": 257.04,
+  "final_user_seconds": 31.12,
+  "time_to_first_speech_ms": -20480.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3604,
+  "batch_seconds": 266.79863648302853,
+  "batch_slots": 8,
+  "batch_steps": 6138,
+  "peak_vram_allocated_bytes": 29001664000,
+  "peak_vram_reserved_bytes": 29332865024,
+  "id": "tz3edhei2qjv6frv",
+  "axis": "VOICE_EDITING",
+  "batch_id": "tfl8xnoowkvqbmxc"
+}

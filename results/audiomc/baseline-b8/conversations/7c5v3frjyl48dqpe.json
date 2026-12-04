@@ -1,0 +1,21 @@
+{
+  "response": "Both of those are great options, and you'll get a lot of benefits from incorporating both. Running is a great way to build aerobic capacity, which is essential for endurance. Push-ups are an excellent upper body exercise that can help in overall strength and stability.",
+  "response_tokens": 54,
+  "history_seconds": 240.0,
+  "final_user_seconds": 6.8,
+  "time_to_first_speech_ms": -1840.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3282,
+  "batch_seconds": 214.68537988583557,
+  "batch_slots": 8,
+  "batch_steps": 4968,
+  "peak_vram_allocated_bytes": 28925541888,
+  "peak_vram_reserved_bytes": 29326573568,
+  "id": "7c5v3frjyl48dqpe",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "vcoetdhhtg9q4l4q"
+}

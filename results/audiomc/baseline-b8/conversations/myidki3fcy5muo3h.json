@@ -1,0 +1,21 @@
+{
+  "response": "Okay, so the bakery tasting is at 9.30? I see, so it’s still the west lot.",
+  "response_tokens": 27,
+  "history_seconds": 87.12,
+  "final_user_seconds": 23.28,
+  "time_to_first_speech_ms": -11440.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1382,
+  "batch_seconds": 102.10643690498546,
+  "batch_slots": 8,
+  "batch_steps": 2359,
+  "peak_vram_allocated_bytes": 28745440256,
+  "peak_vram_reserved_bytes": 29324476416,
+  "id": "myidki3fcy5muo3h",
+  "axis": "VOICE_EDITING",
+  "batch_id": "rwudsx5fndr0j71l"
+}

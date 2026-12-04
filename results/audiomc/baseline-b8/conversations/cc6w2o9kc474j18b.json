@@ -1,0 +1,21 @@
+{
+  "response": "Okay, got it! sure, I can help you with those features. As for the vacuum feature, I'm sure there's a small SUV out there with one. As for the moonroof, most small SUVs with four doors these days come with moonroofs, so you should be in good shape there. For the top safety rating, you can check out the National Highway...",
+  "response_tokens": 82,
+  "history_seconds": 82.88,
+  "final_user_seconds": 37.2,
+  "time_to_first_speech_ms": -17680.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1718,
+  "batch_seconds": 79.23551050201058,
+  "batch_slots": 8,
+  "batch_steps": 1826,
+  "peak_vram_allocated_bytes": 28725378560,
+  "peak_vram_reserved_bytes": 29576134656,
+  "id": "cc6w2o9kc474j18b",
+  "axis": "VOICE_EDITING",
+  "batch_id": "jfpo5ab5a6igvay0"
+}

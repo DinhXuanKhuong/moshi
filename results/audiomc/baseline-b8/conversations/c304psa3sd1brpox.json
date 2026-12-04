@@ -1,0 +1,21 @@
+{
+  "response": "Great job! You've got it all covered.",
+  "response_tokens": 11,
+  "history_seconds": 86.16,
+  "final_user_seconds": 27.52,
+  "time_to_first_speech_ms": -8720.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1423,
+  "batch_seconds": 115.48025951301679,
+  "batch_slots": 8,
+  "batch_steps": 2656,
+  "peak_vram_allocated_bytes": 28777647104,
+  "peak_vram_reserved_bytes": 29334962176,
+  "id": "c304psa3sd1brpox",
+  "axis": "VOICE_EDITING",
+  "batch_id": "ifsy9f6m9boyhgvb"
+}

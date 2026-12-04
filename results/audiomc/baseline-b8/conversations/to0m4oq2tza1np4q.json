@@ -1,0 +1,21 @@
+{
+  "response": "Of course! You can make a taco salad with pickles, the juice, and some salsa. It's a delicious and healthy option. You could also make a pickle relish to go with your salsa. Just mix some pickles with salsa, some spices, and let it sit for a few hours. It'll turn into a yummy relish. If you like saucy dishes, you can make a meatloaf with the salsa, pickles, and the juice.",
+  "response_tokens": 111,
+  "history_seconds": 168.64000000000001,
+  "final_user_seconds": 10.16,
+  "time_to_first_speech_ms": 1920.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2570,
+  "batch_seconds": 112.15869570104405,
+  "batch_slots": 8,
+  "batch_steps": 2595,
+  "peak_vram_allocated_bytes": 28759020544,
+  "peak_vram_reserved_bytes": 29628563456,
+  "id": "to0m4oq2tza1np4q",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "mcfx9dirq5hgldxo"
+}

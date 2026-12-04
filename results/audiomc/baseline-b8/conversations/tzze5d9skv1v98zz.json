@@ -1,0 +1,21 @@
+{
+  "response": "I think you should stay home and relax. But if you really want to go swimming, be sure to wear a life jacket. Just in case.",
+  "response_tokens": 30,
+  "history_seconds": 62.72,
+  "final_user_seconds": 6.640000000000001,
+  "time_to_first_speech_ms": -880.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 950,
+  "batch_seconds": 102.10643690498546,
+  "batch_slots": 8,
+  "batch_steps": 2359,
+  "peak_vram_allocated_bytes": 28745440256,
+  "peak_vram_reserved_bytes": 29324476416,
+  "id": "tzze5d9skv1v98zz",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "rwudsx5fndr0j71l"
+}

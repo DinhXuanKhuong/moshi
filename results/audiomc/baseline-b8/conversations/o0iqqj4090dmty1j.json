@@ -1,0 +1,21 @@
+{
+  "response": "I'm happy to hear that!",
+  "response_tokens": 8,
+  "history_seconds": 39.68,
+  "final_user_seconds": 10.24,
+  "time_to_first_speech_ms": 960.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 659,
+  "batch_seconds": 98.93249391298741,
+  "batch_slots": 8,
+  "batch_steps": 2273,
+  "peak_vram_allocated_bytes": 28748649984,
+  "peak_vram_reserved_bytes": 30345789440,
+  "id": "o0iqqj4090dmty1j",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "o0iqqj4090dmty1j"
+}

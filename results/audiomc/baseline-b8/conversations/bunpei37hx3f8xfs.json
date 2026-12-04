@@ -1,0 +1,21 @@
+{
+  "response": "I understand you’d like a refund. <Ash> I’ve sent you a refund request form. ^Ash I've sent you the refund form. ›Ash I've sent you the refund form.",
+  "response_tokens": 52,
+  "history_seconds": 159.44,
+  "final_user_seconds": 56.88,
+  "time_to_first_speech_ms": -39360.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2706,
+  "batch_seconds": 248.86500330991112,
+  "batch_slots": 8,
+  "batch_steps": 5730,
+  "peak_vram_allocated_bytes": 28969096704,
+  "peak_vram_reserved_bytes": 29326573568,
+  "id": "bunpei37hx3f8xfs",
+  "axis": "VOICE_EDITING",
+  "batch_id": "86839mfow75b8y0l"
+}

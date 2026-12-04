@@ -1,0 +1,21 @@
+{
+  "response": "Well, he goes to the meat market, Aldi, Walmart, and the Dollar Tree. For the snacks and sodas, he can grab them on his way back home. That should be it.",
+  "response_tokens": 43,
+  "history_seconds": 104.4,
+  "final_user_seconds": 20.64,
+  "time_to_first_speech_ms": -2080.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1691,
+  "batch_seconds": 102.10643690498546,
+  "batch_slots": 8,
+  "batch_steps": 2359,
+  "peak_vram_allocated_bytes": 28745440256,
+  "peak_vram_reserved_bytes": 29324476416,
+  "id": "6gm4fhiruzvhsvn3",
+  "axis": "VOICE_EDITING",
+  "batch_id": "rwudsx5fndr0j71l"
+}

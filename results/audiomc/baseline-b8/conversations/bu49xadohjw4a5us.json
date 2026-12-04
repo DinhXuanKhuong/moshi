@@ -1,0 +1,21 @@
+{
+  "response": "I’m happy to help with your schedule! Sure, let's do it! Sure, that means you’rere free in the morning, right? Okay, let's do that! Yes, that means you’ve got a meeting with John at 1 p.m. Alright, let's do that! Alright, We can do that! Oh, great! That's a good suggestion! Sounds good! Let’s do that! Oh, and we can move it to 11 a.m. Great! Let's do it! At 11 a.m., you're gaming with Jackie. At 3 p.m., you've got a meeting with Jack for the startup project planning. At 5 p.m., another meeting with Jason for coursework task dividing. And at 7 p.m., you've got a meeting with John for the trip to...",
+  "response_tokens": 198,
+  "history_seconds": 122.0,
+  "final_user_seconds": 86.8,
+  "time_to_first_speech_ms": -86000.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2845,
+  "batch_seconds": 174.5997055771295,
+  "batch_slots": 8,
+  "batch_steps": 4006,
+  "peak_vram_allocated_bytes": 28865604096,
+  "peak_vram_reserved_bytes": 29571940352,
+  "id": "bu49xadohjw4a5us",
+  "axis": "VOICE_EDITING",
+  "batch_id": "r0ax3h0l0zf6ikr1"
+}

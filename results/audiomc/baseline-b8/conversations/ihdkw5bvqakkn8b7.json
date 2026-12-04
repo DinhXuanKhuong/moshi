@@ -1,0 +1,21 @@
+{
+  "response": "Yes, that's correct! That would have been in 1957. That's a beautiful tribute to her love of music!",
+  "response_tokens": 30,
+  "history_seconds": 108.8,
+  "final_user_seconds": 44.800000000000004,
+  "time_to_first_speech_ms": -30880.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1922,
+  "batch_seconds": 94.81226910091937,
+  "batch_slots": 8,
+  "batch_steps": 2186,
+  "peak_vram_allocated_bytes": 28735378432,
+  "peak_vram_reserved_bytes": 29735518208,
+  "id": "ihdkw5bvqakkn8b7",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "0nc5r9ik87fhkza4"
+}

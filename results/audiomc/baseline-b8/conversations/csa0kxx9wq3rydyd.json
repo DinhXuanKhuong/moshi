@@ -1,0 +1,21 @@
+{
+  "response": "",
+  "response_tokens": 0,
+  "history_seconds": 252.72,
+  "final_user_seconds": 9.36,
+  "time_to_first_speech_ms": null,
+  "early_speech": false,
+  "no_audible_response": true,
+  "reached_limit": true,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3651,
+  "batch_seconds": 261.381512115011,
+  "batch_slots": 8,
+  "batch_steps": 6007,
+  "peak_vram_allocated_bytes": 28993275392,
+  "peak_vram_reserved_bytes": 29324476416,
+  "id": "csa0kxx9wq3rydyd",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "c2om30k69uzxjk3z"
+}

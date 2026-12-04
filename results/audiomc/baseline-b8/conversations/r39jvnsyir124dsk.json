@@ -1,0 +1,21 @@
+{
+  "response": "Of course, <some great ideas include– ''I can help you with that. '' Here are some ideas–1. Christmas tree–A small artificial tree with some decorations–2. Christmas stocking–A small stocking filled with little treats–3. Christmas cookies–A box of Christmas cookies–4. Christmas tree ornament–A small ornament to go on the Christmas tree–5. Christmas music–A Christmas CD, MP3, or podcast–'",
+  "response_tokens": 96,
+  "history_seconds": 136.64000000000001,
+  "final_user_seconds": 19.04,
+  "time_to_first_speech_ms": -6080.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2202,
+  "batch_seconds": 113.98116072290577,
+  "batch_slots": 8,
+  "batch_steps": 2625,
+  "peak_vram_allocated_bytes": 28779499008,
+  "peak_vram_reserved_bytes": 29794238464,
+  "id": "r39jvnsyir124dsk",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "jx10og2va1tgc2ji"
+}

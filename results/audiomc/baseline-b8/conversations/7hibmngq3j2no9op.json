@@ -1,0 +1,21 @@
+{
+  "response": "Sure, let's just check that date for you. That's understandable. Sure, I can do that for you. I've got it all written down. I'll give you the specifics right now. We'll be arriving on your 11th and returning on the 18th. Our check-in time is at 3 p.m.",
+  "response_tokens": 79,
+  "history_seconds": 151.04,
+  "final_user_seconds": 43.36,
+  "time_to_first_speech_ms": -27200.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2633,
+  "batch_seconds": 269.56721236696467,
+  "batch_slots": 8,
+  "batch_steps": 6160,
+  "peak_vram_allocated_bytes": 28990510592,
+  "peak_vram_reserved_bytes": 29697769472,
+  "id": "7hibmngq3j2no9op",
+  "axis": "VOICE_EDITING",
+  "batch_id": "2ghuwgcuvnxvacfo"
+}

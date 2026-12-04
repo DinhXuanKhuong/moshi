@@ -1,0 +1,21 @@
+{
+  "response": "It's all pretty nuanced, but that’s the basic idea. Yeah, that’s a good range. It really depends on the specific conditions, like the temperature, humidity, and the specific ice conditions, but that’s roughly where you’d expect it to fall.",
+  "response_tokens": 59,
+  "history_seconds": 303.52,
+  "final_user_seconds": 17.6,
+  "time_to_first_speech_ms": -16720.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 4148,
+  "batch_seconds": 157.8984872289002,
+  "batch_slots": 4,
+  "batch_steps": 4152,
+  "peak_vram_allocated_bytes": 22362575360,
+  "peak_vram_reserved_bytes": 29731323904,
+  "id": "at9aofujz1bt7dye",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "v1a23jr6tw8ybjny"
+}

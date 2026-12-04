@@ -1,0 +1,21 @@
+{
+  "response": "Yes, I'm glad you recognized that. Sure, Lee. I'd be happy to help.",
+  "response_tokens": 22,
+  "history_seconds": 116.0,
+  "final_user_seconds": 9.200000000000001,
+  "time_to_first_speech_ms": -5040.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1609,
+  "batch_seconds": 104.48902597907,
+  "batch_slots": 8,
+  "batch_steps": 2395,
+  "peak_vram_allocated_bytes": 28764869632,
+  "peak_vram_reserved_bytes": 29697769472,
+  "id": "99ll5jl9khrjbm50",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "ztgq2c1m43esyku0"
+}

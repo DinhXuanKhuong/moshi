@@ -1,0 +1,21 @@
+{
+  "response": "Sure, I can help with that. How many items do you have on your list?",
+  "response_tokens": 18,
+  "history_seconds": 351.92,
+  "final_user_seconds": 10.72,
+  "time_to_first_speech_ms": -880.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 4575,
+  "batch_seconds": 199.72928894101642,
+  "batch_slots": 8,
+  "batch_steps": 4575,
+  "peak_vram_allocated_bytes": 28901316608,
+  "peak_vram_reserved_bytes": 29576134656,
+  "id": "2qs4huil1dmt1ru3",
+  "axis": "SELF_COHERENCE",
+  "batch_id": "jxz5tkwma7iywbk4"
+}

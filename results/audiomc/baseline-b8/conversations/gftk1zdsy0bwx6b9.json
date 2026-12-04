@@ -1,0 +1,21 @@
+{
+  "response": "That's a great idea. It's always fun to give little treats like that. And it's a win-win situation, because you're helping your friends out, and they're enjoying the cookies too. Just make sure to provide clear instructions on how to assemble the house.",
+  "response_tokens": 63,
+  "history_seconds": 205.76,
+  "final_user_seconds": 13.040000000000001,
+  "time_to_first_speech_ms": 80.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 2936,
+  "batch_seconds": 383.33938560890965,
+  "batch_slots": 8,
+  "batch_steps": 8833,
+  "peak_vram_allocated_bytes": 29168786944,
+  "peak_vram_reserved_bytes": 29771169792,
+  "id": "gftk1zdsy0bwx6b9",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "j2w3ukj4126zg7l0"
+}

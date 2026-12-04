@@ -1,0 +1,21 @@
+{
+  "response": "That’s perfect! I’m sorry, I don’t know any other parties. That’s great! I hope you have a great time! Well, see you then! Sure!",
+  "response_tokens": 40,
+  "history_seconds": 233.44,
+  "final_user_seconds": 53.92,
+  "time_to_first_speech_ms": -39120.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 3611,
+  "batch_seconds": 266.79863648302853,
+  "batch_slots": 8,
+  "batch_steps": 6138,
+  "peak_vram_allocated_bytes": 29001664000,
+  "peak_vram_reserved_bytes": 29332865024,
+  "id": "bpx3f9qg57lo61w4",
+  "axis": "INFERENCE_MEMORY",
+  "batch_id": "tfl8xnoowkvqbmxc"
+}

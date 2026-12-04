@@ -1,0 +1,21 @@
+{
+  "response": "Sure! The Chiefs have a long history of success under the leadership of coach Marv Levy, who brought the team to the playoffs for the first time in more than a decade in 1989. They were also known for their running game, which was led by the likes of Walter Payton and Marcus Allen.",
+  "response_tokens": 67,
+  "history_seconds": 73.04,
+  "final_user_seconds": 18.96,
+  "time_to_first_speech_ms": -2800.0000000000005,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 1324,
+  "batch_seconds": 104.0213917279616,
+  "batch_slots": 8,
+  "batch_steps": 2401,
+  "peak_vram_allocated_bytes": 28751983616,
+  "peak_vram_reserved_bytes": 30249320448,
+  "id": "5usrejxu1pfi5rfb",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "txo2dzkx8h5rzo0u"
+}

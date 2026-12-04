@@ -1,0 +1,21 @@
+{
+  "response": "^Sounds good. ure. I’m game. Let’s start with the basics. How about a staff, like the ones you see in fantasy books?",
+  "response_tokens": 38,
+  "history_seconds": 433.28000000000003,
+  "final_user_seconds": 16.8,
+  "time_to_first_speech_ms": -3040.0,
+  "early_speech": true,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 5728,
+  "batch_seconds": 248.86500330991112,
+  "batch_slots": 8,
+  "batch_steps": 5730,
+  "peak_vram_allocated_bytes": 28969096704,
+  "peak_vram_reserved_bytes": 29326573568,
+  "id": "o9rmwqnw8p3jhd91",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "86839mfow75b8y0l"
+}

@@ -1,0 +1,21 @@
+{
+  "response": "Sure. We have 4 Frontosa, 3 Cobalt Blue Zebras, and 4 Yellow Peacocks. That's a total of 11 fish.",
+  "response_tokens": 38,
+  "history_seconds": 357.44,
+  "final_user_seconds": 11.200000000000001,
+  "time_to_first_speech_ms": 0.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 4721,
+  "batch_seconds": 338.9942764248699,
+  "batch_slots": 8,
+  "batch_steps": 7781,
+  "peak_vram_allocated_bytes": 29103191552,
+  "peak_vram_reserved_bytes": 29571940352,
+  "id": "98u7d0zmpygoxzb4",
+  "axis": "VOICE_EDITING",
+  "batch_id": "0a9pem4oqz9ty2fi"
+}

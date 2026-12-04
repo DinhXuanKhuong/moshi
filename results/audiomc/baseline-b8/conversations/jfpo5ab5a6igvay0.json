@@ -1,0 +1,21 @@
+{
+  "response": "You can consider the entire apartment as your home office.",
+  "response_tokens": 11,
+  "history_seconds": 39.76,
+  "final_user_seconds": 7.2,
+  "time_to_first_speech_ms": 1040.0,
+  "early_speech": false,
+  "no_audible_response": false,
+  "reached_limit": false,
+  "setup_seconds": null,
+  "frame_ms": [],
+  "processed_frames": 650,
+  "batch_seconds": 79.23551050201058,
+  "batch_slots": 8,
+  "batch_steps": 1826,
+  "peak_vram_allocated_bytes": 28725378560,
+  "peak_vram_reserved_bytes": 29576134656,
+  "id": "jfpo5ab5a6igvay0",
+  "axis": "INSTRUCTION_RETENTION",
+  "batch_id": "jfpo5ab5a6igvay0"
+}
