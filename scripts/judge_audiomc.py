@@ -22,9 +22,9 @@ def history(row, response):
     turns = []
     for index in range(1, 9):
         user = row.get(f"user_turn_{index}_transcript")
-        if not user:
+        if not user or not user.strip():
             continue
-        turns.append((index, user))
+        turns.append((index, user.strip()))
     if not turns:
         raise ValueError(f"No user turns for {row['id']}")
     chunks = []
@@ -34,9 +34,8 @@ def history(row, response):
             chunks.append(f"Assistant: {response}")
         else:
             assistant = row.get(f"assistant_turn_{index}_transcript")
-            if not assistant:
-                raise ValueError(f"Missing assistant turn {index} for {row['id']}")
-            chunks.append(f"Assistant: {assistant}")
+            if assistant and assistant.strip():
+                chunks.append(f"Assistant: {assistant.strip()}")
     return "\n\n".join(chunks)
 
 
