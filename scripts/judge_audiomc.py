@@ -4,6 +4,8 @@
 import argparse
 import hashlib
 import json
+import math
+import tempfile
 import time
 from pathlib import Path
 
@@ -142,6 +144,64 @@ def judge_in_batch(client, records, answers, rubric_by_id, output, model, retry)
     return finished
 
 
+def recover_responses(path, dataset, records, *, allow_subset=False):
+    """Rebuild the judge input from a complete generation cache, without CUDA."""
+    if path.exists():
+        return
+    run = path.parent
+    manifest_path = run / "generation_manifest.json"
+    if path.name != "responses.jsonl" or not manifest_path.is_file():
+        raise ValueError(f"Missing responses file: {path}. Check RUN_DIR or run generation first.")
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    ids = [row["id"] for row in records]
+    selected = manifest.get("selected_conversation_ids")
+    count = manifest.get("expected_rows")
+    if (not isinstance(selected, list) or any(not isinstance(i, str) for i in selected)
+            or len(set(selected)) != len(selected) or not set(selected).issubset(ids)
+            or type(count) is not int or not 1 <= count <= len(ids)
+            or (selected and count != len(selected))):
+        raise ValueError("Invalid generation manifest selection; cannot recover responses")
+    wanted = [i for i in ids if i in set(selected)] if selected else ids[:count]
+    if not allow_subset and len(wanted) != len(ids):
+        raise ValueError("Generation was configured for a subset; full judging requires the full test split.")
+    cache = run / "conversations"
+    missing = [i for i in wanted if not (cache / f"{i}.json").is_file()
+               or not (cache / f"{i}.wav").is_file()]
+    if missing:
+        raise ValueError(
+            f"Generation cache is incomplete: {len(wanted) - len(missing)}/{len(wanted)} "
+            f"conversations saved; missing {', '.join(missing[:5])}. "
+            "Resume generation with the original commit and options before judging."
+        )
+    with dataset.open("rb") as stream:
+        if hashlib.file_digest(stream, "sha256").hexdigest() != manifest.get("dataset_sha256"):
+            raise ValueError("Dataset differs from generation manifest; cannot recover responses")
+    axes = {row["id"]: row["axis"] for row in records}
+    recovered = []
+    for identifier in wanted:
+        row = json.loads((cache / f"{identifier}.json").read_text(encoding="utf-8"))
+        duration = row.get("history_seconds")
+        if (row.get("id") != identifier or row.get("axis") != axes[identifier]
+                or not isinstance(row.get("response"), str)
+                or type(duration) not in (int, float) or not math.isfinite(duration) or duration < 0):
+            raise ValueError(f"Invalid cached generation record: {identifier}")
+        recovered.append({"id": identifier, "response": row["response"]})
+    # Match benchmark_audiomc.finish byte-for-byte, including dataset order.
+    # Publish atomically without overwriting an existing judge input.
+    temporary = None
+    try:
+        with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", dir=run,
+                                         prefix=".responses-recovery-", delete=False) as stream:
+            temporary = Path(stream.name)
+            for row in recovered:
+                stream.write(json.dumps(row) + "\n")
+        path.hardlink_to(temporary)
+    finally:
+        if temporary is not None:
+            temporary.unlink(missing_ok=True)
+    print(f"Recovered {len(recovered)} responses from {cache} into {path}")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("dataset", type=Path, help="AudioMC test parquet file")
@@ -158,6 +218,11 @@ def main():
     columns += [f"user_turn_{i}_transcript" for i in range(1, 9)]
     columns += [f"assistant_turn_{i}_transcript" for i in range(1, 8)]
     records = pq.read_table(args.dataset, columns=columns).to_pylist()
+    try:
+        recover_responses(args.responses, args.dataset, records,
+                          allow_subset=args.conversation_id is not None)
+    except (OSError, ValueError) as error:
+        parser.error(str(error))
     answers = {}
     for line in args.responses.read_text(encoding="utf-8").splitlines():
         if line.strip():
